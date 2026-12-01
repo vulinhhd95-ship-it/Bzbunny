@@ -1,3 +1,14 @@
+bzBunny 3.0 alpha.16
+- Typing mode (Viet -> Anh, dien tu co hint): hint keeps word boundaries and answers for multi-word terms are matched regardless of spaces/hyphens.
+- Roadmap: big animated carrot beside the carrot goal.
+- Home: replaced all daily quotes with the 40 new Vietnamese/English quotes; rotation follows the list length.
+
+bzBunny 3.0 alpha.15
+- Fixed broken display after re-login / cloud sync: cloud and local data are normalised (missing settings filled with defaults) and theme, font and colours are re-applied after every sync/restore.
+- Cloud sync no longer lets a device holding only the sample words overwrite real cloud data; invalid cloud records are ignored instead of replacing local data.
+- Rebuilt sound playback on a shared Web Audio engine (unlock on first gesture, resume on tab return, HTML audio fallback).
+- Service worker: cache name bumped, HTTP cache bypassed for index.html, proper 206 answers for media Range requests, no index.html fallback for failed assets, no reload on first install.
+
 bzBunny 3.0 alpha.14
 - Restored sound effect routing: correct/wrong/click use bundled MP3 files; flip/detail-open uses card-open sound. Added sound test button and browser audio preload/unlock.
 - Removed the extra standalone “9.000 carrots” target panel from the roadmap.
