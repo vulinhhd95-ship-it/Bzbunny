@@ -1,3 +1,7 @@
+bzBunny 3.0 alpha.17
+- Flat file layout (no assets folder) so GitHub web upload works; all image/sound paths updated.
+- Service worker install tolerates missing files; cache name bumped.
+
 bzBunny 3.0 alpha.16
 - Typing mode (Viet -> Anh, dien tu co hint): hint keeps word boundaries and answers for multi-word terms are matched regardless of spaces/hyphens.
 - Roadmap: big animated carrot beside the carrot goal.

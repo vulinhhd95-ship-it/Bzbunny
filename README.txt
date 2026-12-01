@@ -1,7 +1,11 @@
-bzBunny 3.0 alpha.16
+bzBunny 3.0 alpha.17
 
 Run: open index.html in Chrome/Edge, or host the folder on GitHub Pages.
-Keep the assets folder beside index.html; it contains avatars and sound files.
+FLAT LAYOUT: all images and sounds sit in the same folder as index.html (no assets folder).
+
+Changes from alpha.16:
+- Flat layout: every file (images, mp3, avatars) is in the same folder as index.html, matching the way files are uploaded to GitHub. Fixes missing images/sounds caused by paths pointing to a non-existent assets folder.
+- Service worker no longer fails to install if a single file is missing.
 
 Changes from alpha.15:
 - Fill-in-with-hint (Vietnamese -> English): multi-word answers (e.g. "feng shui vase") are handled. The hint now shows word boundaries ("fe··   sh··   va··"); answers are accepted with spaces, hyphens, extra spaces or no spaces.

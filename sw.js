@@ -1,8 +1,8 @@
 // bzBunny service worker (alpha.15)
 // Bump CACHE on every release so old cached assets are dropped.
-const CACHE='bzbunny-v3-alpha16';
-const FILES=['./','./index.html','./manifest.webmanifest','./assets/icon-192.png','./assets/icon-512.png','./assets/bunny-sad.png','./assets/bunny-calm.png','./assets/bunny-happy.png','./assets/correct.mp3','./assets/wrong.mp3','./assets/click.mp3','./assets/card-open.mp3','./assets/avatars/normal.png','./assets/avatars/happy.png','./assets/avatars/sad.png','./assets/avatars/reading.png','./assets/avatars/celebrate.png','./assets/avatars/thinking.png','./assets/avatars/goodbye.png','./assets/avatars/relax.png','./README.txt','./sample-vocab.xlsx'];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()));});
+const CACHE='bzbunny-v3-alpha17';
+const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./bunny-sad.png','./bunny-calm.png','./bunny-happy.png','./correct.mp3','./wrong.mp3','./click.mp3','./card-open.mp3','./normal.png','./happy.png','./sad.png','./reading.png','./celebrate.png','./thinking.png','./goodbye.png','./relax.png','./README.txt','./sample-vocab.xlsx'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>Promise.all(FILES.map(u=>c.add(u).catch(err=>console.warn('SW skip',u,err))))).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('message',e=>{if(e.data&&e.data.type==='SKIP_WAITING')self.skipWaiting();});
 
