@@ -1,4 +1,4 @@
-bzBunny 3.0 alpha.17
+bzBunny 3.0.0-alpha.18
 - Flat file layout (no assets folder) so GitHub web upload works; all image/sound paths updated.
 - Service worker install tolerates missing files; cache name bumped.
 
@@ -19,3 +19,15 @@ bzBunny 3.0 alpha.14
 - Edited the existing roadmap goal display to show the carrot target (equivalent to the vocabulary target) while preserving the word-count progress and existing roadmap data.
 - Enlarged carrot/stat icons for better visibility.
 - Grouped custom accent/text color palettes into compact collapsible controls; the 50-color selections remain available.
+
+
+3.0.0-alpha.18 (2026-12-02)
+- Fixed desktop sidebar collapse/expand and persisted preference.
+- Added bulk manual learning-status classification in Vocabulary Library.
+- Combined delete entry point while retaining reset-learning vs remove-word choices.
+- Prioritized never-studied/newly added words before reviewed words.
+- Stabilized multiple-choice options and correctness feedback.
+- Added compact previous-word control during study.
+- Set Quicksand as default font and persisted learner display name locally.
+- Added Cloud login state on Overview and italic 15px daily quote.
+- Updated visible app version and Service Worker cache to alpha.18.

@@ -1,4 +1,4 @@
-bzBunny 3.0 alpha.17
+bzBunny 3.0.0-alpha.18
 
 Run: open index.html in Chrome/Edge, or host the folder on GitHub Pages.
 FLAT LAYOUT: all images and sounds sit in the same folder as index.html (no assets folder).
@@ -25,3 +25,8 @@ Changes from alpha.13:
 - Color palette selection is compact and collapsible, without removing any of the 50 options.
 
 This is an alpha build. Back up data before replacing the previous version.
+
+
+Current version: bzBunny 3.0.0-alpha.18
+
+Deployment note alpha.18: upload the contents of this folder to the existing GitHub Pages repository root, keeping all media files beside index.html.
