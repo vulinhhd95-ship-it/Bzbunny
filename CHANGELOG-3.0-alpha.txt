@@ -31,3 +31,9 @@ bzBunny 3.0 alpha.14
 - Set Quicksand as default font and persisted learner display name locally.
 - Added Cloud login state on Overview and italic 15px daily quote.
 - Updated visible app version and Service Worker cache to alpha.18.
+
+
+[3.0.0-alpha.19] - 2026-12-02
+- Sắp xếp lại ba nút thao tác trên thẻ học theo thứ tự: Quay lại từ trước (↶), Tìm hình ảnh (🔍), Sửa từ (🔧).
+- Đặt ba nút thành các nút độc lập, nằm cạnh nhau theo chiều ngang; không chồng lấn hoặc lồng nhau.
+- Tăng phiên bản cache Service Worker để thiết bị nhận bản cập nhật mới.
