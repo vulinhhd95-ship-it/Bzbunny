@@ -1,3 +1,7 @@
+alpha.33
+- Thư viện diễn văn: bỏ 65 bài chỉ có link chưa tóm lược; còn 37 bài (30 tóm lược + 7 văn bản công cộng). Vòng "Diễn văn hôm nay" giờ là Ngày i/37.
+- Tổng quan: các thẻ thống kê hôm nay, kho từ, từ mới gần đây, huy hiệu chuỗi hiện mặc định; "7 ngày qua" ẩn mặc định. Chip "Hiện thêm" để mở/đóng, lựa chọn được nhớ. Sửa lỗi lồng thẻ HTML ở vùng thẻ phụ.
+
 3.0.0-alpha.27 — bảng màu và phản hồi trắc nghiệm
 - Bảng màu chữ dùng đúng 10 màu người dùng cung cấp; bảng màu nút bấm dùng đúng 4 màu.
 - Chỉ hiển thị ô màu vuông, không hiển thị mã HEX trong giao diện Bunny.
