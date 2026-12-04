@@ -1,7 +1,14 @@
-bzBunny 3.0.0-alpha.18
+bzBunny 3.0.0-alpha.21
 
 Run: open index.html in Chrome/Edge, or host the folder on GitHub Pages.
 FLAT LAYOUT: all images and sounds sit in the same folder as index.html (no assets folder).
+
+Changes from alpha.20:
+- Dashboard and personal roadmap: a more prominent route track with a hopping Bunny, red finish flag, and glowing carrot treasure.
+- Set the real learning pace to 15 words/day (one-time migration for an existing active route).
+- Study feedback uses rotating Bunny dialogue; removed the oversized full-width correctness strip and kept Continue close to the answer. Wrong-answer sound plays once; Continue uses the normal click sound.
+- Vocabulary display settings are grouped under one “Chế độ hiển thị” control; grid card sizes are Small, Medium, and Large.
+- Bunny Reader is unchanged.
 
 Changes from alpha.16:
 - Flat layout: every file (images, mp3, avatars) is in the same folder as index.html, matching the way files are uploaded to GitHub. Fixes missing images/sounds caused by paths pointing to a non-existent assets folder.
@@ -27,6 +34,6 @@ Changes from alpha.13:
 This is an alpha build. Back up data before replacing the previous version.
 
 
-Current version: bzBunny 3.0.0-alpha.18
+Current version: bzBunny 3.0.0-alpha.21
 
 Deployment note alpha.18: upload the contents of this folder to the existing GitHub Pages repository root, keeping all media files beside index.html.

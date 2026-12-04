@@ -1,3 +1,38 @@
+3.0.0-alpha.27 — bảng màu và phản hồi trắc nghiệm
+- Bảng màu chữ dùng đúng 10 màu người dùng cung cấp; bảng màu nút bấm dùng đúng 4 màu.
+- Chỉ hiển thị ô màu vuông, không hiển thị mã HEX trong giao diện Bunny.
+- Khi trả lời trắc nghiệm sai, lựa chọn sai được đánh dấu đỏ và đáp án đúng được đánh dấu xanh.
+
+3.0.0-alpha.27
+- Overview roadmap progress text stays aligned below the track, not under the treasure.
+- Removed no other route text; daily target setting remains unchanged.
+
+bzBunny 3.0.0-alpha.25 — sửa bố cục lộ trình (2026-12-03)
+- Tính vị trí Bunny từ tiến độ chính xác, không ép đứng ở mức tối thiểu 9%.
+- Đặt Bunny bên trong thanh tiến độ để thỏ và thanh dùng cùng hệ tọa độ.
+- Tách vùng thanh đường đi khỏi vùng rương báu; phần trăm hiển thị làm tròn nhưng vị trí dùng giá trị thực.
+
+bzBunny 3.0.0-alpha.23 — cập nhật theo phản hồi người dùng (2026-12-03)
+- Gỡ AI Writing Coach và Thêm từ mới khỏi sidebar; chức năng thêm từ vẫn có trong Kho từ.
+- Lộ trình dùng hình rương kho báu cà rốt do người dùng cung cấp tại vạch đích, nền checkerboard được chuyển thành trong suốt và thêm hiệu ứng phát sáng.
+- Bảng màu tùy chỉnh rút từ 50 xuống 12 lựa chọn, chia theo các sắc độ hồng, navy, trắng và đen; bố cục gọn hơn.
+- Giữ mặc định 15 từ mới/ngày.
+- Tăng cache version Service Worker để tải đúng bản mới và asset rương báu.
+
+3.0.0-alpha.21 (2026-12-03)
+- 15 từ/ngày được đặt làm nhịp mặc định; lộ trình đang hoạt động được chuyển một lần về 15/ngày.
+- Làm mới thanh lộ trình: thỏ di chuyển theo tiến độ, cờ đỏ và kho báu cà rốt phát sáng; đưa hành trình lên đầu trang lộ trình.
+- Học và kiểm tra: lời thoại Bunny luân phiên, bỏ thanh phản hồi dài, nút tiếp tục gần đáp án; âm sai chỉ phát một lần rồi nút tiếp tục dùng âm click thường.
+- Kho từ vựng: gom lựa chọn bảng/lưới và kích cỡ vào nút Chế độ hiển thị; kích cỡ lưới còn Nhỏ, Vừa, Lớn.
+- Bunny Reader chưa thay đổi.
+
+3.0.0-alpha.20 (2026-12-03)
+- Share to Bunny: select a word/sentence in Chrome (Android) -> Share -> Bunny (install Bunny to the home screen first). Tap the words to save; the sentence is kept as the example.
+- Vocabulary Library: removed Import/Export buttons (they live in Settings); split "Sort / Classify" into "Phan loai" and a small two-way arrow button that cycles 3 sort orders (newest added, recently studied, most forgotten) with a small popup showing the active order; added card sizes (Small/Medium/Large/Extra large) for the grid view.
+- Study: removed the "Theo lo trinh / Hoc tu moi / On tap" choice buttons; the three boxes (New words / Review / Needs reinforcement) are now big buttons that start a session directly, each with a "view word list" button, plus a "study everything on today's route" button. Counts follow the selected topic.
+- Fixed topics not showing words: topic names are now compared ignoring case, extra spaces and Unicode form; matching mode with fewer than 3 words falls back to flashcards; an empty session now explains why.
+- Re-applied the tablet speech fixes from alpha.18 (cancel/speak race, vi_VN/en_US codes, helpful message when no voice is installed).
+
 bzBunny 3.0.0-alpha.18
 - Flat file layout (no assets folder) so GitHub web upload works; all image/sound paths updated.
 - Service worker install tolerates missing files; cache name bumped.
@@ -37,3 +72,49 @@ bzBunny 3.0 alpha.14
 - Sắp xếp lại ba nút thao tác trên thẻ học theo thứ tự: Quay lại từ trước (↶), Tìm hình ảnh (🔍), Sửa từ (🔧).
 - Đặt ba nút thành các nút độc lập, nằm cạnh nhau theo chiều ngang; không chồng lấn hoặc lồng nhau.
 - Tăng phiên bản cache Service Worker để thiết bị nhận bản cập nhật mới.
+
+
+3.0.0-alpha.24
+- Fixed responsive roadmap layout: runner position is progress-based and stays on the track; finish flag/chest are reserved in a separate column.
+- Reused treasure-chest.png in both dashboard and roadmap.
+- Separated route adjustment button and progress meta to prevent overlap on narrow screens.
+
+
+3.0.0-alpha.26
+- Removed the redundant daily words-per-day label beneath the carrot treasure on the dashboard roadmap. Daily goal setting remains unchanged.
+
+alpha.28
+- Màu chữ / màu nút tùy chỉnh áp dụng cho toàn bộ ứng dụng (không chỉ phần Học); thêm nút "Dùng màu theo giao diện".
+- Thanh lộ trình thiết kế lại: thỏ xuất phát đúng 0%, rương báu được làm sạch nền, thẳng hàng với thanh.
+- Trạng thái từ (Chưa học / Đang học / Cần ôn / Đã nhớ tốt / Hay quên) giờ được suy ra từ lịch ôn; đổi trạng thái sẽ đặt lại lịch ôn nên tác động trực tiếp đến phần Học.
+
+alpha.29
+- Tổng quan thiết kế lại: donut lộ trình, rương kho báu có vầng sáng chuyển động, nút "Xem lộ trình chi tiết", lịch streak (chuỗi ngày học) ở góc phải, biểu đồ 7 ngày, thống kê dạng vòng, donut phân bổ 5 trạng thái từ.
+- Lộ trình thiết kế lại: đồng hồ nửa vòng, 5 mốc, thống kê dạng hình, chu kỳ học dạng đường thời gian, tùy chỉnh bằng nút chọn nhanh.
+- Chia sẻ từ Chrome (Android): chọn nhiều từ, tự điền nghĩa tiếng Việt / IPA / loại từ, lưu cả loạt vào chủ đề "Từ bài báo" kèm câu ví dụ và link nguồn.
+- Sửa lỗi lọc theo trạng thái "Đã nhớ tốt" trong Kho từ.
+
+alpha.30
+- Tổng quan: bỏ hai ô "Thêm từ mới" và "Lộ trình cá nhân" ở cuối; "Tra từ nhanh" thành thanh nhỏ ở góc phải, ngay trên lịch.
+- Thêm thẻ "Từ cần chú ý" (các từ hay quên) và bản đồ nhiệt 12 tuần gần đây.
+- Thẻ "Diễn văn hôm nay": mỗi ngày một bài, đủ vòng thì quay lại bài đầu. Ảnh tác giả lấy từ Wikipedia khi có mạng.
+- Thư viện diễn văn (nút "Tìm bài / Thư viện" và mục "Diễn văn" ở thanh bên): tìm kiếm, lọc theo chủ đề / trạng thái / mức, đánh dấu đã đọc, yêu thích, đọc ngẫu nhiên.
+- Bài thuộc phạm vi công cộng đọc ngay trong app và lưu từ vào chủ đề "Diễn văn"; bài còn bản quyền chỉ giữ liên kết tới trang gốc.
+- Dữ liệu diễn văn nằm ngay trong index.html, không cần file riêng.
+
+== alpha.31 ==
+- Diễn văn: 30 bài có bản quyền nay có "bài tóm lược" tiếng Anh (~300 từ, B1–B2) do Claude viết bằng lời của Claude, không phải nguyên văn diễn giả. Đọc ngay trong Bunny, bấm từ để lưu vào deck "Diễn văn".
+- Thẻ "Bài tóm lược" trên thẻ hôm nay và trong thư viện; nút phụ "Xem bài gốc ↗".
+- 65 bài còn lại vẫn là liên kết ("chỉ link"); 7 bài phạm vi công cộng đọc nguyên văn.
+
+== alpha.32 ==
+Tổng quan:
+- Câu quote chỉ còn chữ: in nghiêng, in đậm, màu hồng mặc định (đổi theo màu chủ đạo), không khung.
+- Bỏ bảng theo dõi 12 tuần và thẻ "Từ cần chú ý".
+- "Từ mới thêm gần đây" hiện 3 từ, chữ to hơn, giữ nút "Xem kho từ".
+- Thẻ Diễn văn dời vào cột phải, dưới lịch/thống kê (trên máy nhỏ vẫn nằm cuối trang).
+Học từ và kiểm tra:
+- 3 ô Từ mới / Ôn tập / Cần củng cố nhỏ lại (~80%), luôn 3 cột, có bunny chìm (vui / bình thản / buồn), nút "Học ngay" nhỏ ở giữa, biểu tượng ống nhòm cạnh số từ để xem danh sách.
+- "Từ mới" chỉ tính phần còn lại trong chỉ tiêu hôm nay (đã học 4/15 thì còn 11). Học xong thì ô mờ đi, hiện "✓ Đã xong hôm nay".
+- Khi xong lộ trình: dải "🎉 Hôm nay bạn đã xong lộ trình!" với nút "+5 từ mới" và "Luyện lại từ hay quên".
+- Bỏ nút "Bắt đầu phiên học". Phần thiết lập xếp 3 cột gọn hơn để vừa tablet.
