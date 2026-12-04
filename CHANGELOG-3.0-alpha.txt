@@ -1,3 +1,8 @@
+alpha.34
+- Khi đọc bài: bỏ gạch chân chấm quanh từ; nhấp từ chỉ đổi màu.
+- Tổng quan: thẻ Gợi ý từ vựng hôm nay nền trắng.
+- Máy tính: thẻ Diễn văn hôm nay thu gọn theo chiều cao nội dung, không còn khoảng trống.
+
 alpha.33
 - Thư viện diễn văn: bỏ 65 bài chỉ có link chưa tóm lược; còn 37 bài (30 tóm lược + 7 văn bản công cộng). Vòng "Diễn văn hôm nay" giờ là Ngày i/37.
 - Tổng quan: các thẻ thống kê hôm nay, kho từ, từ mới gần đây, huy hiệu chuỗi hiện mặc định; "7 ngày qua" ẩn mặc định. Chip "Hiện thêm" để mở/đóng, lựa chọn được nhớ. Sửa lỗi lồng thẻ HTML ở vùng thẻ phụ.
