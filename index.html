@@ -623,6 +623,45 @@ body .home-greeting .daily-quote,body[data-theme] .home-greeting .daily-quote{ba
 @media (max-width:640px){.study-options-new .segmented{flex-wrap:wrap}}
 .h2-side .sp-body .small-muted{display:none}
 @media (min-width:641px) and (max-width:900px){.study-group .sg-title{font-size:16.5px;white-space:nowrap}.study-group .sg-count{flex-wrap:nowrap}}
+/* ===== tablet (641-1000px): bố cục gọn, ít cuộn ===== */
+@media (min-width:641px) and (max-width:1000px){
+.home2{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"greet greet" "route route" "dict streak" "last7 streak" "badge streak" "rest rest" "speech speech";grid-template-rows:auto auto auto auto 1fr auto auto;gap:14px 16px}
+.h2-sidetop{display:contents}
+.h2-sidetop>.home-dict{grid-area:dict}.h2-sidetop>.hx-streak{grid-area:streak}
+.h2-sidetop>.hx-card:not(.hx-streak):not(.hx-badge){grid-area:last7}.h2-sidetop>.hx-badge{grid-area:badge}
+.h2-greet .home-greeting h1{font-size:25px!important}
+.h2-rest{gap:14px}
+}
+/* ===== màn hình vừa (tablet ngang, laptop nhỏ): gọn thẻ ===== */
+@media (min-width:641px) and (max-width:1400px){
+/* route card */
+.hx-route{padding:14px 20px;gap:18px}.hx-donut-big{width:124px;height:124px}.hx-donut-big svg{width:100%;height:100%}
+.hx-donut-c b.pink{font-size:27px}.hx-donut-c small{font-size:10px;margin-top:3px}
+.hx-route-body h2{font-size:19px;margin:2px 0 3px}.hx-route-body p{margin:0 0 8px;font-size:13px}
+.hx-chips{gap:8px}.hx-chips div{padding:6px 10px;border-radius:12px}.hx-chips small{font-size:11px}.hx-chips b{font-size:14px}
+.hx-cta{margin-top:10px;padding:8px 16px;font-size:13.5px}
+.hx-glow.lg{width:118px;height:118px;margin:-8px -4px -8px 0}
+/* streak calendar compact */
+.hx-streak{padding:14px 16px}.hx-streak-num{font-size:22px}.hx-flame{width:40px;height:40px;border-radius:13px}
+.hx-cal-nav{margin:8px 2px 6px}.hx-cal-nav button{width:28px;height:28px}
+.hx-cd{height:29px;font-size:12px;border-radius:9px}.hx-cal-grid{gap:3px}
+.hx-legend{margin-top:8px}.hx-bunny-msg{margin-top:8px;font-size:12px;padding:8px 10px}
+.h2-sidetop>.hx-card:not(.hx-streak):not(.hx-badge){padding:14px 16px}.hx-bars{height:80px;margin-top:6px}
+.hx-badge{align-self:stretch}
+.hx-dictbar{padding:4px 4px 4px 12px}
+/* daily word + tiles + status */
+.daily-word-card{min-height:0!important;padding:12px 20px!important;gap:16px!important;grid-template-columns:96px minmax(0,1fr)!important}
+.daily-bunny img{width:88px!important;height:88px!important}
+.daily-word-card:after{display:none}
+.hx-tiles{gap:10px}.hx-tile{padding:12px 14px}.hx-tile-b{margin-top:6px;gap:10px}
+.hx-ring svg{width:64px;height:64px}
+.hx-status{gap:20px;padding:14px 18px}.hx-donut{width:104px;height:104px}.hx-donut svg{width:100%;height:100%}
+.hx-recent .hx-rw{padding:10px 4px}.hx-rw-t{flex:0 0 150px;font-size:20px}.hx-rw-m{font-size:16px}
+.hx-recent{padding:14px 18px}
+.h2-side .sp-card,.sp-card{padding:16px 20px}
+.sp-quote{font-size:17px;line-height:1.65}
+.sp-head{row-gap:6px}
+}
 
 </style>
 </head>

@@ -118,3 +118,4 @@ Học từ và kiểm tra:
 - "Từ mới" chỉ tính phần còn lại trong chỉ tiêu hôm nay (đã học 4/15 thì còn 11). Học xong thì ô mờ đi, hiện "✓ Đã xong hôm nay".
 - Khi xong lộ trình: dải "🎉 Hôm nay bạn đã xong lộ trình!" với nút "+5 từ mới" và "Luyện lại từ hay quên".
 - Bỏ nút "Bắt đầu phiên học". Phần thiết lập xếp 3 cột gọn hơn để vừa tablet.
+- Tablet: Tổng quan bố cục gọn hơn (route, lịch, 7 ngày, huy hiệu xếp 2 cột; thẻ nhỏ lại), giảm ~25% độ dài trang; sửa tràn ngang nhẹ ở màn hình ~800px.
