@@ -688,6 +688,18 @@ body .home-greeting .daily-quote,body[data-theme] .home-greeting .daily-quote{ba
 .share-word,.share-word.known,.share-word.known.st-mastered,.share-word.known.st-forgotten,.share-word.known.st-learning,.share-word.known.st-review{border-bottom:0!important}
 .daily-word-card{background:#fff!important}.daily-word-card:after{display:none!important}
 @media (min-width:1001px){.h2-side .h2-speech{flex:0 0 auto}.h2-side .sp-card{flex:1 1 auto;min-width:0;align-self:flex-start;width:100%}.h2-side .sp-actions{margin-top:14px;padding-top:0}}
+
+/* alpha.35 tablet: thẻ gợi ý từ không nền, không ngắt chữ */
+@media (min-width:641px) and (max-width:1000px){
+.home2 .h2-rest>.daily-word-card{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;text-align:center!important;gap:6px!important;padding:6px 8px!important}
+.home2 .h2-rest>.daily-word-card .daily-bunny{flex:0 0 auto;width:130px;height:130px;margin:0 auto}
+.home2 .h2-rest>.daily-word-card .daily-bunny img{width:100%;height:100%;object-fit:contain}
+.home2 .h2-rest>.daily-word-card .daily-word-copy{width:100%;display:flex;flex-direction:column;align-items:center;gap:4px}
+.home2 .h2-rest>.daily-word-card .daily-word-copy>*{max-width:100%;margin:0}
+.home2 .h2-rest>.daily-word-card .eyebrow{font-size:14px}
+.home2 .h2-rest>.daily-word-card b{font-size:17px;line-height:1.35;text-wrap:balance}
+.home2 .h2-rest>.daily-word-card p{font-size:14px;line-height:1.4;text-wrap:balance}
+.home2 .h2-rest>.daily-word-card .btn{margin-top:6px;white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -971,7 +983,8 @@ function shareStartCard(g,k){const st=shareState,c={term:g.term,ipa:'',pos:'',me
  fetchWordInfo(g.term).then(info=>{if(shareState&&shareState.cards[k]===c){c.ipa=info.ipa;c.pos=info.pos;c.meanings=info.meanings;c.chosen=info.meanings.slice(0,1);c.state=(info.meanings.length||info.ipa)?'ok':'none';renderShareDialog()}}).catch(()=>{if(shareState&&shareState.cards[k]===c){c.state='none';renderShareDialog()}});return c}
 function shareSync(){const st=shareState,keep={};shareGroups().forEach(g=>{const k=g.term.toLowerCase();keep[k]=st.cards[k]||shareStartCard(g,k)});st.cards=keep}
 function shareKeys(){return Object.keys(shareState.cards)}
-function renderShareDialog(){
+function renderShareDialog(){const _m=document.getElementById('modal');const _q=['.share-text','.sh-text','.sh-basket','.sh-grid'];const _keep=_q.map(q=>{const e=_m&&_m.querySelector(q);return e?e.scrollTop:0});const _mt=_m?_m.scrollTop:0;_renderShareDialog();const _m2=document.getElementById('modal');if(!_m2)return;_q.forEach((q,i)=>{const e=_m2.querySelector(q);if(e&&_keep[i])e.scrollTop=_keep[i]});if(_mt)_m2.scrollTop=_mt}
+function _renderShareDialog(){
  const st=shareState;if(!st)return;shareSync();const keys=shareKeys(),cards=keys.map(k=>st.cards[k]);
  const known=new Map(words().map(w=>[w.term.trim().toLowerCase(),wordStatusKey(w)]));
  const body=st.tokens.map((t,i)=>{if(!t.w)return esc(t.t).replace(/\n/g,'<br>');const kn=!t.sel&&known.get(t.t.toLowerCase());return '<span class="share-word'+(t.sel?' sel':'')+(kn?' known st-'+kn:'')+'" role="button" tabindex="0" onclick="shareToggle('+i+')" onkeydown="if(event.key===\'Enter\')shareToggle('+i+')">'+esc(t.t)+'</span>'}).join('');

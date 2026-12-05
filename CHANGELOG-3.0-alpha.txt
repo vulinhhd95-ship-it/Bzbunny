@@ -1,3 +1,7 @@
+alpha.35
+- Tablet: thẻ Gợi ý từ vựng hôm nay không còn nền/viền trắng, bunny ở trên, chữ căn giữa, không ngắt dòng lẻ.
+- Đọc diễn văn: nhấp từ để lưu không còn làm bài cuộn về đầu.
+
 alpha.34
 - Khi đọc bài: bỏ gạch chân chấm quanh từ; nhấp từ chỉ đổi màu.
 - Tổng quan: thẻ Gợi ý từ vựng hôm nay nền trắng.
