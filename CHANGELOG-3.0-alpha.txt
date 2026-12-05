@@ -1,3 +1,23 @@
+alpha.40 - Banner xong lộ trình bỏ khung
+- Bỏ nền, viền và góc bo xanh nhạt quanh dòng chữ; chỉ còn chữ và hai nút xanh/cam.
+
+alpha.39 - Logic carrot mới, banner xong lộ trình
+- Carrot: từ trả lời đúng ở phiên sau mà chưa giữ carrot thì +1 (kể cả từ từng quên); trả lời sai khi đang giữ carrot thì -1; sai tiếp khi không còn carrot thì không trừ thêm. Áp dụng cho cả từ đã nhớ tốt.
+- Tiến độ lộ trình (ví dụ 120/9.000 từ) đi cùng carrot: quên thì lùi 1 từ, nhớ lại thì tiến 1 từ.
+- Đồng bộ cloud: carrot và tiến độ lấy theo thiết bị có hoạt động carrot mới nhất (vì giờ có thể giảm).
+- Banner "Hôm nay bạn đã xong lộ trình": gọn hơn; "+5 từ mới" nút xanh lá, "Luyện lại từ hay quên" nút cam.
+
+alpha.38 - Giảm nút bo tròn, sửa lỗi bố cục
+- Thanh trên: "＋ Thêm từ" thành nút "＋" nhỏ; đồng hồ bỏ giây, ẩn trên điện thoại.
+- Thẻ Diễn văn: giữ "Đọc bài tóm lược", các nút còn lại thành biểu tượng (🔍 ↗ ✓ ♡).
+- Tổng quan: "Hiện thêm" là một menu tích chọn; "Xem kho từ" thành chữ gạch chân.
+- Kho từ: bỏ nút "Thêm từ mới" trùng; Bỏ chọn/Phân loại/Xóa chỉ hiện khi đã chọn từ; ▶ thành biểu tượng nhỏ; loại từ thành chữ, trạng thái thành chấm màu.
+- Hay quên đổi sang màu đỏ hồng, tách khỏi Cần ôn (cam).
+- Lộ trình: thẻ "Từ đang hay quên" lấy theo trạng thái Hay quên; các lựa chọn mục tiêu thành thanh chọn liền nhau.
+- Cài đặt: bảng màu thành ô tròn, giao diện thành thanh chọn, nút thử giọng gọn lại; sửa nhãn phiên bản (alpha.38).
+- Desktop: thanh bên rộng cố định 232px ở mọi trang. Điện thoại: thanh điều hướng dưới đáy, thanh trên gọn, ô tìm kiếm/lọc Kho từ xuống dòng.
+- Chiều cao ô nhập liệu đồng nhất.
+
 alpha.37 — sửa đồng bộ Cloud
 - Gốc lỗi: tự đồng bộ khi mở app / mỗi 30 giây / khi quay lại tab chưa từng được bật; còn sao lưu tự động sau mỗi lần lưu thì đẩy thẳng lên và đè Cloud. Đã sửa cả hai.
 - Đồng bộ 3 bước: so với lần đồng bộ trước. Chỉ máy này đổi -> đẩy lên; chỉ Cloud đổi -> kéo về; cả hai cùng đổi -> ghép (từ theo id, lịch sử học gộp, từ xoá được nhớ).
