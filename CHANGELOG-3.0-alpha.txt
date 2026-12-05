@@ -1,3 +1,17 @@
+alpha.37 — sửa đồng bộ Cloud
+- Gốc lỗi: tự đồng bộ khi mở app / mỗi 30 giây / khi quay lại tab chưa từng được bật; còn sao lưu tự động sau mỗi lần lưu thì đẩy thẳng lên và đè Cloud. Đã sửa cả hai.
+- Đồng bộ 3 bước: so với lần đồng bộ trước. Chỉ máy này đổi -> đẩy lên; chỉ Cloud đổi -> kéo về; cả hai cùng đổi -> ghép (từ theo id, lịch sử học gộp, từ xoá được nhớ).
+- Tự đồng bộ khi mở app, mỗi 30 giây, khi quay lại tab, khi có mạng lại, và khi chuyển tab/tắt màn hình.
+- Không kéo/ghép dữ liệu khi đang trong phiên học.
+- Tổng quan: nút đồng bộ nhỏ cạnh nhãn đăng nhập, hiện giờ đồng bộ gần nhất. Nút ở Cài đặt giữ nguyên.
+
+alpha.36
+- Thống nhất logic trạng thái từ: Chưa học = Học từ mới; Hay quên = sai ít nhất 1 lần ở phiên học gần nhất; Cần ôn = đã học, chưa nhớ tốt; Đã nhớ tốt = trong chu kỳ 21 ngày.
+- Bỏ trạng thái "Đang học" (bộ lọc, form sửa từ, đổi hàng loạt, biểu đồ Tổng quan).
+- Từ Đã nhớ tốt không còn xuất hiện trong Học và kiểm tra (kể cả Cần củng cố, Gợi ý từ hôm nay). Đổi tay sang Đã nhớ tốt xoá các lần sai cũ.
+- Cần củng cố lấy theo trạng thái Hay quên (không còn tính 7 ngày qua).
+- Kho từ: thêm cách sắp xếp "Từ đã nhớ tốt lên trước".
+
 alpha.35
 - Tablet: thẻ Gợi ý từ vựng hôm nay không còn nền/viền trắng, bunny ở trên, chữ căn giữa, không ngắt dòng lẻ.
 - Đọc diễn văn: nhấp từ để lưu không còn làm bài cuộn về đầu.
