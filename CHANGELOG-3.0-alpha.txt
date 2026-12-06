@@ -1,3 +1,6 @@
+alpha.46
+- Thanh trên gọn hơn: đăng nhập và sao lưu gộp thành một chip ☁ + dấu trạng thái; chạm để xem email, giờ sao lưu và Đồng bộ ngay. Giữ nguyên ngày giờ.
+
 alpha.45
 - Sửa sidebar khi xoay tablet ngang: luôn mở rộng đầy đủ ở màn hình rộng, tự đổi lại khi xoay dọc
 
