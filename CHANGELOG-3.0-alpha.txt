@@ -1,3 +1,6 @@
+alpha.44
+- Chip đăng nhập và sao lưu chuyển lên thanh trên, cạnh ngày giờ (điện thoại chỉ hiện "Đã đăng nhập" và giờ sao lưu)
+
 alpha.43
 - Màn hình chờ hiện khoảng 3 giây để ngắm bunny lâu hơn
 
