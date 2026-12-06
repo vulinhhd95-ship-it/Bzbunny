@@ -1,3 +1,6 @@
+alpha.47
+- Hộp đám mây: trạng thái và email xuống dòng gọn gàng, không bị ngắt chữ
+
 alpha.46
 - Thanh trên gọn hơn: đăng nhập và sao lưu gộp thành một chip ☁ + dấu trạng thái; chạm để xem email, giờ sao lưu và Đồng bộ ngay. Giữ nguyên ngày giờ.
 
