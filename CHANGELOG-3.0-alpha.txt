@@ -1,3 +1,6 @@
+alpha.45
+- Sửa sidebar khi xoay tablet ngang: luôn mở rộng đầy đủ ở màn hình rộng, tự đổi lại khi xoay dọc
+
 alpha.44
 - Chip đăng nhập và sao lưu chuyển lên thanh trên, cạnh ngày giờ (điện thoại chỉ hiện "Đã đăng nhập" và giờ sao lưu)
 
