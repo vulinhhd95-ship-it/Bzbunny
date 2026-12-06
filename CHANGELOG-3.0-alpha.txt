@@ -1,3 +1,16 @@
+alpha.42
+- Quote mới của app: "Learn to earn… carrots!"
+- Tablet: sidebar hiện lại tên mục, có nút ☰/✕ thu gọn - mở rộng (nhớ lựa chọn)
+- Icon mới: đầu bunny to, rõ nét (kèm bản maskable); nền splash của Android khớp màu icon
+- Màn hình mở app (splash) trong app: bunny, hào quang, cà rốt rơi, quote, thanh tải ~1,5 giây
+- Gồm cả các sửa lỗi alpha.41
+
+alpha.41 - Sửa lỗi sau khi xong lộ trình, lỗi lưu từ trong Diễn văn
+- "+5 từ mới" sau khi xong lộ trình đã chạy lại (thiếu lựa chọn "Học thêm" trong bộ chọn phiên học).
+- Hai nút trên banner chỉ hiện khi có từ để học; "Luyện lại từ hay quên" kèm số từ.
+- "Lưu tất cả" trong hộp "Lưu từ vào Bunny" ở Diễn văn: sửa lỗi biến chưa khai báo làm lưu thất bại.
+- Tránh lỗi "Lưu thất bại: updateSyncChip is not defined" khi mạng chậm lúc mở app.
+
 alpha.40 - Banner xong lộ trình bỏ khung
 - Bỏ nền, viền và góc bo xanh nhạt quanh dòng chữ; chỉ còn chữ và hai nút xanh/cam.
 
