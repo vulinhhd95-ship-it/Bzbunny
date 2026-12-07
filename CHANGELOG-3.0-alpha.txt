@@ -1,3 +1,10 @@
+alpha.48
+- Từ hay quên: trả lời sai ở lần học gần nhất (hoặc tự đánh dấu) là "Hay quên"; trả lời đúng một lần là về "Cần ôn", không hiện lại trong ngày
+- Ô Ôn tập không đếm trùng từ hay quên (chỉ nằm ở Cần củng cố); "Học theo lộ trình" vẫn gồm các từ này
+- Từ mới thêm lẻ (tra từ điển, thêm tay, chọn từ trong Diễn văn) được học trước, mới nhất trước, trong chỉ tiêu mỗi ngày; từ nhập bảng tính xếp sau
+- Tổng quan: thẻ Lộ trình mới "Đường tới kho báu" (ngày / đêm theo giao diện), 5 chặng Thỏ Khởi Động - Nhảy Cao - Tăng Tốc - Tinh Anh - Chinh Phục; tên mốc hiện khi rê chuột / chạm vào cờ
+- Trang Lộ trình chi tiết dùng cùng 5 chặng; sửa các câu giải thích "7 ngày qua"
+
 alpha.47
 - Hộp đám mây: trạng thái và email xuống dòng gọn gàng, không bị ngắt chữ
 
