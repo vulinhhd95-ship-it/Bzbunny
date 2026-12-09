@@ -1,3 +1,16 @@
+alpha.50
+- Liên kết từ gần nghĩa / trái nghĩa: hộp nhắc khi lưu từ thêm lẻ, mục riêng trong chi tiết từ (chạm để mở, × để gỡ, + Liên kết thêm), nút "Tìm từ liên quan" trong Kho từ
+- Khi học: trắc nghiệm không lấy từ gần nghĩa làm đáp án nhiễu; ghép cặp không xếp hai từ gần nghĩa chung nhóm; dạng gõ nhắc khi gõ từ gần nghĩa / trái nghĩa
+- Cụm từ đi kèm: lọc bỏ cụm vô nghĩa, tự gợi ý cho từ chưa có, nút "Gợi ý thêm" (dùng Gemini nếu có key)
+- Thẻ gọn: mặt sau chỉ nghĩa Việt, một dòng định nghĩa Anh, ảnh; nút ⓘ mở chi tiết. Ảnh thêm mới tự cắt vuông 480px
+- Chế độ học từ mới: "Học từ này", ô Từ mới và từ mới trong lộ trình đều qua thẻ học; "Đã hiểu" chuyển sang Cần ôn, chưa có carrot; kiểm tra sai lần đầu vẫn là Cần ôn
+- Từ khó nhớ (≥4 âm tiết, nghĩa trừu tượng, sai ≥2 lần; đạt 2 dấu hiệu) có nhãn và ô Mẹo nhớ; tự đánh dấu / bỏ đánh dấu; ô mẹo nhớ riêng
+- Dạng bài mới "Điền cụm từ": câu ≤10 từ, 3 đáp án tiếng Anh; câu tạo bằng Gemini hoặc câu ví dụ ngắn, sửa / tạo lại trong chi tiết từ
+
+alpha.49
+- Thống nhất một con số: tiến độ lộ trình = tổng carrot (gồm cả carrot có trước khi bắt đầu lộ trình)
+- Tự chuyển một từ đã ghi điểm về "Từ mới" trong Kho từ giờ trừ 1 carrot (trước đây chỉ lùi tiến độ)
+
 alpha.48
 - Từ hay quên: trả lời sai ở lần học gần nhất (hoặc tự đánh dấu) là "Hay quên"; trả lời đúng một lần là về "Cần ôn", không hiện lại trong ngày
 - Ô Ôn tập không đếm trùng từ hay quên (chỉ nằm ở Cần củng cố); "Học theo lộ trình" vẫn gồm các từ này
