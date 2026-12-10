@@ -1,3 +1,13 @@
+alpha.51
+- Tra từ điển tự nhận diện: gõ tiếng Việt có dấu thì tra Việt → Anh (tìm trong kho, Wiktionary, Gemini nếu có key), gõ tiếng Anh thì tra như cũ; áp dụng cả ô tra nhanh ở Tổng quan
+- Thẻ học từ mới mới: tablet dọc gọn một cột, ảnh nhỏ cạnh từ; màn hình rộng chia 2 cột (ảnh căn giữa bên phải, Mẹo nhớ bên trái); nhãn Từ khó nhớ cạnh từ; giữ 3 nút ↶ 🔍 🔧; nút "Đã hiểu" to hơn, ở giữa
+- Âm thanh mới khi bấm "Đã hiểu" (dừng âm cũ, nhỏ hơn một chút, theo nút bật/tắt âm thanh)
+- Chi tiết từ rút gọn: bỏ đồng/trái nghĩa từ điển và "Câu của bạn" khỏi màn hình, gộp Ví dụ + câu điền cụm từ thành "Câu ví dụ", ẩn ô trống; tạo câu mới thì câu cũ chuyển xuống "Ví dụ khác"
+- Nút "✨ Hỏi Gemini": chép sẵn câu hỏi, mở Gemini, dán câu trả lời để app tách cụm từ và câu
+- "Điền cụm từ" rời khỏi Dạng bài và chế độ trộn; thay bằng bài "Luyện cụm từ" riêng (10 câu, có dòng giải thích, không tính carrot, không đổi lịch ôn)
+- Gợi ý cụm từ hỏi theo loại từ, bỏ cụm vô nghĩa kiểu "theoretical practical"
+- Gemini API key chuyển vào Cài đặt; báo lỗi Gemini rõ lý do; xóa phần code thừa của trang Luyện viết
+
 alpha.50
 - Liên kết từ gần nghĩa / trái nghĩa: hộp nhắc khi lưu từ thêm lẻ, mục riêng trong chi tiết từ (chạm để mở, × để gỡ, + Liên kết thêm), nút "Tìm từ liên quan" trong Kho từ
 - Khi học: trắc nghiệm không lấy từ gần nghĩa làm đáp án nhiễu; ghép cặp không xếp hai từ gần nghĩa chung nhóm; dạng gõ nhắc khi gõ từ gần nghĩa / trái nghĩa
