@@ -1,3 +1,14 @@
+alpha.54
+- Dữ liệu & cài đặt chia 4 mục (Đồng bộ & dữ liệu, Hồ sơ, Giao diện & âm thanh, Nâng cao), chọn bằng menu con ngay dưới mục Cài đặt trên sidebar; tablet dọc thì menu con bật ra cạnh dải biểu tượng
+- Mục Phiên bản hiện số phiên bản và "Có gì mới" lấy từ nhật ký thay đổi (thay đoạn mô tả cũ ghi sai chu kỳ ôn)
+- Phiên Ôn tập / Học theo lộ trình lấy đúng số từ trong ô Ôn tập (đã áp trần mỗi ngày)
+- Giọng đọc: dùng giọng online của Google trên mọi máy, không cần cài giọng; mất mạng thì tạm dùng giọng có sẵn của máy. Mục Giọng đọc trong Cài đặt chỉ còn 2 nút thử
+- Âm thanh khi mở app trên màn hình chờ (app cài trên tablet)
+- Thẻ học từ mới trên tablet dọc: ảnh vuông riêng một cột bên phải, chữ phụ nhỏ lại, khung mẹo nhớ trải hết bề ngang, nhãn Từ khó nhớ lên dòng trên cùng, nút thay ảnh thu thành biểu tượng 📋
+
+alpha.53.2
+- Tablet dọc: ảnh minh họa trên thẻ học từ mới to hơn (168px) và nằm thấp xuống, không còn chờm vào các nút ↶ 🔍 🔧
+
 alpha.53.1
 - Sửa ảnh trên thẻ học từ mới bị cắt thành hình chữ nhật: ảnh luôn vuông (máy tính 260px, tablet dọc 112px)
 - Khung sửa từ: hàng nút Hủy / Lưu luôn dính ở đáy khung, không bị khuất khi tablet xoay ngang
