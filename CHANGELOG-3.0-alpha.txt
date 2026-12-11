@@ -1,3 +1,11 @@
+alpha.55
+- Mục Diễn văn được thay bằng Đọc báo: bài tiếng Anh mới nhất từ The Guardian theo chủ đề Pháp luật, Tâm lý, Đời sống, Thể thao (bật thêm Kinh doanh, Thế giới, Công nghệ, Khoa học bằng nút ＋ Chủ đề); có ⭐ Đã lưu
+- Đọc bài: chạm từ hoặc các từ liền nhau để bỏ vào Giỏ từ (giống hộp Lưu từ vào Bunny cũ), Lưu tất cả vào chủ đề "Đọc báo · …", câu trong bài thành câu ví dụ, ghi kèm nguồn bài. Tablet dọc: Giỏ từ là thanh dưới đáy
+- Từ biến đổi (welcomed, rules) tự tra và lưu theo dạng gốc (welcome, rule)
+- Nút Nghe đọc cả bài bằng giọng online; ⭐ Lưu bài; ↗ Mở bài gốc; ✓ Đọc xong
+- Tổng quan: thẻ "Bài báo hôm nay" thay thẻ Diễn văn, chủ đề luân phiên mỗi ngày, nút ‹ › đổi bài
+- Cài đặt → Nâng cao: ô dán Guardian API key (chưa có thì dùng mã thử); bài tải về được lưu tạm vài giờ trên máy cho đỡ tốn lượt
+
 alpha.54
 - Dữ liệu & cài đặt chia 4 mục (Đồng bộ & dữ liệu, Hồ sơ, Giao diện & âm thanh, Nâng cao), chọn bằng menu con ngay dưới mục Cài đặt trên sidebar; tablet dọc thì menu con bật ra cạnh dải biểu tượng
 - Mục Phiên bản hiện số phiên bản và "Có gì mới" lấy từ nhật ký thay đổi (thay đoạn mô tả cũ ghi sai chu kỳ ôn)
