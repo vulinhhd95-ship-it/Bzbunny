@@ -1,3 +1,10 @@
+alpha.53
+- Tra Việt → Anh nhanh hơn: hiện ngay kết quả trong kho và Google Dịch, ghi chú Gemini (nếu có key) bổ sung sau; bỏ MyMemory và Wiktionary
+- Gợi ý khi gõ tiếng Việt: từ trong kho hiện ngay, từ Google Dịch hiện sau khi ngừng gõ một chút, kèm loại từ / nghĩa
+- Nút 👁 xem / ẩn ở các ô mật khẩu và khóa trong Cài đặt (mật khẩu cloud, publishable key, Gemini API key)
+- Gemini: khi máy chủ bận hoặc hết lượt, tự thử lại và chuyển sang mẫu dự phòng Gemini 3.7 Flash; thông báo lỗi ghi rõ mã lỗi
+- Dữ liệu cụm từ và câu luyện đợt 1 (enrich/cumtu.json) cho 379 từ trong kho; app tự điền cả cho các từ trùng tên
+
 alpha.52
 - Lịch ôn mới: ôn sau 1 → 4 → 10 → 30 ngày, sau đó 2 tháng/lần; đúng 2 lần liền thì nhảy cóc một mốc; mỗi ngày ôn tối đa 40 từ (chỉnh trong Lộ trình cá nhân), ưu tiên từ hay quên và quá hạn lâu; từ cần ôn vượt trần thì giảm từ mới hôm đó (còn 10, hoặc 5). Từ cũ giữ nguyên mốc và ngày hẹn
 - Mọi thẻ đang học chỉ còn ↶ · 🔍 · 🔧; 🔧 mở ngay khung sửa từ đầy đủ (dùng chung với Chỉnh sửa trong Kho từ), có Mẹo nhớ, Câu ví dụ (tạo bằng Gemini), Ví dụ khác, Ảnh

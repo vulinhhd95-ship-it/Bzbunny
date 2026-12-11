@@ -1,0 +1,6827 @@
+{
+"version": "2026-12-11-1",
+"items": [
+{
+"term": "cash‑strapped",
+"colls": [
+{
+"p": "cash-strapped family",
+"vi": "gia đình eo hẹp tiền bạc"
+},
+{
+"p": "cash-strapped hospital",
+"vi": "bệnh viện thiếu kinh phí"
+}
+],
+"s": "The cash‑strapped school could not afford new computers.",
+"d": [
+"well-dressed",
+"short-tempered"
+]
+},
+{
+"term": "polished",
+"colls": [
+{
+"p": "polished floor",
+"vi": "sàn nhà bóng loáng"
+},
+{
+"p": "polished performance",
+"vi": "phần trình diễn trau chuốt"
+}
+],
+"s": "She gave a polished presentation to the board.",
+"d": [
+"crowded",
+"sleepy"
+]
+},
+{
+"term": "misleading",
+"colls": [
+{
+"p": "misleading information",
+"vi": "thông tin gây hiểu nhầm"
+},
+{
+"p": "misleading advertisement",
+"vi": "quảng cáo gây nhầm lẫn"
+}
+],
+"s": "The court fined the company for misleading advertising.",
+"d": [
+"generous",
+"careful"
+]
+},
+{
+"term": "enhance",
+"colls": [
+{
+"p": "enhance the quality",
+"vi": "nâng cao chất lượng"
+},
+{
+"p": "enhance your skills",
+"vi": "nâng cao kỹ năng"
+}
+],
+"s": "Good lighting can enhance the beauty of a room.",
+"d": [
+"borrow",
+"delay"
+]
+},
+{
+"term": "texture",
+"colls": [
+{
+"p": "smooth texture",
+"vi": "kết cấu mịn"
+},
+{
+"p": "soft texture",
+"vi": "kết cấu mềm"
+}
+],
+"s": "This bread has a soft and airy texture.",
+"d": [
+"journey",
+"salary"
+]
+},
+{
+"term": "boost",
+"colls": [
+{
+"p": "boost sales",
+"vi": "đẩy mạnh doanh số"
+},
+{
+"p": "boost confidence",
+"vi": "tăng sự tự tin"
+}
+],
+"s": "The new policy aims to boost local tourism.",
+"d": [
+"argue",
+"divorce"
+]
+},
+{
+"term": "induce",
+"colls": [
+{
+"p": "induce sleep",
+"vi": "gây buồn ngủ"
+},
+{
+"p": "induce labour",
+"vi": "kích thích chuyển dạ"
+}
+],
+"s": "Some medicines can induce drowsiness in drivers.",
+"d": [
+"repair",
+"admire"
+]
+},
+{
+"term": "AI slop",
+"colls": [
+{
+"p": "generate AI slop",
+"vi": "tạo ra nội dung AI rác"
+},
+{
+"p": "flood of AI slop",
+"vi": "tràn ngập nội dung AI rác"
+}
+],
+"s": "Social media feeds are full of AI slop these days.",
+"d": [
+"Fresh air",
+"Fine print"
+]
+},
+{
+"term": "nauseating",
+"colls": [
+{
+"p": "nauseating smell",
+"vi": "mùi gây buồn nôn"
+},
+{
+"p": "nauseating sight",
+"vi": "cảnh tượng ghê tởm"
+}
+],
+"s": "A nauseating smell came from the old fridge.",
+"d": [
+"delightful",
+"punctual"
+]
+},
+{
+"term": "uncanny",
+"colls": [
+{
+"p": "uncanny resemblance",
+"vi": "sự giống nhau kỳ lạ"
+},
+{
+"p": "uncanny ability",
+"vi": "khả năng kỳ lạ"
+}
+],
+"s": "She bears an uncanny resemblance to her grandmother.",
+"d": [
+"obvious",
+"expensive"
+]
+},
+{
+"term": "clout",
+"colls": [
+{
+"p": "political clout",
+"vi": "ảnh hưởng chính trị"
+},
+{
+"p": "financial clout",
+"vi": "sức mạnh tài chính"
+}
+],
+"s": "The union has enough political clout to change laws.",
+"d": [
+"furniture",
+"weather"
+]
+},
+{
+"term": "devotion",
+"colls": [
+{
+"p": "devotion to duty",
+"vi": "sự tận tụy với nhiệm vụ"
+},
+{
+"p": "deep devotion",
+"vi": "sự tận tâm sâu sắc"
+}
+],
+"s": "Her devotion to her clients earned their trust.",
+"d": [
+"allergy",
+"invitation"
+]
+},
+{
+"term": "pool",
+"colls": [
+{
+"p": "pool resources",
+"vi": "góp chung nguồn lực"
+},
+{
+"p": "pool money",
+"vi": "góp tiền chung"
+}
+],
+"s": "The three firms agreed to pool their resources.",
+"d": [
+"hide",
+"waste"
+]
+},
+{
+"term": "widower",
+"colls": [
+{
+"p": "recent widower",
+"vi": "người mới góa vợ"
+},
+{
+"p": "lonely widower",
+"vi": "người góa vợ cô đơn"
+}
+],
+"s": "After his wife died, the widower lived alone.",
+"d": [
+"bachelor",
+"tenant"
+]
+},
+{
+"term": "outing",
+"colls": [
+{
+"p": "family outing",
+"vi": "chuyến đi chơi gia đình"
+},
+{
+"p": "school outing",
+"vi": "chuyến dã ngoại của trường"
+}
+],
+"s": "We planned a family outing to the beach.",
+"d": [
+"argument",
+"invoice"
+]
+},
+{
+"term": "pace",
+"colls": [
+{
+"p": "at a steady pace",
+"vi": "với tốc độ đều đặn"
+},
+{
+"p": "pick up the pace",
+"vi": "tăng tốc"
+}
+],
+"s": "The project is moving at a steady pace.",
+"d": [
+"price",
+"colour"
+]
+},
+{
+"term": "premises",
+"colls": [
+{
+"p": "on the premises",
+"vi": "trong khuôn viên"
+},
+{
+"p": "business premises",
+"vi": "trụ sở kinh doanh"
+}
+],
+"s": "Smoking is not allowed on the premises.",
+"d": [
+"promises",
+"purposes"
+]
+},
+{
+"term": "diner",
+"colls": [
+{
+"p": "regular diner",
+"vi": "thực khách quen"
+},
+{
+"p": "fellow diner",
+"vi": "thực khách cùng bàn"
+}
+],
+"s": "Every diner received a free dessert tonight.",
+"d": [
+"driver",
+"plumber"
+]
+},
+{
+"term": "forecast",
+"colls": [
+{
+"p": "weather forecast",
+"vi": "dự báo thời tiết"
+},
+{
+"p": "sales forecast",
+"vi": "dự báo doanh số"
+}
+],
+"s": "The weather forecast predicts heavy rain tomorrow.",
+"d": [
+"recipe",
+"uniform"
+]
+},
+{
+"term": "inland",
+"colls": [
+{
+"p": "inland area",
+"vi": "vùng nội địa"
+},
+{
+"p": "travel inland",
+"vi": "đi vào sâu trong đất liền"
+}
+],
+"s": "The storm weakened as it moved inland.",
+"d": [
+"upstairs",
+"overseas"
+]
+},
+{
+"term": "drought",
+"colls": [
+{
+"p": "severe drought",
+"vi": "hạn hán nghiêm trọng"
+},
+{
+"p": "prolonged drought",
+"vi": "hạn hán kéo dài"
+}
+],
+"s": "The severe drought destroyed most of the rice crop.",
+"d": [
+"flood",
+"festival"
+]
+},
+{
+"term": "spare",
+"colls": [
+{
+"p": "spare time",
+"vi": "thời gian rảnh"
+},
+{
+"p": "spare key",
+"vi": "chìa khóa dự phòng"
+}
+],
+"s": "I always keep a spare key under the mat.",
+"d": [
+"broken",
+"loud"
+]
+},
+{
+"term": "commute",
+"colls": [
+{
+"p": "daily commute",
+"vi": "quãng đường đi làm hằng ngày"
+},
+{
+"p": "long commute",
+"vi": "đi làm xa"
+}
+],
+"s": "My daily commute takes about forty minutes.",
+"d": [
+"salary",
+"holiday"
+]
+},
+{
+"term": "durability",
+"colls": [
+{
+"p": "test the durability",
+"vi": "kiểm tra độ bền"
+},
+{
+"p": "long-term durability",
+"vi": "độ bền lâu dài"
+}
+],
+"s": "Customers value the durability of this backpack.",
+"d": [
+"flavour",
+"honesty"
+]
+},
+{
+"term": "retroactively",
+"colls": [
+{
+"p": "apply retroactively",
+"vi": "áp dụng hồi tố"
+},
+{
+"p": "paid retroactively",
+"vi": "được trả truy lại"
+}
+],
+"s": "The new tax law cannot apply retroactively.",
+"d": [
+"politely",
+"loudly"
+]
+},
+{
+"term": "coverage",
+"colls": [
+{
+"p": "insurance coverage",
+"vi": "phạm vi bảo hiểm"
+},
+{
+"p": "media coverage",
+"vi": "sự đưa tin của báo chí"
+}
+],
+"s": "The trial received wide media coverage.",
+"d": [
+"furniture",
+"rumour"
+]
+},
+{
+"term": "warranty",
+"colls": [
+{
+"p": "under warranty",
+"vi": "còn bảo hành"
+},
+{
+"p": "two-year warranty",
+"vi": "bảo hành hai năm"
+}
+],
+"s": "The laptop is still under warranty.",
+"d": [
+"pressure",
+"arrest"
+]
+},
+{
+"term": "throw up",
+"colls": [
+{
+"p": "throw up after eating",
+"vi": "nôn sau khi ăn"
+},
+{
+"p": "make someone throw up",
+"vi": "khiến ai buồn nôn"
+}
+],
+"s": "The boat ride made me throw up.",
+"d": [
+"show up",
+"give up"
+]
+},
+{
+"term": "wage",
+"colls": [
+{
+"p": "minimum wage",
+"vi": "lương tối thiểu"
+},
+{
+"p": "hourly wage",
+"vi": "lương theo giờ"
+}
+],
+"s": "The government raised the minimum wage this year.",
+"d": [
+"weight",
+"wedding"
+]
+},
+{
+"term": "overseas",
+"colls": [
+{
+"p": "study overseas",
+"vi": "du học"
+},
+{
+"p": "overseas market",
+"vi": "thị trường nước ngoài"
+}
+],
+"s": "Many students dream of studying overseas.",
+"d": [
+"downstairs",
+"indoors"
+]
+},
+{
+"term": "expertise",
+"colls": [
+{
+"p": "legal expertise",
+"vi": "chuyên môn pháp lý"
+},
+{
+"p": "technical expertise",
+"vi": "chuyên môn kỹ thuật"
+}
+],
+"s": "We need someone with legal expertise for this contract.",
+"d": [
+"luggage",
+"laughter"
+]
+},
+{
+"term": "elementary occupations",
+"colls": [
+{
+"p": "work in elementary occupations",
+"vi": "làm công việc sơ cấp"
+},
+{
+"p": "workers in elementary occupations",
+"vi": "lao động giản đơn"
+}
+],
+"s": "Many migrants start in elementary occupations like cleaning.",
+"d": [
+"senior positions",
+"luxury goods"
+]
+},
+{
+"term": "cite",
+"colls": [
+{
+"p": "cite a case",
+"vi": "viện dẫn một vụ án"
+},
+{
+"p": "cite evidence",
+"vi": "dẫn chứng"
+}
+],
+"s": "The lawyer will cite a similar case in court.",
+"d": [
+"cook",
+"paint"
+]
+},
+{
+"term": "round-trip",
+"colls": [
+{
+"p": "round-trip ticket",
+"vi": "vé khứ hồi"
+},
+{
+"p": "round-trip flight",
+"vi": "chuyến bay khứ hồi"
+}
+],
+"s": "I booked a round-trip ticket to Da Nang.",
+"d": [
+"one-hand",
+"half-price"
+]
+},
+{
+"term": "route",
+"colls": [
+{
+"p": "bus route",
+"vi": "tuyến xe buýt"
+},
+{
+"p": "the shortest route",
+"vi": "tuyến đường ngắn nhất"
+}
+],
+"s": "This is the shortest route to the airport.",
+"d": [
+"root",
+"menu"
+]
+},
+{
+"term": "vomit",
+"colls": [
+{
+"p": "vomit blood",
+"vi": "nôn ra máu"
+},
+{
+"p": "feel like vomiting",
+"vi": "cảm thấy muốn nôn"
+}
+],
+"s": "The child began to vomit after the long drive.",
+"d": [
+"whistle",
+"giggle"
+]
+},
+{
+"term": "telegraph",
+"colls": [
+{
+"p": "telegraph pole",
+"vi": "cột điện báo"
+},
+{
+"p": "send a telegraph",
+"vi": "gửi điện tín"
+}
+],
+"s": "In the past, news arrived by telegraph.",
+"d": [
+"telescope",
+"tablet"
+]
+},
+{
+"term": "on‑site",
+"colls": [
+{
+"p": "on-site training",
+"vi": "đào tạo tại chỗ"
+},
+{
+"p": "on-site inspection",
+"vi": "kiểm tra tại hiện trường"
+}
+],
+"s": "The company offers on‑site training for new staff.",
+"d": [
+"offhand",
+"overdue"
+]
+},
+{
+"term": "personalise",
+"colls": [
+{
+"p": "personalise your profile",
+"vi": "cá nhân hóa hồ sơ"
+},
+{
+"p": "personalise a gift",
+"vi": "làm quà theo ý riêng"
+}
+],
+"s": "You can personalise the app with your own photos.",
+"d": [
+"punish",
+"borrow"
+]
+},
+{
+"term": "replicate",
+"colls": [
+{
+"p": "replicate results",
+"vi": "lặp lại kết quả"
+},
+{
+"p": "replicate success",
+"vi": "nhân rộng thành công"
+}
+],
+"s": "Other labs could not replicate the results.",
+"d": [
+"ignore",
+"forgive"
+]
+},
+{
+"term": "suburban",
+"colls": [
+{
+"p": "suburban area",
+"vi": "khu ngoại ô"
+},
+{
+"p": "suburban life",
+"vi": "cuộc sống ngoại ô"
+}
+],
+"s": "They moved to a quiet suburban neighbourhood.",
+"d": [
+"frozen",
+"sudden"
+]
+},
+{
+"term": "vault",
+"colls": [
+{
+"p": "bank vault",
+"vi": "hầm ngân hàng"
+},
+{
+"p": "vaulted ceiling",
+"vi": "trần hình vòm"
+}
+],
+"s": "The gold is kept in a bank vault.",
+"d": [
+"vase",
+"valley"
+]
+},
+{
+"term": "concept",
+"colls": [
+{
+"p": "basic concept",
+"vi": "khái niệm cơ bản"
+},
+{
+"p": "new concept",
+"vi": "ý tưởng mới"
+}
+],
+"s": "The concept of fairness is central to law.",
+"d": [
+"concert",
+"contest"
+]
+},
+{
+"term": "experiential",
+"colls": [
+{
+"p": "experiential learning",
+"vi": "học qua trải nghiệm"
+},
+{
+"p": "experiential marketing",
+"vi": "tiếp thị trải nghiệm"
+}
+],
+"s": "Children enjoy experiential learning outside the classroom.",
+"d": [
+"expensive",
+"accidental"
+]
+},
+{
+"term": "wellness",
+"colls": [
+{
+"p": "wellness centre",
+"vi": "trung tâm chăm sóc sức khỏe"
+},
+{
+"p": "wellness programme",
+"vi": "chương trình sức khỏe"
+}
+],
+"s": "Our office runs a wellness programme for staff.",
+"d": [
+"weakness",
+"darkness"
+]
+},
+{
+"term": "showcase",
+"colls": [
+{
+"p": "showcase talent",
+"vi": "phô diễn tài năng"
+},
+{
+"p": "product showcase",
+"vi": "buổi giới thiệu sản phẩm"
+}
+],
+"s": "The festival is a showcase for young artists.",
+"d": [
+"shortcut",
+"suitcase"
+]
+},
+{
+"term": "bustle",
+"colls": [
+{
+"p": "hustle and bustle",
+"vi": "sự hối hả nhộn nhịp"
+},
+{
+"p": "bustle of the city",
+"vi": "sự náo nhiệt của thành phố"
+}
+],
+"s": "I miss the hustle and bustle of Hanoi.",
+"d": [
+"silence",
+"bottle"
+]
+},
+{
+"term": "biological‑age",
+"colls": [
+{
+"p": "reduce your biological-age",
+"vi": "giảm tuổi sinh học"
+},
+{
+"p": "biological-age test",
+"vi": "xét nghiệm tuổi sinh học"
+}
+],
+"s": "Exercise may lower your biological‑age over time.",
+"d": [
+"bank balance",
+"shoe size"
+]
+},
+{
+"term": "longevity",
+"colls": [
+{
+"p": "promote longevity",
+"vi": "thúc đẩy trường thọ"
+},
+{
+"p": "secret of longevity",
+"vi": "bí quyết sống lâu"
+}
+],
+"s": "Green tea is linked to longevity in Japan.",
+"d": [
+"laziness",
+"poverty"
+]
+},
+{
+"term": "standout",
+"colls": [
+{
+"p": "standout performance",
+"vi": "màn trình diễn nổi bật"
+},
+{
+"p": "standout player",
+"vi": "cầu thủ xuất sắc"
+}
+],
+"s": "She was the standout player of the tournament.",
+"d": [
+"standby",
+"stepmother"
+]
+},
+{
+"term": "occupy",
+"colls": [
+{
+"p": "occupy a position",
+"vi": "giữ một vị trí"
+},
+{
+"p": "occupy the building",
+"vi": "chiếm tòa nhà"
+}
+],
+"s": "Protesters tried to occupy the city hall.",
+"d": [
+"whisper",
+"apologise"
+]
+},
+{
+"term": "concentrated",
+"colls": [
+{
+"p": "concentrated effort",
+"vi": "nỗ lực tập trung"
+},
+{
+"p": "concentrated juice",
+"vi": "nước ép cô đặc"
+}
+],
+"s": "Mix the concentrated juice with cold water.",
+"d": [
+"careless",
+"crowded"
+]
+},
+{
+"term": "persist",
+"colls": [
+{
+"p": "problems persist",
+"vi": "vấn đề vẫn còn"
+},
+{
+"p": "persist in doing",
+"vi": "khăng khăng làm"
+}
+],
+"s": "If the pain continues to persist, see a doctor.",
+"d": [
+"vanish",
+"celebrate"
+]
+},
+{
+"term": "cumulative",
+"colls": [
+{
+"p": "cumulative effect",
+"vi": "tác động tích lũy"
+},
+{
+"p": "cumulative total",
+"vi": "tổng cộng dồn"
+}
+],
+"s": "Stress has a cumulative effect on your health.",
+"d": [
+"sudden",
+"cheerful"
+]
+},
+{
+"term": "outstanding",
+"colls": [
+{
+"p": "outstanding debt",
+"vi": "khoản nợ chưa trả"
+},
+{
+"p": "outstanding issues",
+"vi": "vấn đề còn tồn đọng"
+}
+],
+"s": "We must settle the outstanding debt this month.",
+"d": [
+"ordinary",
+"frozen"
+]
+},
+{
+"term": "consolidate",
+"colls": [
+{
+"p": "consolidate power",
+"vi": "củng cố quyền lực"
+},
+{
+"p": "consolidate debts",
+"vi": "gộp các khoản nợ"
+}
+],
+"s": "The bank helped her consolidate all her loans.",
+"d": [
+"scatter",
+"ignore"
+]
+},
+{
+"term": "housing",
+"colls": [
+{
+"p": "affordable housing",
+"vi": "nhà ở giá phải chăng"
+},
+{
+"p": "housing market",
+"vi": "thị trường nhà ở"
+}
+],
+"s": "Young couples need more affordable housing.",
+"d": [
+"clothing",
+"traffic"
+]
+},
+{
+"term": "insider",
+"colls": [
+{
+"p": "insider trading",
+"vi": "giao dịch nội gián"
+},
+{
+"p": "company insider",
+"vi": "người nội bộ công ty"
+}
+],
+"s": "He was arrested for insider trading.",
+"d": [
+"outsider",
+"passenger"
+]
+},
+{
+"term": "borrowing",
+"colls": [
+{
+"p": "public borrowing",
+"vi": "vay nợ công"
+},
+{
+"p": "borrowing costs",
+"vi": "chi phí vay"
+}
+],
+"s": "Higher interest rates increase borrowing costs.",
+"d": [
+"cooking",
+"parking"
+]
+},
+{
+"term": "pile up",
+"colls": [
+{
+"p": "work piles up",
+"vi": "công việc dồn đống"
+},
+{
+"p": "bills pile up",
+"vi": "hóa đơn chồng chất"
+}
+],
+"s": "Don't let your emails pile up over the weekend.",
+"d": [
+"cheer up",
+"wake up"
+]
+},
+{
+"term": "strain",
+"colls": [
+{
+"p": "under strain",
+"vi": "chịu áp lực"
+},
+{
+"p": "put a strain on",
+"vi": "gây căng thẳng cho"
+}
+],
+"s": "Long hours put a strain on their marriage.",
+"d": [
+"smile",
+"bonus"
+]
+},
+{
+"term": "index finger",
+"colls": [
+{
+"p": "raise your index finger",
+"vi": "giơ ngón trỏ"
+},
+{
+"p": "point with the index finger",
+"vi": "chỉ bằng ngón trỏ"
+}
+],
+"s": "He pointed at the map with his index finger.",
+"d": [
+"big toe",
+"left ear"
+]
+},
+{
+"term": "prospect",
+"colls": [
+{
+"p": "job prospects",
+"vi": "triển vọng việc làm"
+},
+{
+"p": "bright prospect",
+"vi": "triển vọng sáng sủa"
+}
+],
+"s": "The prospect of a pay rise made her happy.",
+"d": [
+"prison",
+"puzzle"
+]
+},
+{
+"term": "workforce",
+"colls": [
+{
+"p": "skilled workforce",
+"vi": "lực lượng lao động lành nghề"
+},
+{
+"p": "join the workforce",
+"vi": "tham gia thị trường lao động"
+}
+],
+"s": "Women make up half of the workforce.",
+"d": [
+"workshop",
+"firework"
+]
+},
+{
+"term": "emission",
+"colls": [
+{
+"p": "carbon emission",
+"vi": "khí thải carbon"
+},
+{
+"p": "reduce emissions",
+"vi": "giảm khí thải"
+}
+],
+"s": "Cars are a major source of carbon emission.",
+"d": [
+"admission",
+"ambition"
+]
+},
+{
+"term": "strict",
+"colls": [
+{
+"p": "strict rules",
+"vi": "quy định nghiêm ngặt"
+},
+{
+"p": "strict parents",
+"vi": "cha mẹ nghiêm khắc"
+}
+],
+"s": "The school has very strict rules about phones.",
+"d": [
+"sweet",
+"sleepy"
+]
+},
+{
+"term": "shift",
+"colls": [
+{
+"p": "night shift",
+"vi": "ca đêm"
+},
+{
+"p": "a shift in attitude",
+"vi": "sự thay đổi thái độ"
+}
+],
+"s": "Nurses often work the night shift.",
+"d": [
+"shelf",
+"shirt"
+]
+},
+{
+"term": "hub",
+"colls": [
+{
+"p": "transport hub",
+"vi": "đầu mối giao thông"
+},
+{
+"p": "tech hub",
+"vi": "trung tâm công nghệ"
+}
+],
+"s": "The city has become a regional tech hub.",
+"d": [
+"hug",
+"hat"
+]
+},
+{
+"term": "semiconductor",
+"colls": [
+{
+"p": "semiconductor industry",
+"vi": "ngành bán dẫn"
+},
+{
+"p": "semiconductor chip",
+"vi": "chip bán dẫn"
+}
+],
+"s": "Vietnam wants to grow its semiconductor industry.",
+"d": [
+"supermarket",
+"seafood"
+]
+},
+{
+"term": "capital",
+"colls": [
+{
+"p": "raise capital",
+"vi": "huy động vốn"
+},
+{
+"p": "venture capital",
+"vi": "vốn đầu tư mạo hiểm"
+}
+],
+"s": "The startup needs to raise more capital.",
+"d": [
+"cabinet",
+"holiday"
+]
+},
+{
+"term": "machinery",
+"colls": [
+{
+"p": "heavy machinery",
+"vi": "máy móc hạng nặng"
+},
+{
+"p": "farm machinery",
+"vi": "máy nông nghiệp"
+}
+],
+"s": "Workers must wear helmets near heavy machinery.",
+"d": [
+"poetry",
+"pastry"
+]
+},
+{
+"term": "consumers",
+"colls": [
+{
+"p": "protect consumers",
+"vi": "bảo vệ người tiêu dùng"
+},
+{
+"p": "young consumers",
+"vi": "người tiêu dùng trẻ"
+}
+],
+"s": "The new law protects consumers from fake goods.",
+"d": [
+"costumes",
+"cucumbers"
+]
+},
+{
+"term": "attract",
+"colls": [
+{
+"p": "attract investment",
+"vi": "thu hút đầu tư"
+},
+{
+"p": "attract attention",
+"vi": "thu hút sự chú ý"
+}
+],
+"s": "The province hopes to attract foreign investment.",
+"d": [
+"refund",
+"retire"
+]
+},
+{
+"term": "owe",
+"colls": [
+{
+"p": "owe money",
+"vi": "nợ tiền"
+},
+{
+"p": "owe an apology",
+"vi": "nợ một lời xin lỗi"
+}
+],
+"s": "I think you owe me an apology.",
+"d": [
+"lend",
+"earn"
+]
+},
+{
+"term": "capacity",
+"colls": [
+{
+"p": "full capacity",
+"vi": "hết công suất"
+},
+{
+"p": "seating capacity",
+"vi": "sức chứa chỗ ngồi"
+}
+],
+"s": "The stadium was filled to capacity.",
+"d": [
+"curiosity",
+"captain"
+]
+},
+{
+"term": "contribution",
+"colls": [
+{
+"p": "make a contribution",
+"vi": "đóng góp"
+},
+{
+"p": "significant contribution",
+"vi": "đóng góp đáng kể"
+}
+],
+"s": "She made a significant contribution to the project.",
+"d": [
+"complaint",
+"confusion"
+]
+},
+{
+"term": "overdue",
+"colls": [
+{
+"p": "overdue payment",
+"vi": "khoản thanh toán quá hạn"
+},
+{
+"p": "long overdue",
+"vi": "lẽ ra phải làm từ lâu"
+}
+],
+"s": "The rent is two weeks overdue.",
+"d": [
+"overweight",
+"underground"
+]
+},
+{
+"term": "figures",
+"colls": [
+{
+"p": "sales figures",
+"vi": "số liệu doanh số"
+},
+{
+"p": "official figures",
+"vi": "số liệu chính thức"
+}
+],
+"s": "The sales figures for May look promising.",
+"d": [
+"fingers",
+"fixtures"
+]
+},
+{
+"term": "congestion",
+"colls": [
+{
+"p": "traffic congestion",
+"vi": "ùn tắc giao thông"
+},
+{
+"p": "nasal congestion",
+"vi": "nghẹt mũi"
+}
+],
+"s": "Traffic congestion is worst during rush hour.",
+"d": [
+"conversation",
+"celebration"
+]
+},
+{
+"term": "attempt",
+"colls": [
+{
+"p": "make an attempt",
+"vi": "cố gắng thử"
+},
+{
+"p": "failed attempt",
+"vi": "nỗ lực thất bại"
+}
+],
+"s": "She passed the exam on her first attempt.",
+"d": [
+"attitude",
+"apartment"
+]
+},
+{
+"term": "super-aged",
+"colls": [
+{
+"p": "super-aged society",
+"vi": "xã hội siêu già"
+},
+{
+"p": "become super-aged",
+"vi": "trở thành siêu già"
+}
+],
+"s": "Japan is already a super-aged society.",
+"d": [
+"super-fast",
+"sugar-free"
+]
+},
+{
+"term": "dividend",
+"colls": [
+{
+"p": "pay a dividend",
+"vi": "trả cổ tức"
+},
+{
+"p": "annual dividend",
+"vi": "cổ tức hằng năm"
+}
+],
+"s": "The company paid a large dividend to shareholders.",
+"d": [
+"divorce",
+"deadline"
+]
+},
+{
+"term": "extended family",
+"colls": [
+{
+"p": "live with extended family",
+"vi": "sống cùng đại gia đình"
+},
+{
+"p": "extended family members",
+"vi": "các thành viên đại gia đình"
+}
+],
+"s": "We celebrate Tet with our extended family.",
+"d": [
+"empty office",
+"enemy army"
+]
+},
+{
+"term": "demographic",
+"colls": [
+{
+"p": "demographic change",
+"vi": "biến đổi nhân khẩu"
+},
+{
+"p": "demographic data",
+"vi": "dữ liệu nhân khẩu học"
+}
+],
+"s": "The country faces a major demographic shift.",
+"d": [
+"dramatic",
+"democratic"
+]
+},
+{
+"term": "backrest",
+"colls": [
+{
+"p": "adjustable backrest",
+"vi": "tựa lưng điều chỉnh được"
+},
+{
+"p": "lean against the backrest",
+"vi": "dựa vào lưng ghế"
+}
+],
+"s": "Lean against the backrest and relax.",
+"d": [
+"backpack",
+"bathroom"
+]
+},
+{
+"term": "steering wheel",
+"colls": [
+{
+"p": "grip the steering wheel",
+"vi": "nắm chặt vô lăng"
+},
+{
+"p": "behind the steering wheel",
+"vi": "sau tay lái"
+}
+],
+"s": "Keep both hands on the steering wheel.",
+"d": [
+"spare tyre",
+"seat belt"
+]
+},
+{
+"term": "cabinet",
+"colls": [
+{
+"p": "kitchen cabinet",
+"vi": "tủ bếp"
+},
+{
+"p": "filing cabinet",
+"vi": "tủ đựng hồ sơ"
+}
+],
+"s": "Put the files back in the filing cabinet.",
+"d": [
+"carpet",
+"cable"
+]
+},
+{
+"term": "lid",
+"colls": [
+{
+"p": "pot lid",
+"vi": "nắp nồi"
+},
+{
+"p": "close the lid",
+"vi": "đậy nắp"
+}
+],
+"s": "Put the lid on the pot to keep it warm.",
+"d": [
+"lip",
+"lamp"
+]
+},
+{
+"term": "cloth",
+"colls": [
+{
+"p": "damp cloth",
+"vi": "khăn ẩm"
+},
+{
+"p": "wipe with a cloth",
+"vi": "lau bằng khăn"
+}
+],
+"s": "Wipe the table with a damp cloth.",
+"d": [
+"clock",
+"cliff"
+]
+},
+{
+"term": "senior",
+"colls": [
+{
+"p": "senior partner",
+"vi": "luật sư thành viên cấp cao"
+},
+{
+"p": "senior staff",
+"vi": "nhân viên cấp cao"
+}
+],
+"s": "She became a senior partner at the firm.",
+"d": [
+"junior",
+"single"
+]
+},
+{
+"term": "pinch",
+"colls": [
+{
+"p": "pinch someone's cheek",
+"vi": "véo má ai"
+},
+{
+"p": "pinch yourself",
+"vi": "tự véo mình"
+}
+],
+"s": "Grandma likes to pinch my cheeks.",
+"d": [
+"punch",
+"polish"
+]
+},
+{
+"term": "loosen",
+"colls": [
+{
+"p": "loosen a screw",
+"vi": "nới lỏng ốc vít"
+},
+{
+"p": "loosen your tie",
+"vi": "nới cà vạt"
+}
+],
+"s": "He tried to loosen the tight screw.",
+"d": [
+"tighten",
+"listen"
+]
+},
+{
+"term": "power cord",
+"colls": [
+{
+"p": "unplug the power cord",
+"vi": "rút dây nguồn"
+},
+{
+"p": "damaged power cord",
+"vi": "dây nguồn bị hỏng"
+}
+],
+"s": "Unplug the power cord before cleaning the fan.",
+"d": [
+"paper cup",
+"door key"
+]
+},
+{
+"term": "Feng shui vase",
+"colls": [
+{
+"p": "place a Feng shui vase",
+"vi": "đặt bình phong thủy"
+},
+{
+"p": "lucky Feng shui vase",
+"vi": "bình phong thủy mang may mắn"
+}
+],
+"s": "She placed a Feng shui vase near the front door.",
+"d": [
+"Frying pan",
+"Fire alarm"
+]
+},
+{
+"term": "Floor tiles",
+"colls": [
+{
+"p": "lay floor tiles",
+"vi": "lát gạch sàn"
+},
+{
+"p": "ceramic floor tiles",
+"vi": "gạch lát sàn gốm"
+}
+],
+"s": "The workers laid new Floor tiles in the kitchen.",
+"d": [
+"Wall clocks",
+"Roof beams"
+]
+},
+{
+"term": "headteacher",
+"colls": [
+{
+"p": "new headteacher",
+"vi": "hiệu trưởng mới"
+},
+{
+"p": "meet the headteacher",
+"vi": "gặp hiệu trưởng"
+}
+],
+"s": "The headteacher called my parents to school.",
+"d": [
+"bus driver",
+"shopkeeper"
+]
+},
+{
+"term": "homeroom teacher",
+"colls": [
+{
+"p": "strict homeroom teacher",
+"vi": "giáo viên chủ nhiệm nghiêm khắc"
+},
+{
+"p": "talk to the homeroom teacher",
+"vi": "nói chuyện với giáo viên chủ nhiệm"
+}
+],
+"s": "Our homeroom teacher checks attendance every morning.",
+"d": [
+"taxi driver",
+"night guard"
+]
+},
+{
+"term": "leisurely",
+"colls": [
+{
+"p": "leisurely stroll",
+"vi": "cuộc dạo bộ thong thả"
+},
+{
+"p": "leisurely pace",
+"vi": "nhịp độ nhàn nhã"
+}
+],
+"s": "We took a leisurely walk around the lake.",
+"d": [
+"hurried",
+"noisy"
+]
+},
+{
+"term": "knuckle",
+"colls": [
+{
+"p": "crack your knuckles",
+"vi": "bẻ khớp ngón tay"
+},
+{
+"p": "bruised knuckle",
+"vi": "đốt ngón tay bị bầm"
+}
+],
+"s": "He hurt his knuckle punching the wall.",
+"d": [
+"ankle",
+"elbow"
+]
+},
+{
+"term": "recreation",
+"colls": [
+{
+"p": "recreation area",
+"vi": "khu vui chơi giải trí"
+},
+{
+"p": "outdoor recreation",
+"vi": "giải trí ngoài trời"
+}
+],
+"s": "The park has a large recreation area for children.",
+"d": [
+"reception",
+"regulation"
+]
+},
+{
+"term": "intergenerational",
+"colls": [
+{
+"p": "intergenerational conflict",
+"vi": "xung đột giữa các thế hệ"
+},
+{
+"p": "intergenerational family",
+"vi": "gia đình nhiều thế hệ"
+}
+],
+"s": "intergenerational conflict is common in large families.",
+"d": [
+"underground",
+"international"
+]
+},
+{
+"term": "consumption",
+"colls": [
+{
+"p": "energy consumption",
+"vi": "mức tiêu thụ năng lượng"
+},
+{
+"p": "domestic consumption",
+"vi": "tiêu dùng trong nước"
+}
+],
+"s": "We should reduce our energy consumption.",
+"d": [
+"construction",
+"competition"
+]
+},
+{
+"term": "innovative",
+"colls": [
+{
+"p": "innovative idea",
+"vi": "ý tưởng đổi mới"
+},
+{
+"p": "innovative solution",
+"vi": "giải pháp sáng tạo"
+}
+],
+"s": "The team proposed an innovative solution to the problem.",
+"d": [
+"ancient",
+"idle"
+]
+},
+{
+"term": "conscious",
+"colls": [
+{
+"p": "conscious effort",
+"vi": "nỗ lực có ý thức"
+},
+{
+"p": "environmentally conscious",
+"vi": "có ý thức bảo vệ môi trường"
+}
+],
+"s": "She made a conscious effort to speak more slowly.",
+"d": [
+"careless",
+"curious"
+]
+},
+{
+"term": "value",
+"colls": [
+{
+"p": "value a property",
+"vi": "định giá tài sản"
+},
+{
+"p": "value someone's opinion",
+"vi": "coi trọng ý kiến ai"
+}
+],
+"s": "I really value your honest opinion.",
+"d": [
+"vanish",
+"borrow"
+]
+},
+{
+"term": "preference",
+"colls": [
+{
+"p": "personal preference",
+"vi": "sở thích cá nhân"
+},
+{
+"p": "have a preference for",
+"vi": "thích hơn"
+}
+],
+"s": "Do you have a preference for tea or coffee?",
+"d": [
+"prescription",
+"permission"
+]
+},
+{
+"term": "surpass",
+"colls": [
+{
+"p": "surpass expectations",
+"vi": "vượt mong đợi"
+},
+{
+"p": "surpass the record",
+"vi": "vượt kỷ lục"
+}
+],
+"s": "The results surpass all our expectations.",
+"d": [
+"suppress",
+"suppose"
+]
+},
+{
+"term": "bounce",
+"colls": [
+{
+"p": "bounce a ball",
+"vi": "đập bóng nảy lên"
+},
+{
+"p": "bounce back",
+"vi": "phục hồi"
+}
+],
+"s": "Children love to bounce on the trampoline.",
+"d": [
+"whisper",
+"bake"
+]
+},
+{
+"term": "claw",
+"colls": [
+{
+"p": "claw at the door",
+"vi": "cào cửa"
+},
+{
+"p": "sharp claws",
+"vi": "móng vuốt sắc"
+}
+],
+"s": "The cat began to claw at the sofa.",
+"d": [
+"clap",
+"chew"
+]
+},
+{
+"term": "racket",
+"colls": [
+{
+"p": "tennis racket",
+"vi": "vợt tennis"
+},
+{
+"p": "swing the racket",
+"vi": "vung vợt"
+}
+],
+"s": "I need a new tennis racket for the match.",
+"d": [
+"rocket",
+"basket"
+]
+},
+{
+"term": "wardrobe",
+"colls": [
+{
+"p": "built-in wardrobe",
+"vi": "tủ quần áo âm tường"
+},
+{
+"p": "open the wardrobe",
+"vi": "mở tủ quần áo"
+}
+],
+"s": "Hang your coat in the wardrobe.",
+"d": [
+"window",
+"washbasin"
+]
+},
+{
+"term": "pen holder",
+"colls": [
+{
+"p": "wooden pen holder",
+"vi": "ống cắm bút bằng gỗ"
+},
+{
+"p": "put pens in the pen holder",
+"vi": "cắm bút vào ống"
+}
+],
+"s": "Put your pencils back in the pen holder.",
+"d": [
+"fridge door",
+"flower bed"
+]
+},
+{
+"term": "correction pen",
+"colls": [
+{
+"p": "use a correction pen",
+"vi": "dùng bút xóa"
+},
+{
+"p": "borrow a correction pen",
+"vi": "mượn bút xóa"
+}
+],
+"s": "Fix the typo with a correction pen.",
+"d": [
+"frying pan",
+"coffee cup"
+]
+},
+{
+"term": "armrest",
+"colls": [
+{
+"p": "padded armrest",
+"vi": "tay vịn có đệm"
+},
+{
+"p": "rest your arm on the armrest",
+"vi": "gác tay lên tay vịn"
+}
+],
+"s": "He rested his elbow on the armrest.",
+"d": [
+"backpack",
+"alarm"
+]
+},
+{
+"term": "intuitively",
+"colls": [
+{
+"p": "know intuitively",
+"vi": "biết theo trực giác"
+},
+{
+"p": "intuitively understand",
+"vi": "hiểu theo trực giác"
+}
+],
+"s": "She intuitively knew something was wrong.",
+"d": [
+"loudly",
+"briefly"
+]
+},
+{
+"term": "crucial",
+"colls": [
+{
+"p": "crucial role",
+"vi": "vai trò then chốt"
+},
+{
+"p": "crucial evidence",
+"vi": "chứng cứ then chốt"
+}
+],
+"s": "The witness gave crucial evidence in court.",
+"d": [
+"casual",
+"cruel"
+]
+},
+{
+"term": "eye‑catching",
+"colls": [
+{
+"p": "eye-catching design",
+"vi": "thiết kế bắt mắt"
+},
+{
+"p": "eye-catching colours",
+"vi": "màu sắc bắt mắt"
+}
+],
+"s": "The shop has an eye‑catching window display.",
+"d": [
+"easy-going",
+"ear-splitting"
+]
+},
+{
+"term": "eatery",
+"colls": [
+{
+"p": "local eatery",
+"vi": "quán ăn địa phương"
+},
+{
+"p": "popular eatery",
+"vi": "quán ăn đông khách"
+}
+],
+"s": "We had lunch at a small local eatery.",
+"d": [
+"factory",
+"library"
+]
+},
+{
+"term": "erode",
+"colls": [
+{
+"p": "erode trust",
+"vi": "làm xói mòn niềm tin"
+},
+{
+"p": "erode the coastline",
+"vi": "xói mòn bờ biển"
+}
+],
+"s": "Constant lies will erode trust between partners.",
+"d": [
+"elect",
+"enjoy"
+]
+},
+{
+"term": "contestant",
+"colls": [
+{
+"p": "quiz show contestant",
+"vi": "thí sinh gameshow"
+},
+{
+"p": "final contestant",
+"vi": "thí sinh cuối cùng"
+}
+],
+"s": "Each contestant has one minute to answer.",
+"d": [
+"consultant",
+"constellation"
+]
+},
+{
+"term": "yangge",
+"colls": [
+{
+"p": "dance the yangge",
+"vi": "múa ương ca"
+},
+{
+"p": "yangge dancers",
+"vi": "vũ công ương ca"
+}
+],
+"s": "Older women gather in the park to dance yangge.",
+"d": [
+"tango",
+"karate"
+]
+},
+{
+"term": "choreography",
+"colls": [
+{
+"p": "stunning choreography",
+"vi": "phần biên đạo ấn tượng"
+},
+{
+"p": "learn the choreography",
+"vi": "học vũ đạo"
+}
+],
+"s": "The choreography of this music video is amazing.",
+"d": [
+"photography",
+"geography"
+]
+},
+{
+"term": "self-directed",
+"colls": [
+{
+"p": "self-directed learning",
+"vi": "tự học có định hướng"
+},
+{
+"p": "self-directed learner",
+"vi": "người tự định hướng việc học"
+}
+],
+"s": "Online courses suit self-directed learners.",
+"d": [
+"self-centred",
+"self-employed"
+]
+},
+{
+"term": "standalone",
+"colls": [
+{
+"p": "standalone device",
+"vi": "thiết bị độc lập"
+},
+{
+"p": "standalone product",
+"vi": "sản phẩm riêng lẻ"
+}
+],
+"s": "The app works as a standalone product.",
+"d": [
+"standstill",
+"outstanding"
+]
+},
+{
+"term": "dedicated",
+"colls": [
+{
+"p": "dedicated team",
+"vi": "đội ngũ tận tụy"
+},
+{
+"p": "dedicated server",
+"vi": "máy chủ chuyên dụng"
+}
+],
+"s": "We have a dedicated team for customer complaints.",
+"d": [
+"delicate",
+"decorated"
+]
+},
+{
+"term": "blend",
+"colls": [
+{
+"p": "blend ingredients",
+"vi": "trộn nguyên liệu"
+},
+{
+"p": "blend in",
+"vi": "hòa lẫn vào"
+}
+],
+"s": "blend the fruit with yogurt and ice.",
+"d": [
+"bleach",
+"bend"
+]
+},
+{
+"term": "consultation",
+"colls": [
+{
+"p": "free consultation",
+"vi": "buổi tư vấn miễn phí"
+},
+{
+"p": "legal consultation",
+"vi": "buổi tư vấn pháp lý"
+}
+],
+"s": "We offer a free legal consultation for new clients.",
+"d": [
+"construction",
+"conclusion"
+]
+},
+{
+"term": "hands-on activities",
+"colls": [
+{
+"p": "organise hands-on activities",
+"vi": "tổ chức hoạt động thực hành"
+},
+{
+"p": "children's hands-on activities",
+"vi": "hoạt động thực hành của trẻ"
+}
+],
+"s": "Kids learn best through hands-on activities.",
+"d": [
+"long lectures",
+"empty pages"
+]
+},
+{
+"term": "boutique",
+"colls": [
+{
+"p": "fashion boutique",
+"vi": "cửa hàng thời trang nhỏ"
+},
+{
+"p": "boutique hotel",
+"vi": "khách sạn boutique"
+}
+],
+"s": "She opened a small fashion boutique downtown.",
+"d": [
+"bouquet",
+"barbecue"
+]
+},
+{
+"term": "in the blink of an eye",
+"colls": [
+{
+"p": "happen in the blink of an eye",
+"vi": "xảy ra trong chớp mắt"
+},
+{
+"p": "gone in the blink of an eye",
+"vi": "biến mất trong chớp mắt"
+}
+],
+"s": "The summer was over in the blink of an eye.",
+"d": [
+"on the tip of my tongue",
+"out of the blue"
+]
+},
+{
+"term": "I'm not generalizing",
+"colls": [
+{
+"p": "I'm not generalizing, but",
+"vi": "tôi không vơ đũa cả nắm, nhưng"
+},
+{
+"p": "to be clear, I'm not generalizing",
+"vi": "nói rõ là tôi không đánh đồng"
+}
+],
+"s": "I'm not generalizing, but many drivers ignore red lights.",
+"d": [
+"I'm not kidding",
+"I'm not hungry"
+]
+},
+{
+"term": "get away from it all",
+"colls": [
+{
+"p": "a place to get away from it all",
+"vi": "nơi để thoát khỏi bộn bề"
+},
+{
+"p": "weekend to get away from it all",
+"vi": "cuối tuần thoát khỏi căng thẳng"
+}
+],
+"s": "We went to Sapa to get away from it all.",
+"d": [
+"get down to work",
+"get over it"
+]
+},
+{
+"term": "roughly",
+"colls": [
+{
+"p": "roughly speaking",
+"vi": "nói đại khái"
+},
+{
+"p": "roughly half",
+"vi": "khoảng một nửa"
+}
+],
+"s": "roughly half of the clients are companies.",
+"d": [
+"rarely",
+"rudely"
+]
+},
+{
+"term": "merely",
+"colls": [
+{
+"p": "merely a suggestion",
+"vi": "chỉ là một gợi ý"
+},
+{
+"p": "not merely",
+"vi": "không chỉ đơn thuần"
+}
+],
+"s": "This is merely a suggestion, not an order.",
+"d": [
+"nearly",
+"mainly"
+]
+},
+{
+"term": "regulation",
+"colls": [
+{
+"p": "strict regulations",
+"vi": "quy định chặt chẽ"
+},
+{
+"p": "comply with regulations",
+"vi": "tuân thủ quy định"
+}
+],
+"s": "All firms must comply with the new regulation.",
+"d": [
+"reputation",
+"relaxation"
+]
+},
+{
+"term": "pedestrian street",
+"colls": [
+{
+"p": "walk along the pedestrian street",
+"vi": "dạo phố đi bộ"
+},
+{
+"p": "crowded pedestrian street",
+"vi": "phố đi bộ đông đúc"
+}
+],
+"s": "We walked along the pedestrian street on Saturday night.",
+"d": [
+"parking garage",
+"police station"
+]
+},
+{
+"term": "electronics store",
+"colls": [
+{
+"p": "go to the electronics store",
+"vi": "đi cửa hàng điện máy"
+},
+{
+"p": "large electronics store",
+"vi": "cửa hàng điện máy lớn"
+}
+],
+"s": "I bought a new fridge at the electronics store.",
+"d": [
+"flower shop",
+"bakery"
+]
+},
+{
+"term": "grocery store",
+"colls": [
+{
+"p": "local grocery store",
+"vi": "cửa hàng tạp hóa gần nhà"
+},
+{
+"p": "run a grocery store",
+"vi": "mở cửa hàng tạp hóa"
+}
+],
+"s": "I picked up milk at the grocery store.",
+"d": [
+"dental clinic",
+"bus stop"
+]
+},
+{
+"term": "motorbike repair shop",
+"colls": [
+{
+"p": "take it to a motorbike repair shop",
+"vi": "mang ra tiệm sửa xe"
+},
+{
+"p": "small motorbike repair shop",
+"vi": "tiệm sửa xe nhỏ"
+}
+],
+"s": "My bike broke down near a motorbike repair shop.",
+"d": [
+"jewellery store",
+"art gallery"
+]
+},
+{
+"term": "shoplifting",
+"colls": [
+{
+"p": "arrested for shoplifting",
+"vi": "bị bắt vì trộm đồ trong cửa hàng"
+},
+{
+"p": "prevent shoplifting",
+"vi": "chống trộm cắp trong cửa hàng"
+}
+],
+"s": "The teenager was caught shoplifting at the mall.",
+"d": [
+"sightseeing",
+"snowboarding"
+]
+},
+{
+"term": "footage",
+"colls": [
+{
+"p": "security footage",
+"vi": "hình ảnh camera an ninh"
+},
+{
+"p": "video footage",
+"vi": "đoạn phim"
+}
+],
+"s": "Security footage showed the thief clearly.",
+"d": [
+"luggage",
+"package"
+]
+},
+{
+"term": "transit area",
+"colls": [
+{
+"p": "airport transit area",
+"vi": "khu quá cảnh sân bay"
+},
+{
+"p": "wait in the transit area",
+"vi": "chờ ở khu quá cảnh"
+}
+],
+"s": "Passengers waited in the transit area for hours.",
+"d": [
+"living room",
+"school yard"
+]
+},
+{
+"term": "dwelling",
+"colls": [
+{
+"p": "private dwelling",
+"vi": "nhà ở riêng"
+},
+{
+"p": "permanent dwelling",
+"vi": "nơi ở cố định"
+}
+],
+"s": "The law protects every private dwelling.",
+"d": [
+"wedding",
+"wedding ring"
+]
+},
+{
+"term": "excess",
+"colls": [
+{
+"p": "in excess of",
+"vi": "vượt quá"
+},
+{
+"p": "excess baggage",
+"vi": "hành lý quá cước"
+}
+],
+"s": "I paid a fee for excess baggage.",
+"d": [
+"access",
+"success"
+]
+},
+{
+"term": "bloating",
+"colls": [
+{
+"p": "cause bloating",
+"vi": "gây đầy hơi"
+},
+{
+"p": "reduce bloating",
+"vi": "giảm đầy hơi"
+}
+],
+"s": "Fizzy drinks often cause bloating.",
+"d": [
+"boating",
+"blessing"
+]
+},
+{
+"term": "foreseeable",
+"colls": [
+{
+"p": "in the foreseeable future",
+"vi": "trong tương lai gần"
+},
+{
+"p": "foreseeable risk",
+"vi": "rủi ro có thể lường trước"
+}
+],
+"s": "Prices will stay high for the foreseeable future.",
+"d": [
+"forgettable",
+"comfortable"
+]
+},
+{
+"term": "controversy",
+"colls": [
+{
+"p": "spark controversy",
+"vi": "gây tranh cãi"
+},
+{
+"p": "public controversy",
+"vi": "tranh cãi trong dư luận"
+}
+],
+"s": "The new rule sparked public controversy.",
+"d": [
+"contrary",
+"comedy"
+]
+},
+{
+"term": "conviction",
+"colls": [
+{
+"p": "criminal conviction",
+"vi": "bản án hình sự"
+},
+{
+"p": "overturn a conviction",
+"vi": "hủy bản án"
+}
+],
+"s": "The court overturned his conviction last year.",
+"d": [
+"convention",
+"convenience"
+]
+},
+{
+"term": "venue",
+"colls": [
+{
+"p": "wedding venue",
+"vi": "địa điểm tổ chức cưới"
+},
+{
+"p": "change the venue",
+"vi": "đổi địa điểm"
+}
+],
+"s": "The venue for the meeting has changed.",
+"d": [
+"menu",
+"revenue"
+]
+},
+{
+"term": "protest",
+"colls": [
+{
+"p": "peaceful protest",
+"vi": "cuộc biểu tình ôn hòa"
+},
+{
+"p": "in protest",
+"vi": "để phản đối"
+}
+],
+"s": "Workers held a peaceful protest outside the factory.",
+"d": [
+"product",
+"process"
+]
+},
+{
+"term": "indulgence",
+"colls": [
+{
+"p": "parental indulgence",
+"vi": "sự nuông chiều của cha mẹ"
+},
+{
+"p": "small indulgence",
+"vi": "chút nuông chiều bản thân"
+}
+],
+"s": "Too much parental indulgence can spoil children.",
+"d": [
+"intelligence",
+"indigestion"
+]
+},
+{
+"term": "grief",
+"colls": [
+{
+"p": "deep grief",
+"vi": "nỗi đau buồn sâu sắc"
+},
+{
+"p": "overcome grief",
+"vi": "vượt qua nỗi đau"
+}
+],
+"s": "She was overcome with grief after the funeral.",
+"d": [
+"greed",
+"grace"
+]
+},
+{
+"term": "shattered",
+"colls": [
+{
+"p": "shattered dreams",
+"vi": "giấc mơ tan vỡ"
+},
+{
+"p": "feel shattered",
+"vi": "cảm thấy suy sụp"
+}
+],
+"s": "He felt shattered after the divorce.",
+"d": [
+"flattered",
+"scattered"
+]
+},
+{
+"term": "rally",
+"colls": [
+{
+"p": "rally support",
+"vi": "tập hợp sự ủng hộ"
+},
+{
+"p": "rally the team",
+"vi": "động viên cả đội"
+}
+],
+"s": "The captain tried to rally the team at half-time.",
+"d": [
+"rely",
+"really"
+]
+},
+{
+"term": "impact",
+"colls": [
+{
+"p": "have an impact on",
+"vi": "tác động đến"
+},
+{
+"p": "negative impact",
+"vi": "tác động tiêu cực"
+}
+],
+"s": "Social media has a big impact on teenagers.",
+"d": [
+"import",
+"impulse"
+]
+},
+{
+"term": "awareness",
+"colls": [
+{
+"p": "raise awareness",
+"vi": "nâng cao nhận thức"
+},
+{
+"p": "public awareness",
+"vi": "nhận thức cộng đồng"
+}
+],
+"s": "The campaign aims to raise awareness of road safety.",
+"d": [
+"weakness",
+"wilderness"
+]
+},
+{
+"term": "regional",
+"colls": [
+{
+"p": "regional office",
+"vi": "văn phòng khu vực"
+},
+{
+"p": "regional accent",
+"vi": "giọng địa phương"
+}
+],
+"s": "She works at the regional office in Da Nang.",
+"d": [
+"rational",
+"original"
+]
+},
+{
+"term": "escalation",
+"colls": [
+{
+"p": "escalation of conflict",
+"vi": "sự leo thang xung đột"
+},
+{
+"p": "avoid escalation",
+"vi": "tránh leo thang"
+}
+],
+"s": "Both sides want to avoid further escalation.",
+"d": [
+"education",
+"elevation"
+]
+},
+{
+"term": "Water‑cartage",
+"colls": [
+{
+"p": "Water-cartage service",
+"vi": "dịch vụ chở nước"
+},
+{
+"p": "hire Water-cartage",
+"vi": "thuê xe chở nước"
+}
+],
+"s": "During the drought, villages relied on Water‑cartage.",
+"d": [
+"Fire-fighting",
+"Wood-carving"
+]
+},
+{
+"term": "charge",
+"colls": [
+{
+"p": "free of charge",
+"vi": "miễn phí"
+},
+{
+"p": "service charge",
+"vi": "phí dịch vụ"
+}
+],
+"s": "Delivery is free of charge this week.",
+"d": [
+"change",
+"chance"
+]
+},
+{
+"term": "to the extent that",
+"colls": [
+{
+"p": "to the extent that it hurts",
+"vi": "đến mức gây tổn thương"
+},
+{
+"p": "worry to the extent that",
+"vi": "lo lắng đến mức"
+}
+],
+"s": "He worked hard to the extent that he fell ill.",
+"d": [
+"in the event that",
+"on the grounds that"
+]
+},
+{
+"term": "crude",
+"colls": [
+{
+"p": "crude joke",
+"vi": "câu đùa thô tục"
+},
+{
+"p": "crude oil",
+"vi": "dầu thô"
+}
+],
+"s": "Please don't tell crude jokes at dinner.",
+"d": [
+"cute",
+"calm"
+]
+},
+{
+"term": "mature",
+"colls": [
+{
+"p": "mature attitude",
+"vi": "thái độ chín chắn"
+},
+{
+"p": "emotionally mature",
+"vi": "trưởng thành về cảm xúc"
+}
+],
+"s": "She is very mature for her age.",
+"d": [
+"nature",
+"manual"
+]
+},
+{
+"term": "sensible",
+"colls": [
+{
+"p": "sensible decision",
+"vi": "quyết định hợp lý"
+},
+{
+"p": "sensible person",
+"vi": "người biết điều"
+}
+],
+"s": "It was a sensible decision to save money.",
+"d": [
+"sensitive",
+"visible"
+]
+},
+{
+"term": "unambitious",
+"colls": [
+{
+"p": "unambitious plan",
+"vi": "kế hoạch thiếu tham vọng"
+},
+{
+"p": "seem unambitious",
+"vi": "có vẻ thiếu chí tiến thủ"
+}
+],
+"s": "His unambitious attitude worried his parents.",
+"d": [
+"unemployed",
+"unexpected"
+]
+},
+{
+"term": "apathetic",
+"colls": [
+{
+"p": "apathetic voters",
+"vi": "cử tri thờ ơ"
+},
+{
+"p": "apathetic attitude",
+"vi": "thái độ thờ ơ"
+}
+],
+"s": "Many young people seem apathetic about politics.",
+"d": [
+"athletic",
+"emphatic"
+]
+},
+{
+"term": "determined",
+"colls": [
+{
+"p": "determined to succeed",
+"vi": "quyết tâm thành công"
+},
+{
+"p": "fiercely determined",
+"vi": "cực kỳ quyết tâm"
+}
+],
+"s": "She is determined to pass the bar exam.",
+"d": [
+"terminated",
+"delivered"
+]
+},
+{
+"term": "decisive",
+"colls": [
+{
+"p": "decisive action",
+"vi": "hành động quyết đoán"
+},
+{
+"p": "decisive moment",
+"vi": "thời khắc quyết định"
+}
+],
+"s": "The manager took decisive action to cut costs.",
+"d": [
+"divisive",
+"defensive"
+]
+},
+{
+"term": "conservative",
+"colls": [
+{
+"p": "conservative views",
+"vi": "quan điểm bảo thủ"
+},
+{
+"p": "conservative estimate",
+"vi": "ước tính thận trọng"
+}
+],
+"s": "My grandparents hold very conservative views.",
+"d": [
+"conversation",
+"conservatory"
+]
+},
+{
+"term": "obstinate",
+"colls": [
+{
+"p": "obstinate refusal",
+"vi": "sự từ chối ngoan cố"
+},
+{
+"p": "obstinate child",
+"vi": "đứa trẻ bướng bỉnh"
+}
+],
+"s": "The obstinate child refused to eat vegetables.",
+"d": [
+"obvious",
+"obedient"
+]
+},
+{
+"term": "dull",
+"colls": [
+{
+"p": "dull meeting",
+"vi": "cuộc họp tẻ nhạt"
+},
+{
+"p": "dull pain",
+"vi": "cơn đau âm ỉ"
+}
+],
+"s": "The lecture was long and dull.",
+"d": [
+"doll",
+"dual"
+]
+},
+{
+"term": "dishonest",
+"colls": [
+{
+"p": "dishonest behaviour",
+"vi": "hành vi gian dối"
+},
+{
+"p": "dishonest employee",
+"vi": "nhân viên không trung thực"
+}
+],
+"s": "The dishonest employee stole from the till.",
+"d": [
+"disabled",
+"distant"
+]
+},
+{
+"term": "deceitful",
+"colls": [
+{
+"p": "deceitful behaviour",
+"vi": "hành vi lừa lọc"
+},
+{
+"p": "deceitful person",
+"vi": "người xảo trá"
+}
+],
+"s": "His deceitful smile fooled many investors.",
+"d": [
+"delightful",
+"deceased"
+]
+},
+{
+"term": "decent",
+"colls": [
+{
+"p": "decent salary",
+"vi": "mức lương khá"
+},
+{
+"p": "decent person",
+"vi": "người tử tế"
+}
+],
+"s": "She earns a decent salary as a lawyer.",
+"d": [
+"recent",
+"descent"
+]
+},
+{
+"term": "considerate",
+"colls": [
+{
+"p": "considerate neighbour",
+"vi": "hàng xóm chu đáo"
+},
+{
+"p": "be considerate of",
+"vi": "biết nghĩ cho"
+}
+],
+"s": "It was considerate of you to call first.",
+"d": [
+"considerable",
+"consecutive"
+]
+},
+{
+"term": "warm-hearted",
+"colls": [
+{
+"p": "warm-hearted person",
+"vi": "người có tấm lòng ấm áp"
+},
+{
+"p": "warm-hearted welcome",
+"vi": "sự chào đón nồng hậu"
+}
+],
+"s": "Our warm-hearted neighbour brought us soup.",
+"d": [
+"cold-blooded",
+"short-sighted"
+]
+},
+{
+"term": "indifferent",
+"colls": [
+{
+"p": "indifferent to",
+"vi": "thờ ơ với"
+},
+{
+"p": "remain indifferent",
+"vi": "vẫn dửng dưng"
+}
+],
+"s": "He seemed indifferent to her complaints.",
+"d": [
+"independent",
+"inefficient"
+]
+},
+{
+"term": "aloof",
+"colls": [
+{
+"p": "remain aloof",
+"vi": "giữ thái độ xa cách"
+},
+{
+"p": "aloof manner",
+"vi": "cung cách lạnh lùng"
+}
+],
+"s": "The new boss seems cold and aloof.",
+"d": [
+"alive",
+"afloat"
+]
+},
+{
+"term": "reserved",
+"colls": [
+{
+"p": "reserved personality",
+"vi": "tính cách kín đáo"
+},
+{
+"p": "reserved seat",
+"vi": "ghế đã đặt trước"
+}
+],
+"s": "She is quiet and rather reserved at parties.",
+"d": [
+"reversed",
+"removed"
+]
+},
+{
+"term": "withdrawn",
+"colls": [
+{
+"p": "become withdrawn",
+"vi": "trở nên khép kín"
+},
+{
+"p": "quiet and withdrawn",
+"vi": "lặng lẽ và thu mình"
+}
+],
+"s": "After the accident, he became quiet and withdrawn.",
+"d": [
+"widespread",
+"worn-out"
+]
+},
+{
+"term": "cowardly",
+"colls": [
+{
+"p": "cowardly act",
+"vi": "hành động hèn nhát"
+},
+{
+"p": "cowardly attack",
+"vi": "cuộc tấn công hèn hạ"
+}
+],
+"s": "Running away was a cowardly act.",
+"d": [
+"cordially",
+"costly"
+]
+},
+{
+"term": "despicable",
+"colls": [
+{
+"p": "despicable act",
+"vi": "hành động đê tiện"
+},
+{
+"p": "despicable behaviour",
+"vi": "hành vi đáng khinh"
+}
+],
+"s": "Cheating the elderly is a despicable act.",
+"d": [
+"desirable",
+"dependable"
+]
+},
+{
+"term": "hypocritical",
+"colls": [
+{
+"p": "hypocritical attitude",
+"vi": "thái độ đạo đức giả"
+},
+{
+"p": "sound hypocritical",
+"vi": "nghe có vẻ giả tạo"
+}
+],
+"s": "It is hypocritical to preach what you don't practise.",
+"d": [
+"historical",
+"hysterical"
+]
+},
+{
+"term": "two-faced",
+"colls": [
+{
+"p": "two-faced colleague",
+"vi": "đồng nghiệp hai mặt"
+},
+{
+"p": "two-faced liar",
+"vi": "kẻ dối trá hai mặt"
+}
+],
+"s": "Don't trust him; he's totally two-faced.",
+"d": [
+"two-way",
+"part-time"
+]
+},
+{
+"term": "noble",
+"colls": [
+{
+"p": "noble cause",
+"vi": "sự nghiệp cao cả"
+},
+{
+"p": "noble gesture",
+"vi": "cử chỉ cao thượng"
+}
+],
+"s": "Helping the poor is a noble cause.",
+"d": [
+"nimble",
+"novel"
+]
+},
+{
+"term": "integrity",
+"colls": [
+{
+"p": "personal integrity",
+"vi": "sự chính trực cá nhân"
+},
+{
+"p": "professional integrity",
+"vi": "đạo đức nghề nghiệp"
+}
+],
+"s": "A judge must have great professional integrity.",
+"d": [
+"intensity",
+"interest"
+]
+},
+{
+"term": "honorable",
+"colls": [
+{
+"p": "honorable man",
+"vi": "người đáng kính"
+},
+{
+"p": "honorable intentions",
+"vi": "ý định đàng hoàng"
+}
+],
+"s": "He is an honorable man who keeps his promises.",
+"d": [
+"horrible",
+"humble"
+]
+},
+{
+"term": "capable",
+"colls": [
+{
+"p": "capable of",
+"vi": "có khả năng"
+},
+{
+"p": "highly capable",
+"vi": "rất có năng lực"
+}
+],
+"s": "She is capable of handling difficult clients.",
+"d": [
+"careful",
+"capital"
+]
+},
+{
+"term": "resourceful",
+"colls": [
+{
+"p": "resourceful person",
+"vi": "người tháo vát"
+},
+{
+"p": "remarkably resourceful",
+"vi": "tháo vát lạ thường"
+}
+],
+"s": "A resourceful lawyer always finds a solution.",
+"d": [
+"restful",
+"regretful"
+]
+},
+{
+"term": "dramatically",
+"colls": [
+{
+"p": "increase dramatically",
+"vi": "tăng mạnh"
+},
+{
+"p": "change dramatically",
+"vi": "thay đổi rõ rệt"
+}
+],
+"s": "House prices have risen dramatically this year.",
+"d": [
+"quietly",
+"politely"
+]
+},
+{
+"term": "thumb",
+"colls": [
+{
+"p": "thumbs up",
+"vi": "giơ ngón cái tán thành"
+},
+{
+"p": "rule of thumb",
+"vi": "quy tắc kinh nghiệm"
+}
+],
+"s": "As a rule of thumb, read contracts twice.",
+"d": [
+"finger",
+"foot"
+]
+},
+{
+"term": "cuticle",
+"colls": [
+{
+"p": "push back the cuticle",
+"vi": "đẩy da quanh móng"
+},
+{
+"p": "cuticle oil",
+"vi": "dầu dưỡng da móng"
+}
+],
+"s": "The manicurist trimmed my cuticle carefully.",
+"d": [
+"eyebrow",
+"collar"
+]
+},
+{
+"term": "dark circles",
+"colls": [
+{
+"p": "dark circles under the eyes",
+"vi": "quầng thâm dưới mắt"
+},
+{
+"p": "hide dark circles",
+"vi": "che quầng thâm"
+}
+],
+"s": "Late nights left dark circles under her eyes.",
+"d": [
+"red lips",
+"white teeth"
+]
+},
+{
+"term": "freckles",
+"colls": [
+{
+"p": "have freckles",
+"vi": "có tàn nhang"
+},
+{
+"p": "freckles on the nose",
+"vi": "tàn nhang trên mũi"
+}
+],
+"s": "She has cute freckles across her nose.",
+"d": [
+"wrinkles",
+"pimples"
+]
+},
+{
+"term": "acne",
+"colls": [
+{
+"p": "suffer from acne",
+"vi": "bị mụn"
+},
+{
+"p": "acne scars",
+"vi": "sẹo mụn"
+}
+],
+"s": "Many teenagers suffer from acne.",
+"d": [
+"asthma",
+"anger"
+]
+},
+{
+"term": "jaw",
+"colls": [
+{
+"p": "strong jaw",
+"vi": "quai hàm khỏe"
+},
+{
+"p": "jaw drop",
+"vi": "há hốc mồm"
+}
+],
+"s": "My jaw dropped when I saw the bill.",
+"d": [
+"knee",
+"wrist"
+]
+},
+{
+"term": "apply",
+"colls": [
+{
+"p": "apply cream",
+"vi": "thoa kem"
+},
+{
+"p": "apply sunscreen",
+"vi": "thoa kem chống nắng"
+}
+],
+"s": "apply sunscreen before going to the beach.",
+"d": [
+"swallow",
+"spill"
+]
+},
+{
+"term": "pluck",
+"colls": [
+{
+"p": "pluck eyebrows",
+"vi": "nhổ lông mày"
+},
+{
+"p": "pluck a chicken",
+"vi": "vặt lông gà"
+}
+],
+"s": "She used tweezers to pluck her eyebrows.",
+"d": [
+"paint",
+"plant"
+]
+},
+{
+"term": "powder",
+"colls": [
+{
+"p": "face powder",
+"vi": "phấn phủ"
+},
+{
+"p": "baby powder",
+"vi": "phấn rôm"
+}
+],
+"s": "She put on some face powder before the meeting.",
+"d": [
+"flour",
+"sauce"
+]
+},
+{
+"term": "makeup brush",
+"colls": [
+{
+"p": "clean your makeup brush",
+"vi": "vệ sinh cọ trang điểm"
+},
+{
+"p": "soft makeup brush",
+"vi": "cọ trang điểm mềm"
+}
+],
+"s": "Wash your makeup brush once a week.",
+"d": [
+"hair dryer",
+"nail file"
+]
+},
+{
+"term": "blush brush",
+"colls": [
+{
+"p": "angled blush brush",
+"vi": "cọ má hồng xéo"
+},
+{
+"p": "use a blush brush",
+"vi": "dùng cọ má hồng"
+}
+],
+"s": "Sweep colour on your cheeks with a blush brush.",
+"d": [
+"tooth brush",
+"paint roller"
+]
+},
+{
+"term": "eyeshadow brush",
+"colls": [
+{
+"p": "small eyeshadow brush",
+"vi": "cọ phấn mắt nhỏ"
+},
+{
+"p": "blend with an eyeshadow brush",
+"vi": "tán bằng cọ phấn mắt"
+}
+],
+"s": "Blend the colour with an eyeshadow brush.",
+"d": [
+"eyebrow pencil",
+"lip balm"
+]
+},
+{
+"term": "crook",
+"colls": [
+{
+"p": "crook your finger",
+"vi": "ngoắc ngón tay"
+},
+{
+"p": "crook a finger at someone",
+"vi": "ngoắc tay gọi ai"
+}
+],
+"s": "It is rude to crook your finger at people.",
+"d": [
+"wave",
+"shake"
+]
+},
+{
+"term": "shake out",
+"colls": [
+{
+"p": "shake out a towel",
+"vi": "giũ khăn"
+},
+{
+"p": "shake out the rug",
+"vi": "giũ tấm thảm"
+}
+],
+"s": "shake out the wet shirt before hanging it.",
+"d": [
+"pick up",
+"turn off"
+]
+},
+{
+"term": "rinse",
+"colls": [
+{
+"p": "rinse with water",
+"vi": "tráng bằng nước"
+},
+{
+"p": "rinse your mouth",
+"vi": "súc miệng"
+}
+],
+"s": "rinse the rice twice before cooking.",
+"d": [
+"fry",
+"peel"
+]
+},
+{
+"term": "flush",
+"colls": [
+{
+"p": "flush the toilet",
+"vi": "giật nước bồn cầu"
+},
+{
+"p": "flush out toxins",
+"vi": "đào thải độc tố"
+}
+],
+"s": "Please flush the toilet after use.",
+"d": [
+"brush",
+"fold"
+]
+},
+{
+"term": "turn",
+"colls": [
+{
+"p": "turn the key",
+"vi": "vặn chìa khóa"
+},
+{
+"p": "turn the handle",
+"vi": "xoay tay nắm"
+}
+],
+"s": "turn the key to the left to unlock.",
+"d": [
+"throw",
+"kick"
+]
+},
+{
+"term": "crumple",
+"colls": [
+{
+"p": "crumple the paper",
+"vi": "vò nát tờ giấy"
+},
+{
+"p": "crumpled shirt",
+"vi": "áo nhàu"
+}
+],
+"s": "Please don't crumple the contract; we need it.",
+"d": [
+"iron",
+"frame"
+]
+},
+{
+"term": "squeeze",
+"colls": [
+{
+"p": "squeeze a lemon",
+"vi": "vắt chanh"
+},
+{
+"p": "squeeze someone's hand",
+"vi": "siết tay ai"
+}
+],
+"s": "squeeze some lemon juice over the fish.",
+"d": [
+"sprinkle",
+"slice"
+]
+},
+{
+"term": "knead",
+"colls": [
+{
+"p": "knead the dough",
+"vi": "nhào bột"
+},
+{
+"p": "knead for ten minutes",
+"vi": "nhào trong mười phút"
+}
+],
+"s": "knead the dough until it is smooth.",
+"d": [
+"boil",
+"freeze"
+]
+},
+{
+"term": "stroke",
+"colls": [
+{
+"p": "stroke the cat",
+"vi": "vuốt ve con mèo"
+},
+{
+"p": "stroke someone's hair",
+"vi": "vuốt tóc ai"
+}
+],
+"s": "She likes to stroke the sleeping cat.",
+"d": [
+"kick",
+"wash"
+]
+},
+{
+"term": "pat",
+"colls": [
+{
+"p": "pat on the back",
+"vi": "vỗ vai khen ngợi"
+},
+{
+"p": "pat someone's head",
+"vi": "xoa đầu ai"
+}
+],
+"s": "My boss gave me a pat on the back.",
+"d": [
+"push",
+"kick"
+]
+},
+{
+"term": "snap",
+"colls": [
+{
+"p": "snap your fingers",
+"vi": "búng tay"
+},
+{
+"p": "snap a photo",
+"vi": "chụp nhanh một tấm ảnh"
+}
+],
+"s": "He can snap his fingers to the beat.",
+"d": [
+"shake",
+"wash"
+]
+},
+{
+"term": "inhale",
+"colls": [
+{
+"p": "inhale deeply",
+"vi": "hít sâu"
+},
+{
+"p": "inhale smoke",
+"vi": "hít phải khói"
+}
+],
+"s": "inhale deeply and hold for five seconds.",
+"d": [
+"swallow",
+"chew"
+]
+},
+{
+"term": "scratch",
+"colls": [
+{
+"p": "scratch an itch",
+"vi": "gãi chỗ ngứa"
+},
+{
+"p": "scratch the surface",
+"vi": "mới chạm bề mặt"
+}
+],
+"s": "Try not to scratch the mosquito bite.",
+"d": [
+"scream",
+"sketch"
+]
+},
+{
+"term": "facepalm",
+"colls": [
+{
+"p": "do a facepalm",
+"vi": "vỗ trán bó tay"
+},
+{
+"p": "make someone facepalm",
+"vi": "khiến ai phải vỗ trán"
+}
+],
+"s": "His silly excuse made me facepalm.",
+"d": [
+"applaud",
+"whistle"
+]
+},
+{
+"term": "squint",
+"colls": [
+{
+"p": "squint at the screen",
+"vi": "nheo mắt nhìn màn hình"
+},
+{
+"p": "squint in the sunlight",
+"vi": "nheo mắt dưới nắng"
+}
+],
+"s": "I had to squint to read the small print.",
+"d": [
+"sprint",
+"sneeze"
+]
+},
+{
+"term": "shrug",
+"colls": [
+{
+"p": "shrug your shoulders",
+"vi": "nhún vai"
+},
+{
+"p": "shrug off",
+"vi": "gạt bỏ, xem nhẹ"
+}
+],
+"s": "He would just shrug and walk away.",
+"d": [
+"nod",
+"wave"
+]
+},
+{
+"term": "tear",
+"colls": [
+{
+"p": "tear up a letter",
+"vi": "xé lá thư"
+},
+{
+"p": "tear open",
+"vi": "xé toạc"
+}
+],
+"s": "She decided to tear up his old letters.",
+"d": [
+"fold",
+"write"
+]
+},
+{
+"term": "grope",
+"colls": [
+{
+"p": "grope for the light switch",
+"vi": "mò tìm công tắc"
+},
+{
+"p": "grope in the dark",
+"vi": "mò mẫm trong bóng tối"
+}
+],
+"s": "I had to grope for the switch in the dark.",
+"d": [
+"grip",
+"greet"
+]
+},
+{
+"term": "pry",
+"colls": [
+{
+"p": "pry open",
+"vi": "cạy mở"
+},
+{
+"p": "pry into",
+"vi": "tọc mạch vào"
+}
+],
+"s": "He used a knife to pry open the lid.",
+"d": [
+"pray",
+"pay"
+]
+},
+{
+"term": "bend over",
+"colls": [
+{
+"p": "bend over to pick up",
+"vi": "cúi xuống nhặt"
+},
+{
+"p": "bend over backwards",
+"vi": "cố hết sức"
+}
+],
+"s": "I had to bend over to tie my shoelaces.",
+"d": [
+"stand by",
+"look up"
+]
+},
+{
+"term": "sneeze",
+"colls": [
+{
+"p": "sneeze loudly",
+"vi": "hắt hơi to"
+},
+{
+"p": "make someone sneeze",
+"vi": "làm ai hắt hơi"
+}
+],
+"s": "Dust always makes me sneeze.",
+"d": [
+"snore",
+"smile"
+]
+},
+{
+"term": "sniffle",
+"colls": [
+{
+"p": "have the sniffles",
+"vi": "bị sụt sịt"
+},
+{
+"p": "stop sniffling",
+"vi": "ngừng sụt sịt"
+}
+],
+"s": "The cold made the child sniffle all night.",
+"d": [
+"giggle",
+"whistle"
+]
+},
+{
+"term": "gentle",
+"colls": [
+{
+"p": "gentle voice",
+"vi": "giọng nói dịu dàng"
+},
+{
+"p": "gentle reminder",
+"vi": "lời nhắc nhẹ nhàng"
+}
+],
+"s": "This is a gentle reminder about tomorrow's deadline.",
+"d": [
+"giant",
+"guilty"
+]
+},
+{
+"term": "meek",
+"colls": [
+{
+"p": "meek and quiet",
+"vi": "hiền lành ít nói"
+},
+{
+"p": "meek obedience",
+"vi": "sự phục tùng nhu mì"
+}
+],
+"s": "She was too meek to argue with her boss.",
+"d": [
+"mean",
+"bold"
+]
+},
+{
+"term": "docile",
+"colls": [
+{
+"p": "docile animal",
+"vi": "con vật dễ bảo"
+},
+{
+"p": "docile workforce",
+"vi": "lực lượng lao động dễ bảo"
+}
+],
+"s": "The horse is docile and easy to ride.",
+"d": [
+"fragile",
+"hostile"
+]
+},
+{
+"term": "mild",
+"colls": [
+{
+"p": "mild weather",
+"vi": "thời tiết ôn hòa"
+},
+{
+"p": "mild symptoms",
+"vi": "triệu chứng nhẹ"
+}
+],
+"s": "Most patients only had mild symptoms.",
+"d": [
+"wild",
+"mixed"
+]
+},
+{
+"term": "cruel",
+"colls": [
+{
+"p": "cruel joke",
+"vi": "trò đùa ác"
+},
+{
+"p": "cruel to animals",
+"vi": "tàn nhẫn với động vật"
+}
+],
+"s": "It is cruel to keep a dog chained all day.",
+"d": [
+"cool",
+"crucial"
+]
+},
+{
+"term": "vicious",
+"colls": [
+{
+"p": "vicious circle",
+"vi": "vòng luẩn quẩn"
+},
+{
+"p": "vicious attack",
+"vi": "cuộc tấn công dã man"
+}
+],
+"s": "Debt can become a vicious circle.",
+"d": [
+"delicious",
+"curious"
+]
+},
+{
+"term": "ruthless",
+"colls": [
+{
+"p": "ruthless competitor",
+"vi": "đối thủ tàn nhẫn"
+},
+{
+"p": "ruthless efficiency",
+"vi": "hiệu quả không khoan nhượng"
+}
+],
+"s": "He is a ruthless businessman who never compromises.",
+"d": [
+"restless",
+"harmless"
+]
+},
+{
+"term": "wishy-washy",
+"colls": [
+{
+"p": "wishy-washy answer",
+"vi": "câu trả lời nước đôi"
+},
+{
+"p": "wishy-washy leader",
+"vi": "lãnh đạo ba phải"
+}
+],
+"s": "I hate his wishy-washy answers in meetings.",
+"d": [
+"well-known",
+"brand-new"
+]
+},
+{
+"term": "indecisive",
+"colls": [
+{
+"p": "indecisive leader",
+"vi": "lãnh đạo thiếu quyết đoán"
+},
+{
+"p": "remain indecisive",
+"vi": "vẫn do dự"
+}
+],
+"s": "He was too indecisive to choose a restaurant.",
+"d": [
+"inexpensive",
+"invisible"
+]
+},
+{
+"term": "narrow-minded",
+"colls": [
+{
+"p": "narrow-minded attitude",
+"vi": "thái độ hẹp hòi"
+},
+{
+"p": "narrow-minded people",
+"vi": "những người thiển cận"
+}
+],
+"s": "Don't be so narrow-minded about new ideas.",
+"d": [
+"open-air",
+"left-handed"
+]
+},
+{
+"term": "provincial",
+"colls": [
+{
+"p": "provincial town",
+"vi": "thị trấn tỉnh lẻ"
+},
+{
+"p": "provincial attitude",
+"vi": "tư duy tỉnh lẻ"
+}
+],
+"s": "Some see his views as old-fashioned and provincial.",
+"d": [
+"professional",
+"personal"
+]
+},
+{
+"term": "arrogant",
+"colls": [
+{
+"p": "arrogant attitude",
+"vi": "thái độ kiêu ngạo"
+},
+{
+"p": "arrogant behaviour",
+"vi": "hành vi ngạo mạn"
+}
+],
+"s": "His arrogant attitude annoyed the judge.",
+"d": [
+"elegant",
+"ignorant"
+]
+},
+{
+"term": "conceited",
+"colls": [
+{
+"p": "conceited person",
+"vi": "người tự phụ"
+},
+{
+"p": "sound conceited",
+"vi": "nghe có vẻ tự cao"
+}
+],
+"s": "He is so conceited about his good looks.",
+"d": [
+"concealed",
+"connected"
+]
+},
+{
+"term": "greedy",
+"colls": [
+{
+"p": "greedy landlord",
+"vi": "chủ nhà tham lam"
+},
+{
+"p": "greedy for money",
+"vi": "tham tiền"
+}
+],
+"s": "The greedy landlord raised the rent again.",
+"d": [
+"gloomy",
+"grateful"
+]
+},
+{
+"term": "grasping",
+"colls": [
+{
+"p": "grasping landlord",
+"vi": "chủ nhà hám lợi"
+},
+{
+"p": "grasping nature",
+"vi": "bản tính vơ vét"
+}
+],
+"s": "His grasping nature made him few friends.",
+"d": [
+"gracious",
+"gripping"
+]
+},
+{
+"term": "petty",
+"colls": [
+{
+"p": "petty argument",
+"vi": "cãi vã vặt vãnh"
+},
+{
+"p": "petty crime",
+"vi": "tội phạm vặt"
+}
+],
+"s": "Let's not fight over petty details.",
+"d": [
+"pretty",
+"plenty"
+]
+},
+{
+"term": "resentful",
+"colls": [
+{
+"p": "feel resentful",
+"vi": "cảm thấy oán giận"
+},
+{
+"p": "resentful of",
+"vi": "oán trách"
+}
+],
+"s": "She felt resentful about being ignored.",
+"d": [
+"restful",
+"respectful"
+]
+},
+{
+"term": "window bars",
+"colls": [
+{
+"p": "install window bars",
+"vi": "lắp song cửa sổ"
+},
+{
+"p": "metal window bars",
+"vi": "song cửa bằng kim loại"
+}
+],
+"s": "We installed window bars for the children's safety.",
+"d": [
+"door bells",
+"roof tiles"
+]
+},
+{
+"term": "plastic wrap",
+"colls": [
+{
+"p": "cover with plastic wrap",
+"vi": "bọc bằng màng bọc thực phẩm"
+},
+{
+"p": "roll of plastic wrap",
+"vi": "cuộn màng bọc"
+}
+],
+"s": "Cover the bowl with plastic wrap and chill it.",
+"d": [
+"paper towel",
+"tin foil"
+]
+},
+{
+"term": "outdoor unit",
+"colls": [
+{
+"p": "air conditioner outdoor unit",
+"vi": "cục nóng điều hòa"
+},
+{
+"p": "noisy outdoor unit",
+"vi": "cục nóng ồn"
+}
+],
+"s": "The outdoor unit of the air conditioner is very noisy.",
+"d": [
+"indoor plant",
+"front door"
+]
+},
+{
+"term": "seat cushion",
+"colls": [
+{
+"p": "soft seat cushion",
+"vi": "nệm ngồi êm"
+},
+{
+"p": "car seat cushion",
+"vi": "nệm ghế ô tô"
+}
+],
+"s": "I bought a soft seat cushion for my office chair.",
+"d": [
+"table cloth",
+"shower curtain"
+]
+},
+{
+"term": "tray",
+"colls": [
+{
+"p": "serving tray",
+"vi": "khay bưng đồ"
+},
+{
+"p": "tea tray",
+"vi": "khay trà"
+}
+],
+"s": "The waiter brought drinks on a tray.",
+"d": [
+"tree",
+"tie"
+]
+},
+{
+"term": "coffee maker",
+"colls": [
+{
+"p": "turn on the coffee maker",
+"vi": "bật máy pha cà phê"
+},
+{
+"p": "automatic coffee maker",
+"vi": "máy pha cà phê tự động"
+}
+],
+"s": "The office bought a new coffee maker.",
+"d": [
+"coat hanger",
+"paper shredder"
+]
+},
+{
+"term": "curtain",
+"colls": [
+{
+"p": "draw the curtains",
+"vi": "kéo rèm"
+},
+{
+"p": "blackout curtain",
+"vi": "rèm cản sáng"
+}
+],
+"s": "Please draw the curtain; the sun is too bright.",
+"d": [
+"carpet",
+"kitchen"
+]
+},
+{
+"term": "subject teacher",
+"colls": [
+{
+"p": "maths subject teacher",
+"vi": "giáo viên bộ môn toán"
+},
+{
+"p": "meet each subject teacher",
+"vi": "gặp từng giáo viên bộ môn"
+}
+],
+"s": "Each subject teacher gives homework on Fridays.",
+"d": [
+"bus driver",
+"security guard"
+]
+},
+{
+"term": "PE teacher",
+"colls": [
+{
+"p": "strict PE teacher",
+"vi": "giáo viên thể dục nghiêm khắc"
+},
+{
+"p": "our PE teacher",
+"vi": "thầy thể dục của chúng tôi"
+}
+],
+"s": "Our PE teacher made us run five laps.",
+"d": [
+"IT manager",
+"Art dealer"
+]
+},
+{
+"term": "superior",
+"colls": [
+{
+"p": "immediate superior",
+"vi": "cấp trên trực tiếp"
+},
+{
+"p": "report to your superior",
+"vi": "báo cáo cấp trên"
+}
+],
+"s": "Please report this to your immediate superior.",
+"d": [
+"servant",
+"survivor"
+]
+},
+{
+"term": "cashier",
+"colls": [
+{
+"p": "pay the cashier",
+"vi": "trả tiền cho thu ngân"
+},
+{
+"p": "supermarket cashier",
+"vi": "thu ngân siêu thị"
+}
+],
+"s": "Please pay the cashier at the exit.",
+"d": [
+"cashew",
+"courier"
+]
+},
+{
+"term": "paternal grandparents",
+"colls": [
+{
+"p": "visit paternal grandparents",
+"vi": "thăm ông bà nội"
+},
+{
+"p": "live with paternal grandparents",
+"vi": "sống cùng ông bà nội"
+}
+],
+"s": "We spend Tet with my paternal grandparents.",
+"d": [
+"next-door neighbours",
+"former classmates"
+]
+},
+{
+"term": "maternal grandparents",
+"colls": [
+{
+"p": "visit maternal grandparents",
+"vi": "thăm ông bà ngoại"
+},
+{
+"p": "my maternal grandparents",
+"vi": "ông bà ngoại tôi"
+}
+],
+"s": "My maternal grandparents live in the countryside.",
+"d": [
+"business partners",
+"close rivals"
+]
+},
+{
+"term": "niece",
+"colls": [
+{
+"p": "my little niece",
+"vi": "cháu gái nhỏ của tôi"
+},
+{
+"p": "niece and nephew",
+"vi": "cháu gái và cháu trai"
+}
+],
+"s": "I bought a doll for my little niece.",
+"d": [
+"nurse",
+"piece"
+]
+},
+{
+"term": "nuclear family",
+"colls": [
+{
+"p": "traditional nuclear family",
+"vi": "gia đình hạt nhân truyền thống"
+},
+{
+"p": "live in a nuclear family",
+"vi": "sống trong gia đình hạt nhân"
+}
+],
+"s": "Most city couples now live in a nuclear family.",
+"d": [
+"new factory",
+"night market"
+]
+},
+{
+"term": "single parent family",
+"colls": [
+{
+"p": "grow up in a single parent family",
+"vi": "lớn lên trong gia đình đơn thân"
+},
+{
+"p": "support single parent families",
+"vi": "hỗ trợ gia đình đơn thân"
+}
+],
+"s": "She grew up in a single parent family in Hue.",
+"d": [
+"small rented flat",
+"crowded classroom"
+]
+},
+{
+"term": "parking attendant",
+"colls": [
+{
+"p": "tip the parking attendant",
+"vi": "boa cho người trông xe"
+},
+{
+"p": "ask the parking attendant",
+"vi": "hỏi người trông xe"
+}
+],
+"s": "The parking attendant gave me a ticket for my bike.",
+"d": [
+"flight attendant",
+"bank manager"
+]
+},
+{
+"term": "doorman",
+"colls": [
+{
+"p": "hotel doorman",
+"vi": "người gác cửa khách sạn"
+},
+{
+"p": "the doorman opened",
+"vi": "người gác cửa mở"
+}
+],
+"s": "The hotel doorman carried our luggage inside.",
+"d": [
+"dolphin",
+"dentist"
+]
+},
+{
+"term": "casual friend",
+"colls": [
+{
+"p": "just a casual friend",
+"vi": "chỉ là bạn xã giao"
+},
+{
+"p": "casual friends at work",
+"vi": "bạn xã giao ở chỗ làm"
+}
+],
+"s": "He is just a casual friend, not a close one.",
+"d": [
+"family doctor",
+"best man"
+]
+},
+{
+"term": "a peer",
+"colls": [
+{
+"p": "compare yourself with a peer",
+"vi": "so mình với bạn đồng trang lứa"
+},
+{
+"p": "learn from a peer",
+"vi": "học từ bạn đồng niên"
+}
+],
+"s": "It's easier to ask a peer than a teacher.",
+"d": [
+"a parent",
+"a pilot"
+]
+},
+{
+"term": "bricklayer",
+"colls": [
+{
+"p": "skilled bricklayer",
+"vi": "thợ xây lành nghề"
+},
+{
+"p": "hire a bricklayer",
+"vi": "thuê thợ xây"
+}
+],
+"s": "We hired a bricklayer to build the garden wall.",
+"d": [
+"banker",
+"baker"
+]
+},
+{
+"term": "receptionist",
+"colls": [
+{
+"p": "hotel receptionist",
+"vi": "lễ tân khách sạn"
+},
+{
+"p": "ask the receptionist",
+"vi": "hỏi lễ tân"
+}
+],
+"s": "Please leave your keys with the receptionist.",
+"d": [
+"recipient",
+"researcher"
+]
+},
+{
+"term": "domestic worker",
+"colls": [
+{
+"p": "hire a domestic worker",
+"vi": "thuê người giúp việc"
+},
+{
+"p": "live-in domestic worker",
+"vi": "người giúp việc ở lại nhà"
+}
+],
+"s": "They hired a domestic worker to help with cooking.",
+"d": [
+"foreign investor",
+"sales manager"
+]
+},
+{
+"term": "housekeeper",
+"colls": [
+{
+"p": "hotel housekeeper",
+"vi": "nhân viên buồng phòng"
+},
+{
+"p": "the housekeeper cleaned",
+"vi": "nhân viên dọn phòng đã dọn"
+}
+],
+"s": "The housekeeper cleaned our room every morning.",
+"d": [
+"goalkeeper",
+"shopkeeper"
+]
+},
+{
+"term": "hairdresser",
+"colls": [
+{
+"p": "go to the hairdresser",
+"vi": "đi cắt tóc"
+},
+{
+"p": "my usual hairdresser",
+"vi": "thợ làm tóc quen"
+}
+],
+"s": "I go to the same hairdresser every month.",
+"d": [
+"headmaster",
+"dressmaker"
+]
+},
+{
+"term": "electrician",
+"colls": [
+{
+"p": "call an electrician",
+"vi": "gọi thợ điện"
+},
+{
+"p": "licensed electrician",
+"vi": "thợ điện có chứng chỉ"
+}
+],
+"s": "Call an electrician to fix the wiring.",
+"d": [
+"optician",
+"magician"
+]
+},
+{
+"term": "sailor",
+"colls": [
+{
+"p": "experienced sailor",
+"vi": "thủy thủ dày dạn"
+},
+{
+"p": "sailor's uniform",
+"vi": "đồng phục thủy thủ"
+}
+],
+"s": "The old sailor told stories about the sea.",
+"d": [
+"tailor",
+"soldier"
+]
+},
+{
+"term": "technician",
+"colls": [
+{
+"p": "lab technician",
+"vi": "kỹ thuật viên phòng thí nghiệm"
+},
+{
+"p": "IT technician",
+"vi": "kỹ thuật viên tin học"
+}
+],
+"s": "The IT technician fixed my laptop quickly.",
+"d": [
+"politician",
+"musician"
+]
+},
+{
+"term": "civil servant",
+"colls": [
+{
+"p": "senior civil servant",
+"vi": "công chức cấp cao"
+},
+{
+"p": "become a civil servant",
+"vi": "trở thành công chức"
+}
+],
+"s": "She has been a civil servant for ten years.",
+"d": [
+"street vendor",
+"pop singer"
+]
+},
+{
+"term": "guard",
+"colls": [
+{
+"p": "security guard",
+"vi": "nhân viên bảo vệ"
+},
+{
+"p": "on guard",
+"vi": "cảnh giác"
+}
+],
+"s": "A security guard checked our bags.",
+"d": [
+"guide",
+"guest"
+]
+},
+{
+"term": "makeup artist",
+"colls": [
+{
+"p": "professional makeup artist",
+"vi": "chuyên gia trang điểm"
+},
+{
+"p": "hire a makeup artist",
+"vi": "thuê thợ trang điểm"
+}
+],
+"s": "The bride hired a famous makeup artist.",
+"d": [
+"tax adviser",
+"tour guide"
+]
+},
+{
+"term": "private-sector employee",
+"colls": [
+{
+"p": "private-sector employee benefits",
+"vi": "phúc lợi nhân viên tư nhân"
+},
+{
+"p": "work as a private-sector employee",
+"vi": "làm nhân viên khu vực tư"
+}
+],
+"s": "As a private-sector employee, I have flexible hours.",
+"d": [
+"retired soldier",
+"full-time student"
+]
+},
+{
+"term": "kitchen assistant",
+"colls": [
+{
+"p": "work as a kitchen assistant",
+"vi": "làm phụ bếp"
+},
+{
+"p": "hire a kitchen assistant",
+"vi": "thuê phụ bếp"
+}
+],
+"s": "He started as a kitchen assistant in a hotel.",
+"d": [
+"flight captain",
+"chief judge"
+]
+},
+{
+"term": "bank teller",
+"colls": [
+{
+"p": "ask the bank teller",
+"vi": "hỏi giao dịch viên"
+},
+{
+"p": "work as a bank teller",
+"vi": "làm giao dịch viên ngân hàng"
+}
+],
+"s": "The bank teller counted the cash twice.",
+"d": [
+"fortune teller",
+"story teller"
+]
+},
+{
+"term": "gardener",
+"colls": [
+{
+"p": "hire a gardener",
+"vi": "thuê người làm vườn"
+},
+{
+"p": "keen gardener",
+"vi": "người mê làm vườn"
+}
+],
+"s": "Our gardener waters the plants every morning.",
+"d": [
+"guardian",
+"gambler"
+]
+},
+{
+"term": "manual worker",
+"colls": [
+{
+"p": "skilled manual worker",
+"vi": "lao động chân tay lành nghề"
+},
+{
+"p": "manual worker wages",
+"vi": "lương lao động phổ thông"
+}
+],
+"s": "Every manual worker deserves a fair wage.",
+"d": [
+"music teacher",
+"film critic"
+]
+},
+{
+"term": "white-collar worker",
+"colls": [
+{
+"p": "white-collar worker salary",
+"vi": "lương nhân viên văn phòng"
+},
+{
+"p": "typical white-collar worker",
+"vi": "nhân viên văn phòng điển hình"
+}
+],
+"s": "A typical white-collar worker sits at a desk all day.",
+"d": [
+"blue-sky dreamer",
+"part-time model"
+]
+},
+{
+"term": "fisherman",
+"colls": [
+{
+"p": "local fisherman",
+"vi": "ngư dân địa phương"
+},
+{
+"p": "fisherman's boat",
+"vi": "thuyền đánh cá"
+}
+],
+"s": "The fisherman returned with a huge catch.",
+"d": [
+"firefighter",
+"freshman"
+]
+},
+{
+"term": "monk",
+"colls": [
+{
+"p": "Buddhist monk",
+"vi": "nhà sư Phật giáo"
+},
+{
+"p": "become a monk",
+"vi": "đi tu"
+}
+],
+"s": "A Buddhist monk lives at the old pagoda.",
+"d": [
+"mink",
+"punk"
+]
+},
+{
+"term": "construction helper",
+"colls": [
+{
+"p": "work as a construction helper",
+"vi": "làm phụ hồ"
+},
+{
+"p": "hire a construction helper",
+"vi": "thuê phụ hồ"
+}
+],
+"s": "He earns money as a construction helper in summer.",
+"d": [
+"travel agent",
+"music teacher"
+]
+},
+{
+"term": "gaze",
+"colls": [
+{
+"p": "steady gaze",
+"vi": "ánh nhìn kiên định"
+},
+{
+"p": "avoid someone's gaze",
+"vi": "tránh ánh nhìn của ai"
+}
+],
+"s": "She held his gaze without blinking.",
+"d": [
+"gate",
+"game"
+]
+},
+{
+"term": "nostril",
+"colls": [
+{
+"p": "flared nostrils",
+"vi": "lỗ mũi phập phồng"
+},
+{
+"p": "left nostril",
+"vi": "lỗ mũi trái"
+}
+],
+"s": "Smoke came out of his nostril.",
+"d": [
+"nostalgia",
+"eyelash"
+]
+},
+{
+"term": "ear canal",
+"colls": [
+{
+"p": "clean the ear canal",
+"vi": "vệ sinh ống tai"
+},
+{
+"p": "blocked ear canal",
+"vi": "ống tai bị tắc"
+}
+],
+"s": "Don't push cotton buds deep into your ear canal.",
+"d": [
+"eye drops",
+"nose ring"
+]
+},
+{
+"term": "temple",
+"colls": [
+{
+"p": "rub your temples",
+"vi": "xoa thái dương"
+},
+{
+"p": "pain in the temple",
+"vi": "đau ở thái dương"
+}
+],
+"s": "She rubbed her temple to ease the headache.",
+"d": [
+"ankle",
+"sample"
+]
+},
+{
+"term": "forehead",
+"colls": [
+{
+"p": "high forehead",
+"vi": "trán cao"
+},
+{
+"p": "wrinkled forehead",
+"vi": "trán nhăn"
+}
+],
+"s": "She wiped the sweat from her forehead.",
+"d": [
+"forearm",
+"foreword"
+]
+},
+{
+"term": "eyelid",
+"colls": [
+{
+"p": "double eyelid",
+"vi": "mắt hai mí"
+},
+{
+"p": "heavy eyelids",
+"vi": "mí mắt nặng trĩu"
+}
+],
+"s": "My eyelid started twitching after a long day.",
+"d": [
+"eyebrow",
+"earlobe"
+]
+},
+{
+"term": "chin crease",
+"colls": [
+{
+"p": "deep chin crease",
+"vi": "ngấn cằm sâu"
+},
+{
+"p": "baby's chin crease",
+"vi": "ngấn cằm của em bé"
+}
+],
+"s": "The baby has a cute little chin crease.",
+"d": [
+"knee pad",
+"hair clip"
+]
+},
+{
+"term": "Adam's apple",
+"colls": [
+{
+"p": "prominent Adam's apple",
+"vi": "yết hầu lộ rõ"
+},
+{
+"p": "his Adam's apple moved",
+"vi": "yết hầu anh ấy chuyển động"
+}
+],
+"s": "His Adam's apple moved as he swallowed.",
+"d": [
+"Apple watch",
+"Big toe"
+]
+},
+{
+"term": "collarbone",
+"colls": [
+{
+"p": "broken collarbone",
+"vi": "gãy xương quai xanh"
+},
+{
+"p": "visible collarbone",
+"vi": "xương quai xanh lộ rõ"
+}
+],
+"s": "He broke his collarbone in a bike accident.",
+"d": [
+"backbone",
+"cheekbone"
+]
+},
+{
+"term": "belly button",
+"colls": [
+{
+"p": "pierced belly button",
+"vi": "rốn xỏ khuyên"
+},
+{
+"p": "clean your belly button",
+"vi": "vệ sinh rốn"
+}
+],
+"s": "Babies have a soft, round belly button.",
+"d": [
+"bus button",
+"shirt collar"
+]
+},
+{
+"term": "upper arm",
+"colls": [
+{
+"p": "upper arm strength",
+"vi": "sức mạnh bắp tay"
+},
+{
+"p": "tattoo on the upper arm",
+"vi": "hình xăm trên bắp tay"
+}
+],
+"s": "He has a tattoo on his upper arm.",
+"d": [
+"lower lip",
+"back seat"
+]
+},
+{
+"term": "forearm",
+"colls": [
+{
+"p": "broken forearm",
+"vi": "gãy cẳng tay"
+},
+{
+"p": "strong forearm",
+"vi": "cẳng tay khỏe"
+}
+],
+"s": "He broke his forearm playing football.",
+"d": [
+"forehead",
+"forecast"
+]
+},
+{
+"term": "elbow",
+"colls": [
+{
+"p": "elbow room",
+"vi": "khoảng trống để xoay xở"
+},
+{
+"p": "bend your elbow",
+"vi": "gập khuỷu tay"
+}
+],
+"s": "Don't put your elbow on the dinner table.",
+"d": [
+"ankle",
+"eyebrow"
+]
+},
+{
+"term": "nape",
+"colls": [
+{
+"p": "nape of the neck",
+"vi": "gáy"
+},
+{
+"p": "kiss on the nape",
+"vi": "nụ hôn lên gáy"
+}
+],
+"s": "Her hair was tied at the nape of her neck.",
+"d": [
+"nap",
+"nail"
+]
+},
+{
+"term": "mole",
+"colls": [
+{
+"p": "small mole",
+"vi": "nốt ruồi nhỏ"
+},
+{
+"p": "mole on the cheek",
+"vi": "nốt ruồi trên má"
+}
+],
+"s": "She has a small mole above her lip.",
+"d": [
+"mule",
+"hole"
+]
+},
+{
+"term": "monolid",
+"colls": [
+{
+"p": "monolid eyes",
+"vi": "mắt một mí"
+},
+{
+"p": "makeup for monolid",
+"vi": "trang điểm cho mắt một mí"
+}
+],
+"s": "Many makeup tutorials target monolid eyes.",
+"d": [
+"mono",
+"monopoly"
+]
+},
+{
+"term": "masculinity",
+"colls": [
+{
+"p": "toxic masculinity",
+"vi": "nam tính độc hại"
+},
+{
+"p": "sense of masculinity",
+"vi": "cảm giác nam tính"
+}
+],
+"s": "The film explores ideas of masculinity and power.",
+"d": [
+"maturity",
+"majority"
+]
+},
+{
+"term": "femininity",
+"colls": [
+{
+"p": "traditional femininity",
+"vi": "nữ tính truyền thống"
+},
+{
+"p": "sense of femininity",
+"vi": "cảm giác nữ tính"
+}
+],
+"s": "Her dress expresses a soft femininity.",
+"d": [
+"fertility",
+"familiarity"
+]
+},
+{
+"term": "waist",
+"colls": [
+{
+"p": "slim waist",
+"vi": "eo thon"
+},
+{
+"p": "waist size",
+"vi": "số đo vòng eo"
+}
+],
+"s": "These trousers are too tight at the waist.",
+"d": [
+"waste",
+"wrist"
+]
+},
+{
+"term": "hip",
+"colls": [
+{
+"p": "hip bone",
+"vi": "xương hông"
+},
+{
+"p": "hands on hips",
+"vi": "chống nạnh"
+}
+],
+"s": "She put a hand on her hip and waited.",
+"d": [
+"lip",
+"heel"
+]
+},
+{
+"term": "pelvis",
+"colls": [
+{
+"p": "broken pelvis",
+"vi": "gãy xương chậu"
+},
+{
+"p": "pelvis pain",
+"vi": "đau xương chậu"
+}
+],
+"s": "Doctors found a crack in her pelvis.",
+"d": [
+"pencil",
+"palace"
+]
+},
+{
+"term": "ankle",
+"colls": [
+{
+"p": "sprain an ankle",
+"vi": "bong gân mắt cá"
+},
+{
+"p": "twist your ankle",
+"vi": "trẹo mắt cá chân"
+}
+],
+"s": "I twisted my ankle on the stairs.",
+"d": [
+"uncle",
+"angle"
+]
+},
+{
+"term": "shin",
+"colls": [
+{
+"p": "kick in the shin",
+"vi": "đá vào ống quyển"
+},
+{
+"p": "shin pad",
+"vi": "miếng bảo vệ ống chân"
+}
+],
+"s": "He wears pads to protect his shin.",
+"d": [
+"chin",
+"ship"
+]
+},
+{
+"term": "thigh",
+"colls": [
+{
+"p": "inner thigh",
+"vi": "đùi trong"
+},
+{
+"p": "thigh muscle",
+"vi": "cơ đùi"
+}
+],
+"s": "He pulled a thigh muscle during the race.",
+"d": [
+"thief",
+"tide"
+]
+},
+{
+"term": "calf",
+"colls": [
+{
+"p": "calf muscle",
+"vi": "cơ bắp chân"
+},
+{
+"p": "calf cramp",
+"vi": "chuột rút bắp chân"
+}
+],
+"s": "I got a cramp in my calf while swimming.",
+"d": [
+"cliff",
+"chef"
+]
+},
+{
+"term": "rib",
+"colls": [
+{
+"p": "broken rib",
+"vi": "gãy xương sườn"
+},
+{
+"p": "rib cage",
+"vi": "lồng ngực"
+}
+],
+"s": "He cracked a rib in the car crash.",
+"d": [
+"rid",
+"rim"
+]
+},
+{
+"term": "armpit",
+"colls": [
+{
+"p": "sweaty armpit",
+"vi": "nách đổ mồ hôi"
+},
+{
+"p": "armpit hair",
+"vi": "lông nách"
+}
+],
+"s": "His shirt was wet under the armpit.",
+"d": [
+"armchair",
+"airport"
+]
+},
+{
+"term": "sole",
+"colls": [
+{
+"p": "sole of the foot",
+"vi": "lòng bàn chân"
+},
+{
+"p": "rub your soles",
+"vi": "xoa lòng bàn chân"
+}
+],
+"s": "The sand burned the sole of my foot.",
+"d": [
+"soul",
+"sale"
+]
+},
+{
+"term": "palm",
+"colls": [
+{
+"p": "read someone's palm",
+"vi": "xem chỉ tay"
+},
+{
+"p": "sweaty palms",
+"vi": "lòng bàn tay đổ mồ hôi"
+}
+],
+"s": "My palm gets sweaty before exams.",
+"d": [
+"pain",
+"path"
+]
+},
+{
+"term": "whorl",
+"colls": [
+{
+"p": "fingerprint whorl",
+"vi": "vân tay xoáy"
+},
+{
+"p": "count your whorls",
+"vi": "đếm hoa tay"
+}
+],
+"s": "Each whorl on your finger is unique.",
+"d": [
+"world",
+"whale"
+]
+},
+{
+"term": "spill",
+"colls": [
+{
+"p": "spill coffee",
+"vi": "làm đổ cà phê"
+},
+{
+"p": "oil spill",
+"vi": "vụ tràn dầu"
+}
+],
+"s": "Be careful not to spill coffee on the documents.",
+"d": [
+"spell",
+"sip"
+]
+},
+{
+"term": "umbrella stand",
+"colls": [
+{
+"p": "leave it in the umbrella stand",
+"vi": "để ô vào giá"
+},
+{
+"p": "metal umbrella stand",
+"vi": "giá cắm ô kim loại"
+}
+],
+"s": "Leave your wet umbrella in the umbrella stand.",
+"d": [
+"coat pocket",
+"fruit bowl"
+]
+},
+{
+"term": "ornamental plant",
+"colls": [
+{
+"p": "grow ornamental plants",
+"vi": "trồng cây cảnh"
+},
+{
+"p": "indoor ornamental plant",
+"vi": "cây cảnh trong nhà"
+}
+],
+"s": "She keeps an ornamental plant on her desk.",
+"d": [
+"electric fan",
+"office printer"
+]
+},
+{
+"term": "gas pump",
+"colls": [
+{
+"p": "line up at the gas pump",
+"vi": "xếp hàng ở cột bơm xăng"
+},
+{
+"p": "self-service gas pump",
+"vi": "cột bơm xăng tự phục vụ"
+}
+],
+"s": "He stopped at the gas pump to refuel.",
+"d": [
+"water tap",
+"bus stop"
+]
+},
+{
+"term": "bar counter",
+"colls": [
+{
+"p": "sit at the bar counter",
+"vi": "ngồi ở quầy bar"
+},
+{
+"p": "behind the bar counter",
+"vi": "sau quầy bar"
+}
+],
+"s": "We sat at the bar counter and ordered drinks.",
+"d": [
+"train station",
+"dining table"
+]
+},
+{
+"term": "pot",
+"colls": [
+{
+"p": "cooking pot",
+"vi": "nồi nấu ăn"
+},
+{
+"p": "pot of tea",
+"vi": "ấm trà"
+}
+],
+"s": "Boil the eggs in a small pot.",
+"d": [
+"pit",
+"pet"
+]
+},
+{
+"term": "tap handle",
+"colls": [
+{
+"p": "turn the tap handle",
+"vi": "vặn tay vòi nước"
+},
+{
+"p": "broken tap handle",
+"vi": "tay vòi bị hỏng"
+}
+],
+"s": "Turn the tap handle to the right for hot water.",
+"d": [
+"door frame",
+"car horn"
+]
+},
+{
+"term": "tank",
+"colls": [
+{
+"p": "water tank",
+"vi": "bể nước"
+},
+{
+"p": "fuel tank",
+"vi": "bình xăng"
+}
+],
+"s": "The water tank on the roof is empty.",
+"d": [
+"tent",
+"task"
+]
+},
+{
+"term": "pour",
+"colls": [
+{
+"p": "pour water",
+"vi": "rót nước"
+},
+{
+"p": "pour a drink",
+"vi": "rót đồ uống"
+}
+],
+"s": "Let me pour you a glass of water.",
+"d": [
+"peel",
+"pack"
+]
+},
+{
+"term": "bucket",
+"colls": [
+{
+"p": "bucket of water",
+"vi": "xô nước"
+},
+{
+"p": "ice bucket",
+"vi": "xô đá"
+}
+],
+"s": "She carried a bucket of water to the garden.",
+"d": [
+"blanket",
+"budget"
+]
+},
+{
+"term": "bracket",
+"colls": [
+{
+"p": "wall bracket",
+"vi": "giá đỡ gắn tường"
+},
+{
+"p": "shelf bracket",
+"vi": "giá đỡ kệ"
+}
+],
+"s": "Fix the shelf with a metal bracket.",
+"d": [
+"blanket",
+"bucket"
+]
+},
+{
+"term": "pillar",
+"colls": [
+{
+"p": "stone pillar",
+"vi": "cột đá"
+},
+{
+"p": "pillar of society",
+"vi": "trụ cột xã hội"
+}
+],
+"s": "A huge stone pillar holds up the roof.",
+"d": [
+"pillow",
+"pilot"
+]
+},
+{
+"term": "kitchen island",
+"colls": [
+{
+"p": "marble kitchen island",
+"vi": "đảo bếp bằng đá"
+},
+{
+"p": "around the kitchen island",
+"vi": "quanh đảo bếp"
+}
+],
+"s": "We ate breakfast at the kitchen island.",
+"d": [
+"garden fence",
+"bathroom mirror"
+]
+},
+{
+"term": "wobbly",
+"colls": [
+{
+"p": "wobbly table",
+"vi": "bàn lung lay"
+},
+{
+"p": "wobbly tooth",
+"vi": "răng lung lay"
+}
+],
+"s": "This wobbly chair might break soon.",
+"d": [
+"wealthy",
+"woolly"
+]
+},
+{
+"term": "bed slat",
+"colls": [
+{
+"p": "broken bed slat",
+"vi": "thanh giường bị gãy"
+},
+{
+"p": "replace a bed slat",
+"vi": "thay thanh giường"
+}
+],
+"s": "One bed slat broke under the mattress.",
+"d": [
+"door mat",
+"wall clock"
+]
+},
+{
+"term": "headboard",
+"colls": [
+{
+"p": "wooden headboard",
+"vi": "đầu giường bằng gỗ"
+},
+{
+"p": "lean against the headboard",
+"vi": "tựa vào đầu giường"
+}
+],
+"s": "She leaned against the headboard to read.",
+"d": [
+"keyboard",
+"skateboard"
+]
+},
+{
+"term": "hanger",
+"colls": [
+{
+"p": "coat hanger",
+"vi": "móc treo áo"
+},
+{
+"p": "wooden hanger",
+"vi": "móc gỗ"
+}
+],
+"s": "Put your shirt on a hanger so it won't crease.",
+"d": [
+"hunger",
+"hammer"
+]
+},
+{
+"term": "dressing table",
+"colls": [
+{
+"p": "sit at the dressing table",
+"vi": "ngồi ở bàn trang điểm"
+},
+{
+"p": "dressing table mirror",
+"vi": "gương bàn trang điểm"
+}
+],
+"s": "Her perfume bottles sit on the dressing table.",
+"d": [
+"dining chair",
+"kitchen sink"
+]
+},
+{
+"term": "stair tread",
+"colls": [
+{
+"p": "slippery stair tread",
+"vi": "mặt bậc thang trơn"
+},
+{
+"p": "wooden stair tread",
+"vi": "mặt bậc gỗ"
+}
+],
+"s": "Watch out, the stair tread is wet.",
+"d": [
+"door frame",
+"light bulb"
+]
+},
+{
+"term": "step",
+"colls": [
+{
+"p": "top step",
+"vi": "bậc trên cùng"
+},
+{
+"p": "watch your step",
+"vi": "cẩn thận bước chân"
+}
+],
+"s": "Watch your step; the floor is wet.",
+"d": [
+"stop",
+"stamp"
+]
+},
+{
+"term": "stair railing",
+"colls": [
+{
+"p": "hold the stair railing",
+"vi": "vịn lan can cầu thang"
+},
+{
+"p": "wooden stair railing",
+"vi": "lan can gỗ"
+}
+],
+"s": "Hold the stair railing when you walk down.",
+"d": [
+"window frame",
+"ceiling fan"
+]
+},
+{
+"term": "drain",
+"colls": [
+{
+"p": "blocked drain",
+"vi": "cống bị tắc"
+},
+{
+"p": "down the drain",
+"vi": "đổ sông đổ biển"
+}
+],
+"s": "Hair often blocks the shower drain.",
+"d": [
+"train",
+"grain"
+]
+},
+{
+"term": "power bank",
+"colls": [
+{
+"p": "charge the power bank",
+"vi": "sạc pin dự phòng"
+},
+{
+"p": "portable power bank",
+"vi": "sạc dự phòng di động"
+}
+],
+"s": "My power bank saved me on the long trip.",
+"d": [
+"piggy bank",
+"river bank"
+]
+},
+{
+"term": "towel rack",
+"colls": [
+{
+"p": "heated towel rack",
+"vi": "giá treo khăn sưởi"
+},
+{
+"p": "hang it on the towel rack",
+"vi": "treo lên giá khăn"
+}
+],
+"s": "Hang your wet towel on the towel rack.",
+"d": [
+"spice rack",
+"bike lock"
+]
+},
+{
+"term": "signboard",
+"colls": [
+{
+"p": "shop signboard",
+"vi": "biển hiệu cửa hàng"
+},
+{
+"p": "neon signboard",
+"vi": "biển hiệu đèn neon"
+}
+],
+"s": "The shop put up a bright new signboard.",
+"d": [
+"cardboard",
+"keyboard"
+]
+},
+{
+"term": "fan blade",
+"colls": [
+{
+"p": "dusty fan blade",
+"vi": "cánh quạt bám bụi"
+},
+{
+"p": "clean the fan blade",
+"vi": "lau cánh quạt"
+}
+],
+"s": "Dust collected on every fan blade.",
+"d": [
+"door hinge",
+"pen cap"
+]
+},
+{
+"term": "pendulum clock",
+"colls": [
+{
+"p": "antique pendulum clock",
+"vi": "đồng hồ quả lắc cổ"
+},
+{
+"p": "wind the pendulum clock",
+"vi": "lên dây đồng hồ quả lắc"
+}
+],
+"s": "An old pendulum clock ticked in the hallway.",
+"d": [
+"alarm system",
+"washing machine"
+]
+},
+{
+"term": "mold",
+"colls": [
+{
+"p": "black mold",
+"vi": "nấm mốc đen"
+},
+{
+"p": "remove mold",
+"vi": "tẩy mốc"
+}
+],
+"s": "Damp walls quickly grow black mold.",
+"d": [
+"gold",
+"mood"
+]
+},
+{
+"term": "plug in",
+"colls": [
+{
+"p": "plug in the charger",
+"vi": "cắm sạc"
+},
+{
+"p": "plug in the kettle",
+"vi": "cắm điện ấm đun"
+}
+],
+"s": "Don't forget to plug in your phone tonight.",
+"d": [
+"log in",
+"turn up"
+]
+},
+{
+"term": "shoelace",
+"colls": [
+{
+"p": "tie a shoelace",
+"vi": "buộc dây giày"
+},
+{
+"p": "untied shoelace",
+"vi": "dây giày bị tuột"
+}
+],
+"s": "Your shoelace is untied; you might trip.",
+"d": [
+"necklace",
+"shoehorn"
+]
+},
+{
+"term": "negative terminal",
+"colls": [
+{
+"p": "disconnect the negative terminal",
+"vi": "tháo cực âm"
+},
+{
+"p": "battery negative terminal",
+"vi": "cực âm của ắc quy"
+}
+],
+"s": "Always disconnect the negative terminal first.",
+"d": [
+"front bumper",
+"rear window"
+]
+},
+{
+"term": "positive terminal",
+"colls": [
+{
+"p": "connect the positive terminal",
+"vi": "nối cực dương"
+},
+{
+"p": "red positive terminal",
+"vi": "cực dương màu đỏ"
+}
+],
+"s": "The red cable goes to the positive terminal.",
+"d": [
+"spare wheel",
+"back seat"
+]
+},
+{
+"term": "spring",
+"colls": [
+{
+"p": "metal spring",
+"vi": "lò xo kim loại"
+},
+{
+"p": "coiled spring",
+"vi": "lò xo cuộn"
+}
+],
+"s": "The pen won't click because the spring is broken.",
+"d": [
+"string",
+"sponge"
+]
+},
+{
+"term": "battery compartment",
+"colls": [
+{
+"p": "open the battery compartment",
+"vi": "mở khay pin"
+},
+{
+"p": "close the battery compartment",
+"vi": "đóng ngăn pin"
+}
+],
+"s": "Open the battery compartment to change the batteries.",
+"d": [
+"glove box",
+"coin purse"
+]
+},
+{
+"term": "port",
+"colls": [
+{
+"p": "USB port",
+"vi": "cổng USB"
+},
+{
+"p": "charging port",
+"vi": "cổng sạc"
+}
+],
+"s": "My phone's charging port is full of dust.",
+"d": [
+"pot",
+"part"
+]
+},
+{
+"term": "altar",
+"colls": [
+{
+"p": "family altar",
+"vi": "bàn thờ gia tiên"
+},
+{
+"p": "offerings on the altar",
+"vi": "đồ cúng trên bàn thờ"
+}
+],
+"s": "We put fruit on the family altar at Tet.",
+"d": [
+"alter",
+"attic"
+]
+},
+{
+"term": "grout line",
+"colls": [
+{
+"p": "dirty grout line",
+"vi": "khe gạch bẩn"
+},
+{
+"p": "clean the grout lines",
+"vi": "vệ sinh mạch gạch"
+}
+],
+"s": "Scrub every grout line with an old toothbrush.",
+"d": [
+"bus line",
+"phone line"
+]
+},
+{
+"term": "vent",
+"colls": [
+{
+"p": "air vent",
+"vi": "lỗ thông gió"
+},
+{
+"p": "vent your anger",
+"vi": "trút giận"
+}
+],
+"s": "Don't block the air vent behind the fridge.",
+"d": [
+"tent",
+"vest"
+]
+},
+{
+"term": "power strip",
+"colls": [
+{
+"p": "plug into the power strip",
+"vi": "cắm vào ổ chia điện"
+},
+{
+"p": "overloaded power strip",
+"vi": "ổ chia điện quá tải"
+}
+],
+"s": "Don't overload the power strip with heaters.",
+"d": [
+"paper clip",
+"comic strip"
+]
+},
+{
+"term": "tube light",
+"colls": [
+{
+"p": "replace the tube light",
+"vi": "thay đèn tuýp"
+},
+{
+"p": "flickering tube light",
+"vi": "đèn tuýp nhấp nháy"
+}
+],
+"s": "The tube light in the kitchen keeps flickering.",
+"d": [
+"test tube",
+"traffic light"
+]
+},
+{
+"term": "ceiling",
+"colls": [
+{
+"p": "high ceiling",
+"vi": "trần nhà cao"
+},
+{
+"p": "glass ceiling",
+"vi": "rào cản vô hình"
+}
+],
+"s": "The room has a very high ceiling.",
+"d": [
+"ceremony",
+"seal"
+]
+},
+{
+"term": "swivel chair",
+"colls": [
+{
+"p": "office swivel chair",
+"vi": "ghế xoay văn phòng"
+},
+{
+"p": "spin on a swivel chair",
+"vi": "xoay trên ghế xoay"
+}
+],
+"s": "He spun around in his swivel chair.",
+"d": [
+"rocking horse",
+"park bench"
+]
+},
+{
+"term": "thermos",
+"colls": [
+{
+"p": "thermos of tea",
+"vi": "bình giữ nhiệt đựng trà"
+},
+{
+"p": "fill the thermos",
+"vi": "đổ đầy bình giữ nhiệt"
+}
+],
+"s": "She brings a thermos of hot tea to work.",
+"d": [
+"thesis",
+"thermometer"
+]
+},
+{
+"term": "drawer",
+"colls": [
+{
+"p": "top drawer",
+"vi": "ngăn kéo trên cùng"
+},
+{
+"p": "open the drawer",
+"vi": "mở ngăn kéo"
+}
+],
+"s": "The keys are in the top drawer.",
+"d": [
+"drawing",
+"dryer"
+]
+},
+{
+"term": "paper clip",
+"colls": [
+{
+"p": "attach with a paper clip",
+"vi": "kẹp bằng kẹp giấy"
+},
+{
+"p": "box of paper clips",
+"vi": "hộp kẹp giấy"
+}
+],
+"s": "Hold the pages together with a paper clip.",
+"d": [
+"paper bag",
+"hair clip"
+]
+},
+{
+"term": "nail",
+"colls": [
+{
+"p": "hammer a nail",
+"vi": "đóng đinh"
+},
+{
+"p": "hit the nail on the head",
+"vi": "nói trúng phóc"
+}
+],
+"s": "He hammered a nail into the wall.",
+"d": [
+"snail",
+"nap"
+]
+},
+{
+"term": "wood carving",
+"colls": [
+{
+"p": "traditional wood carving",
+"vi": "chạm khắc gỗ truyền thống"
+},
+{
+"p": "intricate wood carving",
+"vi": "hoa văn chạm khắc tinh xảo"
+}
+],
+"s": "The pagoda gate has beautiful wood carving.",
+"d": [
+"wood chips",
+"brick wall"
+]
+},
+{
+"term": "highlighter",
+"colls": [
+{
+"p": "yellow highlighter",
+"vi": "bút dạ quang vàng"
+},
+{
+"p": "mark with a highlighter",
+"vi": "đánh dấu bằng bút dạ quang"
+}
+],
+"s": "Mark the key clauses with a highlighter.",
+"d": [
+"highlight",
+"lighter"
+]
+},
+{
+"term": "stapler",
+"colls": [
+{
+"p": "heavy-duty stapler",
+"vi": "dập ghim loại lớn"
+},
+{
+"p": "staple with a stapler",
+"vi": "bấm bằng dập ghim"
+}
+],
+"s": "Can I borrow your stapler for these pages?",
+"d": [
+"scanner",
+"ladder"
+]
+},
+{
+"term": "door hinge",
+"colls": [
+{
+"p": "squeaky door hinge",
+"vi": "bản lề cửa kêu cót két"
+},
+{
+"p": "oil the door hinge",
+"vi": "tra dầu bản lề"
+}
+],
+"s": "Oil the squeaky door hinge tonight.",
+"d": [
+"door bell",
+"window seat"
+]
+},
+{
+"term": "folding door",
+"colls": [
+{
+"p": "install a folding door",
+"vi": "lắp cửa xếp"
+},
+{
+"p": "close the folding door",
+"vi": "kéo cửa xếp"
+}
+],
+"s": "The shop has a metal folding door at the front.",
+"d": [
+"revolving fund",
+"paper fan"
+]
+},
+{
+"term": "electrical outlet",
+"colls": [
+{
+"p": "wall electrical outlet",
+"vi": "ổ điện trên tường"
+},
+{
+"p": "plug into the electrical outlet",
+"vi": "cắm vào ổ điện"
+}
+],
+"s": "Cover every electrical outlet if you have a toddler.",
+"d": [
+"water bottle",
+"garden hose"
+]
+},
+{
+"term": "circuit breaker",
+"colls": [
+{
+"p": "trip the circuit breaker",
+"vi": "làm nhảy cầu dao"
+},
+{
+"p": "reset the circuit breaker",
+"vi": "bật lại cầu dao"
+}
+],
+"s": "The heater tripped the circuit breaker again.",
+"d": [
+"ice breaker",
+"record holder"
+]
+},
+{
+"term": "tarp",
+"colls": [
+{
+"p": "plastic tarp",
+"vi": "tấm bạt nhựa"
+},
+{
+"p": "cover with a tarp",
+"vi": "phủ bạt"
+}
+],
+"s": "Cover the firewood with a tarp before it rains.",
+"d": [
+"trap",
+"tray"
+]
+},
+{
+"term": "coffee table",
+"colls": [
+{
+"p": "glass coffee table",
+"vi": "bàn uống nước bằng kính"
+},
+{
+"p": "on the coffee table",
+"vi": "trên bàn nước"
+}
+],
+"s": "The magazines are on the coffee table.",
+"d": [
+"bus station",
+"bathtub"
+]
+},
+{
+"term": "Glass pitcher",
+"colls": [
+{
+"p": "Glass pitcher of water",
+"vi": "bình nước thủy tinh"
+},
+{
+"p": "fill the Glass pitcher",
+"vi": "đổ đầy bình thủy tinh"
+}
+],
+"s": "A Glass pitcher of lemonade sat on the table.",
+"d": [
+"Metal bucket",
+"Paper bag"
+]
+},
+{
+"term": "Doorknob",
+"colls": [
+{
+"p": "turn the Doorknob",
+"vi": "vặn nắm đấm cửa"
+},
+{
+"p": "brass Doorknob",
+"vi": "nắm đấm cửa bằng đồng"
+}
+],
+"s": "She slowly turned the Doorknob and peeked in.",
+"d": [
+"Doormat",
+"Doorbell"
+]
+},
+{
+"term": "undervalue",
+"colls": [
+{
+"p": "undervalue someone's work",
+"vi": "đánh giá thấp công sức ai"
+},
+{
+"p": "undervalued currency",
+"vi": "đồng tiền bị định giá thấp"
+}
+],
+"s": "Many companies undervalue the work of their assistants.",
+"d": [
+"underline",
+"understand"
+]
+},
+{
+"term": "racial",
+"colls": [
+{
+"p": "racial discrimination",
+"vi": "phân biệt chủng tộc"
+},
+{
+"p": "racial equality",
+"vi": "bình đẳng chủng tộc"
+}
+],
+"s": "The law bans racial discrimination at work.",
+"d": [
+"rational",
+"radical"
+]
+},
+{
+"term": "cadet",
+"colls": [
+{
+"p": "military cadet",
+"vi": "học viên quân sự"
+},
+{
+"p": "police cadet",
+"vi": "học viên cảnh sát"
+}
+],
+"s": "Every cadet trains hard during the summer.",
+"d": [
+"carpet",
+"candle"
+]
+},
+{
+"term": "grit",
+"colls": [
+{
+"p": "show grit",
+"vi": "thể hiện sự bền bỉ"
+},
+{
+"p": "true grit",
+"vi": "ý chí kiên cường"
+}
+],
+"s": "Success in law requires talent and grit.",
+"d": [
+"grin",
+"gift"
+]
+},
+{
+"term": "perseverance",
+"colls": [
+{
+"p": "show perseverance",
+"vi": "thể hiện sự kiên trì"
+},
+{
+"p": "patience and perseverance",
+"vi": "kiên nhẫn và bền bỉ"
+}
+],
+"s": "With perseverance, she finally passed the bar exam.",
+"d": [
+"performance",
+"permission"
+]
+},
+{
+"term": "permanent",
+"colls": [
+{
+"p": "permanent job",
+"vi": "công việc ổn định lâu dài"
+},
+{
+"p": "permanent resident",
+"vi": "thường trú nhân"
+}
+],
+"s": "She finally got a permanent job at the firm.",
+"d": [
+"pregnant",
+"pleasant"
+]
+},
+{
+"term": "cope",
+"colls": [
+{
+"p": "cope with stress",
+"vi": "đương đầu với căng thẳng"
+},
+{
+"p": "struggle to cope",
+"vi": "chật vật xoay xở"
+}
+],
+"s": "Exercise helps me cope with stress.",
+"d": [
+"copy",
+"hope"
+]
+},
+{
+"term": "trait",
+"colls": [
+{
+"p": "personality trait",
+"vi": "nét tính cách"
+},
+{
+"p": "genetic trait",
+"vi": "đặc điểm di truyền"
+}
+],
+"s": "Patience is her best personality trait.",
+"d": [
+"treat",
+"train"
+]
+},
+{
+"term": "praise",
+"colls": [
+{
+"p": "high praise",
+"vi": "lời khen ngợi hết lời"
+},
+{
+"p": "win praise",
+"vi": "được khen ngợi"
+}
+],
+"s": "Her speech won high praise from the judges.",
+"d": [
+"price",
+"prize"
+]
+},
+{
+"term": "resilience",
+"colls": [
+{
+"p": "build resilience",
+"vi": "xây dựng khả năng chống chịu"
+},
+{
+"p": "economic resilience",
+"vi": "sức chống chịu kinh tế"
+}
+],
+"s": "Exercise helps children build resilience.",
+"d": [
+"residence",
+"reliance"
+]
+},
+{
+"term": "practical",
+"colls": [
+{
+"p": "practical advice",
+"vi": "lời khuyên thiết thực"
+},
+{
+"p": "practical experience",
+"vi": "kinh nghiệm thực tế"
+}
+],
+"s": "She gave me some very practical advice.",
+"d": [
+"political",
+"typical"
+]
+}
+]
+}
