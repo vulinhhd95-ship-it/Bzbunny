@@ -1,3 +1,16 @@
+alpha.52
+- Lịch ôn mới: ôn sau 1 → 4 → 10 → 30 ngày, sau đó 2 tháng/lần; đúng 2 lần liền thì nhảy cóc một mốc; mỗi ngày ôn tối đa 40 từ (chỉnh trong Lộ trình cá nhân), ưu tiên từ hay quên và quá hạn lâu; từ cần ôn vượt trần thì giảm từ mới hôm đó (còn 10, hoặc 5). Từ cũ giữ nguyên mốc và ngày hẹn
+- Mọi thẻ đang học chỉ còn ↶ · 🔍 · 🔧; 🔧 mở ngay khung sửa từ đầy đủ (dùng chung với Chỉnh sửa trong Kho từ), có Mẹo nhớ, Câu ví dụ (tạo bằng Gemini), Ví dụ khác, Ảnh
+- Dán ảnh nhanh: nút 📋, Ctrl+V hoặc kéo thả trên thẻ học từ mới, chi tiết từ và khung sửa; ảnh tự cắt vuông
+- Mẹo nhớ luôn hiện khi từ có mẹo, không cần là từ khó nhớ
+- Tra Việt → Anh thêm nguồn Google Dịch và MyMemory; gợi ý khi gõ tiếng Việt từ nghĩa các từ trong kho
+- Bỏ nút "Hỏi Gemini"; Gợi ý thêm và Tạo câu tự dùng Gemini
+- App tự nhận dữ liệu cụm từ và câu luyện do Claude tạo (enrich/cumtu.json), chỉ điền vào chỗ trống
+- Gồm bản sửa Gemini của alpha.51.1
+
+alpha.51.1
+- Sửa cách gọi Gemini cho mẫu Gemini 3.8 Flash: bỏ thông số cũ không còn hỗ trợ, cho Gemini đủ chỗ trả lời, báo lỗi rõ khi Gemini không trả lời
+
 alpha.51
 - Tra từ điển tự nhận diện: gõ tiếng Việt có dấu thì tra Việt → Anh (tìm trong kho, Wiktionary, Gemini nếu có key), gõ tiếng Anh thì tra như cũ; áp dụng cả ô tra nhanh ở Tổng quan
 - Thẻ học từ mới mới: tablet dọc gọn một cột, ảnh nhỏ cạnh từ; màn hình rộng chia 2 cột (ảnh căn giữa bên phải, Mẹo nhớ bên trái); nhãn Từ khó nhớ cạnh từ; giữ 3 nút ↶ 🔍 🔧; nút "Đã hiểu" to hơn, ở giữa
