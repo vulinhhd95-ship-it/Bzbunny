@@ -1,3 +1,8 @@
+alpha.53.1
+- Sửa ảnh trên thẻ học từ mới bị cắt thành hình chữ nhật: ảnh luôn vuông (máy tính 260px, tablet dọc 112px)
+- Khung sửa từ: hàng nút Hủy / Lưu luôn dính ở đáy khung, không bị khuất khi tablet xoay ngang
+- Thông báo "đã được cập nhật phiên bản" ở chân trang hiện đúng số phiên bản (trước đây luôn ghi alpha.21)
+
 alpha.53
 - Tra Việt → Anh nhanh hơn: hiện ngay kết quả trong kho và Google Dịch, ghi chú Gemini (nếu có key) bổ sung sau; bỏ MyMemory và Wiktionary
 - Gợi ý khi gõ tiếng Việt: từ trong kho hiện ngay, từ Google Dịch hiện sau khi ngừng gõ một chút, kèm loại từ / nghĩa
