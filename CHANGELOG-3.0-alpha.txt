@@ -1,3 +1,13 @@
+alpha.58
+- Đường tới kho báu: dùng tranh vẽ của Linh, tự đổi cảnh ngày (6h–18h) / đêm theo giờ thật.
+- Thỏ, 3 cột mốc, kho báu, bong bóng "Còn … từ" vẽ lên tranh; chạm cột mốc hiện tên danh hiệu.
+- Chip kiểu nhãn giấy kem; tablet dọc: chip số từ + 2 nút tròn (Danh hiệu, Hôm nay).
+- Đổi tên mốc: Thỏ Tăng Tốc -> Thỏ Tinh Anh, Thỏ Tinh Anh -> Thỏ Học Giả.
+- Chuyển động: mặt trời/trăng, hồ nước, khói, hoa anh đào rơi, đom đóm/sao, kho báu, cờ, thỏ.
+
+alpha.57.1
+- Tổng quan: ô "Từ mới hôm nay" và nhãn "Hôm nay" trên thẻ Đường tới kho báu đếm giống hệt phần Học từ — dùng chỉ tiêu đã điều chỉnh theo lượng ôn (15 → 10 → 5) và tính cả từ đã có lịch sử học cũ
+
 alpha.57
 - Cài đặt → Đồng bộ: khối Tài khoản Cloud làm mới — đăng nhập gọn, đã đăng nhập thì chỉ còn email + Đồng bộ ngay + 2 thẻ Tải lên / Lấy bản Cloud về; kết nối Supabase thu vào dòng nhỏ ở chân thẻ
 - Menu con Cài đặt bật ra trên tablet: canh trái thẳng hàng, nằm sát dải biểu tượng, cùng màu với thanh bên theo chủ đề đang dùng
