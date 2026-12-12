@@ -1,3 +1,8 @@
+alpha.57
+- Cài đặt → Đồng bộ: khối Tài khoản Cloud làm mới — đăng nhập gọn, đã đăng nhập thì chỉ còn email + Đồng bộ ngay + 2 thẻ Tải lên / Lấy bản Cloud về; kết nối Supabase thu vào dòng nhỏ ở chân thẻ
+- Menu con Cài đặt bật ra trên tablet: canh trái thẳng hàng, nằm sát dải biểu tượng, cùng màu với thanh bên theo chủ đề đang dùng
+- Mã Gemini và mã Guardian được đồng bộ qua tài khoản cloud: dán trên một máy, máy khác đăng nhập cùng tài khoản sẽ có sẵn; xoá ở một máy thì máy kia cũng xoá. Mã không nằm trong file sao lưu
+
 alpha.56
 - Đọc báo: chạm được cả từ trong tiêu đề bài; từ điển Bunny không có nghĩa thì tự lấy nghĩa Google Dịch; mỗi thẻ trong Giỏ từ có nút 🔎 Tìm trên web (mở Google tìm nghĩa từ)
 - Sửa lỗi từ mới: từ đã học hôm nay không còn bị đưa lại vào Từ mới, đếm đúng chỉ tiêu cả với từ có lịch sử học cũ
