@@ -1,3 +1,17 @@
+alpha.56
+- Đọc báo: chạm được cả từ trong tiêu đề bài; từ điển Bunny không có nghĩa thì tự lấy nghĩa Google Dịch; mỗi thẻ trong Giỏ từ có nút 🔎 Tìm trên web (mở Google tìm nghĩa từ)
+- Sửa lỗi từ mới: từ đã học hôm nay không còn bị đưa lại vào Từ mới, đếm đúng chỉ tiêu cả với từ có lịch sử học cũ
+- Bài điền từ: chỉ hiện gợi ý chữ cái (20% mỗi từ, làm tròn lên), bỏ dòng chú thích
+- Luyện cụm từ: nút ➜ nhỏ để sang câu tiếp (bỏ qua câu đang làm)
+- Giọng đọc: thử 2 cổng giọng Google trước khi phải dùng giọng của máy
+- Menu con Cài đặt chữ nhỏ, gọn một dòng
+- Sửa lỗi Cài đặt quay về giao diện cũ (không chia mục) sau khi trang được vẽ lại, ví dụ lúc đồng bộ cloud xong
+- Máy tính: có lại nút thu gọn / mở rộng thanh bên, app nhớ lựa chọn cho lần mở sau
+- Menu con Cài đặt gọn một dòng (Đồng bộ · Hồ sơ · Giao diện · Nâng cao); bảng bật ra trên tablet canh thẳng
+- Cài đặt: mỗi mục có dòng mô tả riêng; các thẻ xếp 2 cột không còn khoảng trống; nút chủ đề không bị gãy chữ; nút ảnh đại diện nằm cùng hàng; bỏ hình thỏ mờ đè lên nhãn
+- Thẻ Bài báo hôm nay: thêm đoạn mở đầu bài (lấy từ nội dung bài), nút Đọc bài màu đậm
+- Sửa logo bị mất khi hiện nút thu gọn
+
 alpha.55
 - Mục Diễn văn được thay bằng Đọc báo: bài tiếng Anh mới nhất từ The Guardian theo chủ đề Pháp luật, Tâm lý, Đời sống, Thể thao (bật thêm Kinh doanh, Thế giới, Công nghệ, Khoa học bằng nút ＋ Chủ đề); có ⭐ Đã lưu
 - Đọc bài: chạm từ hoặc các từ liền nhau để bỏ vào Giỏ từ (giống hộp Lưu từ vào Bunny cũ), Lưu tất cả vào chủ đề "Đọc báo · …", câu trong bài thành câu ví dụ, ghi kèm nguồn bài. Tablet dọc: Giỏ từ là thanh dưới đáy
