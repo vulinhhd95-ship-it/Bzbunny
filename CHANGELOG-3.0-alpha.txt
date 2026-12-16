@@ -1,3 +1,104 @@
+3.0.0-alpha.74
+- Tiêu đề trang "Học và Luyện từ": biểu tượng ô vuông đổi thành quyển sách, giống menu trái.
+
+3.0.0-alpha.73
+- Trang Học: bỏ hẳn nút "Học theo lộ trình". Vẫn học bằng ba ô Từ mới, Ôn tập, Cần củng cố như cũ.
+- Đổi tên "Học từ và kiểm tra" thành "Học và Luyện từ" ở menu trái, tiêu đề trang, đường dẫn phía trên (kể cả khi vào Dùng từ hôm nay).
+- Sửa lỗi: khi đang có lộ trình, lúc mới mở app trang Tổng quan có thể bị trống cho tới khi bấm sang trang khác.
+
+3.0.0-alpha.72
+- Thanh menu bên trái: biểu tượng mục "Học từ và kiểm tra" đổi từ ô vuông sang quyển sách nét mảnh, cùng kiểu với các biểu tượng khác.
+
+3.0.0-alpha.71
+- Trang Học: nút "Học theo lộ trình" gọn lại thành nút tròn ở giữa (chú thích hiện khi rê chuột). Thêm nút ↑ cuộn nhanh lên đầu trang, giống Kho từ.
+- Thẻ Bài báo hôm nay: đoạn tóm tắt in đậm dưới tên bài đổi sang chữ đen.
+- Kho từ: nút Sắp xếp thành biểu tượng ⇅, mỗi lần bấm đổi sang kiểu tiếp theo (Từ vừa thêm → Cấp cao → Cấp thấp → Tự kéo thả) và báo tên kiểu.
+- Bunny Writing: mỗi bài có nút thùng rác để xóa hẳn bài (cả phần đã viết và điểm của bài đó), có hỏi lại trước khi xóa. Bài ngày viết đã xóa không tự tạo lại trong tuần đó. Đồng bộ cloud giữ danh sách bài trong tuần và nhớ bài đã xóa.
+- Lộ trình: thiết kế lại thẻ lộ trình: vòng tròn nhỏ có thỏ, các mốc dạng huy hiệu, dòng vàng "còn bao nhiêu từ tới mốc kế tiếp", 4 ô số hôm nay có biểu tượng riêng. Bỏ vòng cung lớn.
+- Đổi nốt chữ Gemini ở các phần đã dùng Claude (tạo câu ví dụ, thông báo tạo câu ngữ cảnh, Bunny Writing).
+
+3.0.0-alpha.70
+- Dùng từ hôm nay (lên cấp 4): chấm theo việc dùng từ đúng nghĩa và đúng ngữ cảnh. Lỗi nhỏ về ngữ pháp, chính tả không còn làm câu bị chấm chưa đạt; Bunny ghi "✓ dùng đúng · có lỗi nhỏ", nêu lỗi cần sửa và đưa câu đã sửa. Chỉ chấm chưa đạt khi thiếu từ, sai nghĩa/ngữ cảnh, hoặc câu sai tới mức khó hiểu.
+- Hướng dẫn bậc thang ở Lộ trình nói rõ cách chấm mới. Nút "Gửi lại cho Gemini" đổi thành "Gửi lại cho Bunny" (phần này đã dùng Claude).
+
+3.0.0-alpha.69
+- Lộ trình: hàng "Đã ôn" và "Lên cấp 3 hôm nay" giờ chỉ đếm những từ còn đúng cấp hiện tại, nên đổi phân loại bằng tay trong Kho từ là số đổi theo ngay (giống Tổng quan). Ô carrot bị trừ ghi rõ "do quên hoặc hạ cấp".
+- Gemini ổn định hơn: mỗi lần chờ tối đa 30 giây; nếu máy chủ bận hoặc không trả lời, app tự thử lại với model dự phòng (tối đa 3 lần) trước khi báo lỗi. Nút Hủy vẫn dừng ngay.
+- Bỏ hướng pháp lý: câu ví dụ, cụm từ gợi ý, bài ngữ cảnh và lời nhận xét của Gemini dùng ngữ cảnh đa dạng (đời sống, công việc, du lịch, học tập, tin tức), không còn coi người học là luật sư.
+- Thẻ luyện sâu giữ đúng màu pastel kể cả khi bật màu nút tự chọn.
+- Bunny Writing mới: chọn số từ mỗi tuần (10/15/20), chia đều cho các ngày viết; mỗi ngày viết là một bài riêng (mặc định T7, CN: 2 bài × 5 từ). Mỗi bài lấy các từ cùng chủ đề trong Kho từ, rồi AI viết đề riêng cho đúng bộ từ đó (có đề mẫu khi AI lỗi). Có ô "Tuần này: x/10 từ đã dùng đúng", danh sách bài trong tuần, nút "Viết thêm bài" và "Đổi bộ từ và đề khác". Bài cũ và điểm cũ giữ nguyên.
+- Chấm Writing, Dùng từ hôm nay và soạn đề giờ dùng Claude (mô hình Haiku 5.5), không dùng Gemini nữa. Dán khóa Claude ở Cài đặt học (có hướng dẫn lấy khóa). Khóa chỉ lưu trên từng thiết bị. Gợi ý cụm từ, câu ví dụ và câu cho Bài tập ngữ cảnh cũng chuyển sang Claude. Chỉ còn giọng đọc (kể cả đọc to ở Đọc báo) và tra từ Việt → Anh dùng Gemini.
+- Thanh bên: Bunny Writing có biểu tượng bút ✎ cùng kiểu với các mục khác.
+- Trang Học: "Bạn muốn học gì hôm nay?" lên trước Luyện sâu. Ba ô Từ mới, Ôn tập, Cần củng cố có nhãn cấp (Cấp 0 → 1, Cấp 1–2 · đến hạn, Cấp 1–2 · hay sai); hình bunny và cách hiển thị giữ nguyên.
+
+3.0.0-alpha.68
+- Trang Học: Bài tập ngữ cảnh, Dùng từ hôm nay và Bunny Writing thành 3 thẻ dọc cạnh nhau, mỗi thẻ có hình bunny, số to và nút lớn. Màn hẹp thì vuốt ngang. Mỗi thẻ một nền pastel riêng (xanh trời, cam đào, tím lavender), nút và số cùng tông.
+- Hướng dẫn "Mỗi từ leo 5 bậc": bỏ emoji, thay bằng icon nét mảnh khắc chìm trong ô tròn cùng tông xanh với cột (cả khi thu gọn). Ô cấp 5 ghi "Bunny Writing".
+- Dùng từ hôm nay: mỗi từ một ô câu riêng ("Đặt một câu cho mỗi từ."), câu không cần liên quan nhau. Gemini chấm từng từ theo câu của nó. Nút chờ hiện số giây và có Hủy.
+- Hộp xóa từ gọn: 2 ô lựa chọn có nút chọn nhỏ, bỏ viền xấu. "Chỉ xóa dữ liệu học" xóa ngay (không hỏi lần 2) và đưa từ về cấp 0 (trước đây từ vẫn giữ cấp cũ nên bộ đếm Tổng quan bị lệch). "Xóa hẳn" vẫn hỏi xác nhận lần cuối.
+- Đồng bộ & dữ liệu: 7 ô cùng một kiểu, thẳng hàng; "Đồng bộ ngay" thành ô như các ô khác; mỗi ô một biểu tượng riêng dễ phân biệt (mây lên, mây xuống, vòng đồng bộ, hộp lưu, đồng hồ quay lại, bảng, file xuất).
+- Tổng quan: đoạn tóm tắt bài báo in đậm.
+- Cài đặt học: bỏ mục Chủ đề (đề Writing lấy chung cả Pháp lý và Đời sống).
+- Thanh bên: "Writing" đổi thành "Bunny Writing", không có biểu tượng.
+
+3.0.0-alpha.67
+- Writing và Dùng từ gọi Gemini nhanh hơn: tắt bớt phần "suy nghĩ" của Gemini, yêu cầu trả lời ngắn hơn (khoảng 1/3 trước), chỉ chờ tối đa 75 giây rồi báo lỗi thay vì chờ mãi. Nút chấm hiện số giây đang chờ, có nút Hủy. Bài viết luôn được giữ.
+- Thang chấm Writing mới (tổng 100): Ngữ pháp 40, Dùng từ đúng ngữ cảnh (hiểu từ) 30, Viết đúng độ dài yêu cầu 10, Độ tự nhiên trong giao tiếp đời thường 20. Điểm độ dài do app tự tính theo số từ (đúng khoảng = 10, thiếu hoặc thừa thì trừ dần). Bài chấm trước đó vẫn hiện theo thang cũ.
+- Tổng quan: ô "Từ mới hôm nay" và "Từ cần ôn hôm nay" không còn đếm từ đã xóa, từ đã đặt về Chưa học, và không đếm trùng từ vừa ôn xong rồi được đặt lại "Cần ôn ngay".
+
+3.0.0-alpha.66
+- Kho từ: nút Sắp xếp còn 3 kiểu: Cấp cao lên trước (cấp 3 trở lên), Cấp thấp lên trước (dưới 3, gồm từ chưa học), Từ vừa thêm lên trước. Kéo thả thẻ để tự xếp, app tự lưu (trên tablet: giữ thẻ khoảng nửa giây rồi kéo). Nếu đang xem kiểu khác, menu có dòng "Về thứ tự cậu đã kéo thả".
+- Kho từ: menu Cấp dạng lưới 2 cột, nút chỉ ghi tên nhóm; "Đến hạn ôn" màu cam, "Hay quên" màu đỏ. Chọn nhóm không còn tự đổi cách sắp xếp.
+- Flashcard (kiểm tra từ đã học): đồng hồ đếm ngược 8 giây có tiếng tích tắc. Hết giờ mà chưa bấm "Tôi đã biết từ này" thì tính là chưa nhớ. Tạm dừng khi mở hộp sửa từ hoặc chuyển ứng dụng. Tắt được trong Cài đặt học.
+- Mới: Dùng từ hôm nay (trang Học > Tự dùng từ). 3 từ cấp 3, viết 2-3 câu, Gemini nhận xét từng từ. Dùng đúng: từ lên cấp 4, +1 carrot (mỗi từ tối đa 1 carrot). Có màn chúc mừng khi lên cấp.
+- Mới: Writing tuần (thanh bên > Writing). Đề theo chủ đề Pháp lý/Đời sống, 5 từ mục tiêu (dùng ít nhất 3), tô xanh từ đã dùng, tự lưu nháp. Gemini chấm /100 theo 5 tiêu chí, ước tính CEFR, so với lần trước, nâng cấp lên C1 (lưu vào Kho chủ đề "Từ bài Writing"), lỗi cần sửa, viết lại bài. Tab Lịch sử điểm: biểu đồ 6 tuần và danh sách các tuần.
+- Writing: từ mục tiêu cấp 4 dùng đúng lên cấp 5; từ cấp 3 dùng đúng lên cấp 4 (+1 carrot nếu chưa có).
+- Mới: Dữ liệu & cài đặt > Cài đặt học: ngày làm Writing, chủ đề, số từ, bật/tắt Dùng từ hôm nay, Bài tập ngữ cảnh, đếm ngược Flashcard, trạng thái mã Gemini.
+- Đồng bộ cloud gộp được bài Writing và Dùng từ giữa các máy.
+- Câu chữ đồng bộ: bỏ "sắp có" ở cấp 4-5 (hướng dẫn trang Học và Lộ trình), ô carrot ở Tổng quan ghi thêm "+1 khi tự dùng đúng (cấp 4)".
+
+3.0.0-alpha.65
+- Giọng Gemini nhanh hơn: khi học, app tạo sẵn giọng cho từ hiện tại và 3 từ kế tiếp (và cho từ đang mở chi tiết). Nếu một từ chưa có sẵn mà Gemini trả lời chậm quá 1,5 giây, app đọc ngay bằng giọng online rồi lưu giọng Gemini cho lần sau.
+
+3.0.0-alpha.64
+- Cài đặt > Giao diện: bảng "Giọng đọc" mới, chọn nguồn giọng: Gemini (giọng tự nhiên, 4 giọng Kore/Aoede/Puck/Charon), Giọng của máy (chọn giọng trên từng máy), Online (Google Dịch, như trước). Có thanh tốc độ và nút nghe thử. Mặc định vẫn là Online.
+- Giọng Gemini dùng mã Gemini đã lưu; mỗi đoạn chỉ tạo một lần rồi lưu trên máy (bộ nhớ giọng riêng, có nút xóa). Hết lượt hoặc mất mạng thì tự chuyển sang giọng online.
+- Đọc báo đọc theo nguồn giọng đã chọn (Gemini tải trước đoạn tiếp theo cho liền mạch). Nghĩa tiếng Việt vẫn dùng giọng online.
+
+3.0.0-alpha.63
+- Trang Học: hướng dẫn "Mỗi từ leo 5 bậc" dạng cột bậc thang, có biểu tượng và số từ ở mỗi cấp, đặt đầu trang, có nút Mở/Thu gọn. Bỏ hướng dẫn ở trang Lộ trình.
+- Đặt tay được mọi cấp (0-5) trong hộp Phân loại và màn sửa từ, kèm "Cần ôn ngay", "Hay quên" (giữ nguyên cấp). Carrot đổi theo: cấp 2+ được +1 nếu từ chưa có, cấp 0-1 và "Hay quên" trừ carrot đã có. Lịch ôn đặt lại theo cấp (cấp 1 ôn ngay, 2: 3 ngày, 3: 8 ngày, 4: 21 ngày, 5: 45 ngày); cấp 0 quay lại hàng từ mới.
+- Carrot chín = số từ tự dùng (cấp 4-5).
+- Lộ trình: ô "Còn cần hiểu" tách từ đã gặp (chỉ cần bài ngữ cảnh) và từ chưa gặp (số ngày học từ mới); bỏ số "×N" ở Từ hay quên; "hoàn thành khoảng" đổi thành "học hết từ mới khoảng".
+- Kho từ: một nút "Cấp" có biểu tượng bậc thang (mở danh sách nhóm kèm số từ), nút Sắp xếp mở danh sách và tự chọn cách xếp hợp với nhóm đang xem (thêm: Gần lên cấp 3, Cấp thấp lên trước, Hạn ôn gần nhất). Hàng nút Phân loại, Tìm từ liên quan, Xóa luôn hiện.
+- Đọc báo: đoạn tóm tắt dùng cùng font với thân bài.
+
+3.0.0-alpha.62
+- Lộ trình: thanh tiến độ hai tầng (đã hiểu cấp 3+ / đã gặp cấp 1-2), ô Hôm nay (từ mới, đã ôn, lên cấp 3), hướng dẫn "Cách Bunny hoạt động" 5 bước có nút Mở/Thu gọn (nhớ trạng thái, đồng bộ). Bỏ thẻ "Chu kỳ học" cũ. Chữ "Đã học" ở vòng tiến độ đổi thành "Đã hiểu".
+- Gộp "Luyện cụm từ" vào "Bài tập ngữ cảnh": bỏ chip cũ; thẻ có nút "Làm N câu" (từ cấp 2), "Câu hay sai"; hết từ cấp 2 thì nút thành "Ôn ngữ cảnh". Làm đúng trong bài luyện cũng đưa từ cấp 2 lên cấp 3.
+- Kho từ phân loại theo cấp: Chưa học / Đã gặp / Đã hiểu / Đã tự dùng; nhóm "Cần chú ý": Đến hạn ôn, Hay quên. Thẻ từ hiện cấp và nhãn lịch ôn ("Ôn lại sau N ngày"). Sắp xếp "Cấp cao lên trước".
+- Đổi "Đã nhớ tốt" thành "Đã biết, ôn thưa" trong hộp Phân loại và màn sửa từ (cấp 2, ôn sau 21 ngày, không cộng carrot).
+- Tổng quan: biểu đồ tròn Kho từ chia theo cấp, bấm vào mở Kho từ đúng nhóm. Theo dõi tiến độ: ô "Số từ đã hiểu" thay "Số từ đã nhớ tốt".
+
+3.0.0-alpha.61
+- Mỗi từ có cấp thấu hiểu 0-5 (Chưa học, Gặp từ, Nhớ lại, Hiểu ngữ cảnh, Tự dùng, Dùng tự nhiên). Từ cũ tự tính: đã học đúng = cấp 2.
+- Tiến độ lộ trình (Đường tới kho báu, Tổng quan) đếm từ cấp 3 trở lên. Carrot giữ nguyên cách cộng cũ.
+- Trang Học có thẻ "Bài tập ngữ cảnh": điền từ vào câu, làm đúng thì từ lên cấp 3. Từ đã nhớ tốt được ưu tiên. Làm sai không bị trừ carrot hay đổi lịch ôn.
+- Kho từ hiện "Cấp N" cạnh trạng thái, thêm bộ lọc theo cấp.
+- Đặt tay "Đã nhớ tốt" đặt từ ở cấp 2 (không hạ từ đã ở cấp 3+, không cộng carrot).
+
+alpha.60
+- Lịch ôn riêng cho từng từ (kiểu Anki): mỗi từ có độ dễ riêng, nhớ tốt thì giãn xa nhanh, hay quên thì ôn dày hơn.
+- Tự nhận biết từ dễ: bấm "dễ" ở flashcard, hoặc trả lời đúng rất nhanh ở trắc nghiệm/điền từ. Không đổi giao diện.
+- Từ quên rồi nhớ lại được ôn lại ở khoảng cách ngắn hơn lần trước (khoảng 40%).
+- Từ cũ giữ nguyên lịch hiện tại, tự chuyển sang kiểu mới ở lần ôn kế tiếp. Không mất dữ liệu.
+
+alpha.59
+- Từ mới mỗi ngày luôn đúng theo lộ trình (15 từ), không còn bị giảm còn 10 hoặc 5 khi có nhiều từ cần ôn.
+- Từ cần ôn vượt trần được dàn đều sang các ngày sau (mỗi ngày tối đa bằng trần), không dồn lại.
+- Trần ôn mặc định mỗi ngày tăng từ 40 lên 60 (cậu đã tự chỉnh thì giữ nguyên).
+- Sửa chữ giải thích ở Lộ trình cho khớp.
+
 alpha.58
 - Đường tới kho báu: dùng tranh vẽ của Linh, tự đổi cảnh ngày (6h–18h) / đêm theo giờ thật.
 - Thỏ, 3 cột mốc, kho báu, bong bóng "Còn … từ" vẽ lên tranh; chạm cột mốc hiện tên danh hiệu.
