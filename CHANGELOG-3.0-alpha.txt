@@ -1,3 +1,8 @@
+3.0.0-alpha.82
+- Đưa giao diện trang Học và Luyện từ về như alpha.80: thẻ "Dùng từ hôm nay" trong Luyện sâu giống bản 80; mỗi thẻ Luyện sâu được bọc riêng để một thẻ lỗi không làm mất cả khu Luyện sâu.
+- Cửa sổ học về bố cục alpha.80 (vị trí cửa sổ, nút ✕, khoảng cách như cũ). Chỉ giữ giới hạn chiều cao ô ảnh để thẻ không bị kéo cao.
+- Giữ nút "Làm thêm lượt" trong trang Dùng từ hôm nay (sau khi Bunny nhận xét xong).
+
 3.0.0-alpha.81
 - Cửa sổ học cân đối hơn: nằm giữa màn hình, bớt khoảng trống phía trên, nút ✕ nằm ngang thanh tiến độ, ô ảnh không kéo thẻ cao ra.
 - Dùng từ hôm nay: làm xong lượt 3 từ thì có nút "Làm thêm lượt" để lấy thêm 3 từ khác trong ngày (ưu tiên cấp 3, không lặp từ đã làm). Cấp, carrot, bộ đếm tính như bình thường. Đồng bộ đám mây giữ lượt mới nhất.
