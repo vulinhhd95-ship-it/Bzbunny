@@ -1,3 +1,21 @@
+3.0.0-alpha.79
+- Học và Luyện từ: phần học (Từ mới, Ôn tập, Cần củng cố, bài ngữ cảnh cấp 3, bấm đúp từ ở Kho từ) mở trong cửa sổ riêng giữa màn hình thay vì hiện bên dưới và phải cuộn trang. Có nút ✕ (hoặc phím Esc) để đóng; đóng giữa chừng thì những từ đã làm vẫn được lưu. Cách học, chấm cấp, carrot, bộ đếm giữ nguyên.
+
+3.0.0-alpha.78
+- Kho từ: bấm đúp thẻ từ có âm thanh riêng (study-open.mp3, Linh gửi). Tắt âm thanh trong Cài đặt thì không phát. Âm thanh được lưu sẵn để dùng khi không có mạng.
+
+3.0.0-alpha.77
+- Kho từ: bấm đúp thẻ từ giờ luôn mở thẻ HỌC (không phải kiểm tra). Từ chưa học: học như từ mới, xong lên cấp 1, tính vào từ mới hôm nay. Từ đã học (cấp 1 trở lên): xem thẻ học bình thường, giữ nguyên cấp và lịch ôn.
+- Học xong thẻ từ mới (cả theo lộ trình) giờ là cấp 1, đúng như hướng dẫn "Xem thẻ học là cấp 1"; trả lời đúng lần đầu mới lên cấp 2. Trước đây app tính nhầm thành cấp 2 ngay khi xem thẻ.
+
+3.0.0-alpha.76
+- Kho từ: bấm đúp (trên tablet chạm 2 lần nhanh) vào thẻ từ để học ngay từ đó, không cần theo lộ trình. Từ mới thì học như từ mới bình thường (lên cấp, vào nhóm cần ôn). Từ đã học thì làm một lượt ôn theo kiểu kiểm tra đang chọn; cấp, lịch ôn, carrot và các bộ đếm cập nhật theo luật cũ. Bấm 1 lần vẫn mở chi tiết từ.
+- Bunny Writing: đề bài chỉ còn 1-2 câu định hướng, không liệt kê gợi ý, để người viết tự phát triển câu chuyện.
+
+3.0.0-alpha.75
+- Tổng quan trên tablet: hai ô Danh hiệu và Hôm nay trên tranh được thu gọn thành một nút tròn 🥕 để thấy rõ kho báu. Chạm nút để mở, chạm chỗ khác để thu lại. Máy tính giữ như cũ.
+- Sửa lỗi: lúc mới mở app, thẻ tranh ở Tổng quan có thể hiện kiểu cũ cho tới khi chuyển trang (do bản sửa ở alpha.73). Giờ app chờ nạp xong rồi mới vẽ thẻ.
+
 3.0.0-alpha.74
 - Tiêu đề trang "Học và Luyện từ": biểu tượng ô vuông đổi thành quyển sách, giống menu trái.
 
