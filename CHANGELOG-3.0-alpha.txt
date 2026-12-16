@@ -1,3 +1,7 @@
+3.0.0-alpha.81
+- Cửa sổ học cân đối hơn: nằm giữa màn hình, bớt khoảng trống phía trên, nút ✕ nằm ngang thanh tiến độ, ô ảnh không kéo thẻ cao ra.
+- Dùng từ hôm nay: làm xong lượt 3 từ thì có nút "Làm thêm lượt" để lấy thêm 3 từ khác trong ngày (ưu tiên cấp 3, không lặp từ đã làm). Cấp, carrot, bộ đếm tính như bình thường. Đồng bộ đám mây giữ lượt mới nhất.
+
 3.0.0-alpha.80
 - Sửa lỗi: từ trả lời sai không vào nhóm "Cần củng cố".
   + Từ vừa học xong mà lần kiểm tra đầu tiên bị sai trước đây chỉ vào nhóm Ôn tập. Giờ vào Cần củng cố như mọi từ sai khác.
