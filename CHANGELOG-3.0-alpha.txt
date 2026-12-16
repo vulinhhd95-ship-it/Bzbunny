@@ -1,3 +1,8 @@
+3.0.0-alpha.80
+- Sửa lỗi: từ trả lời sai không vào nhóm "Cần củng cố".
+  + Từ vừa học xong mà lần kiểm tra đầu tiên bị sai trước đây chỉ vào nhóm Ôn tập. Giờ vào Cần củng cố như mọi từ sai khác.
+  + Ghép cặp: kéo nhầm một từ trước đây không được ghi nhận, cả nhóm vẫn tính là đúng và vẫn cộng carrot. Giờ từ bị ghép nhầm tính là sai: vào Cần củng cố, không cộng carrot (nếu từ đó đã có carrot thì trừ 1, giống trắc nghiệm và flashcard).
+
 3.0.0-alpha.79
 - Học và Luyện từ: phần học (Từ mới, Ôn tập, Cần củng cố, bài ngữ cảnh cấp 3, bấm đúp từ ở Kho từ) mở trong cửa sổ riêng giữa màn hình thay vì hiện bên dưới và phải cuộn trang. Có nút ✕ (hoặc phím Esc) để đóng; đóng giữa chừng thì những từ đã làm vẫn được lưu. Cách học, chấm cấp, carrot, bộ đếm giữ nguyên.
 
