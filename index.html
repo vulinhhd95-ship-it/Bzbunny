@@ -5515,14 +5515,13 @@ html body #bzUseCards .c3 .bz-dc-stats b{color:#9a7b2f!important}
 html body #bzUseCards .c3 .bz-dc-act .btn.bz-dc-main{background:#f1d98a!important;color:#6b4f0d!important}
 html body #bzUseCards .c3 .bz-dc-act .btn.bz-dc-sub{color:#9a7b2f!important}
 /* alpha.83: Thiết lập phiên học là chip thu gọn được, mặc định thu gọn */
-.bz-cfg-chip{display:flex;align-items:center;gap:14px;width:100%;max-width:420px;margin:12px 0 16px;padding:10px 18px 10px 10px;border-radius:26px;border:2px solid #f9cadd;background:linear-gradient(135deg,#fff7fb 0%,#ffe6f0 100%);color:#4a2c4f;cursor:pointer;text-align:left;box-shadow:0 8px 20px rgba(212,85,143,.14);transition:transform .15s,box-shadow .15s,border-color .15s}
-.bz-cfg-chip:hover{transform:translateY(-2px);border-color:#f4a9c6;box-shadow:0 12px 26px rgba(212,85,143,.2)}
-.bz-cfg-chip:active{transform:translateY(0)}
-.bz-cfg-chip .bz-cfg-ic{flex:none;width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:inset 0 0 0 3px #fbd3e2,0 2px 6px rgba(212,85,143,.16);overflow:hidden}
-.bz-cfg-chip .bz-cfg-ic img{width:44px;height:44px;object-fit:contain}
-.bz-cfg-chip .bz-cfg-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:16.5px;font-weight:800;line-height:1.25;color:#3d2547}
-.bz-cfg-chip .bz-cfg-tx small{font-size:12.5px;font-weight:500;color:#8f7487}
-.bz-cfg-chip .bz-cfg-arrow{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:11px;color:#c2477f;box-shadow:0 2px 5px rgba(212,85,143,.18);transition:transform .2s}
+.bz-cfg-chip{display:inline-flex;align-items:center;gap:8px;width:auto;max-width:100%;margin:8px 0 12px;padding:4px 12px 4px 4px;border-radius:999px;border:1.5px solid #f6c3d8;background:#fff0f6;color:#4a2c4f;cursor:pointer;text-align:left;box-shadow:0 3px 8px rgba(212,85,143,.12);transition:background .15s,box-shadow .15s}
+.bz-cfg-chip:hover{background:#ffe6f0;box-shadow:0 5px 12px rgba(212,85,143,.18)}
+.bz-cfg-chip .bz-cfg-ic{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden}
+.bz-cfg-chip .bz-cfg-ic img{width:26px;height:26px;object-fit:contain}
+.bz-cfg-chip .bz-cfg-tx{display:block;font-size:14px;font-weight:700;line-height:1.2;color:#4a2c4f;white-space:nowrap}
+.bz-cfg-chip .bz-cfg-tx small{display:none}
+.bz-cfg-chip .bz-cfg-arrow{flex:none;font-size:9px;color:#c2477f;margin-left:2px;transition:transform .2s}
 .bz-cfg-chip[aria-expanded="true"] .bz-cfg-arrow{transform:rotate(180deg)}
 .study-config:not(.cfg-collapsed) .study-options-new{background:#fff;border:1px solid #f5d6e2;border-radius:22px;padding:16px;margin-top:10px;box-shadow:0 8px 22px rgba(212,85,143,.08)}
 .study-config .study-config-title{display:none!important}
