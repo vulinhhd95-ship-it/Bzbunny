@@ -1,3 +1,8 @@
+3.0.0-alpha.83
+- Trang Học: đổi tiêu đề "Bạn muốn học gì hôm nay?" thành "Làm quen từ" (Từ cấp 0 lên cấp 2), đi trước mục Luyện sâu (cấp 2 lên cấp 5).
+- 3 ô Từ mới, Ôn tập, Cần củng cố làm cùng kiểu thẻ Luyện sâu: nhãn cấp ở góc, ảnh bunny rõ nét trong vòng tròn (bỏ ảnh bunny chìm), số từ trong ô trắng, nút Học ngay rộng. Màu: xanh pastel, xanh nước biển, đỏ nhạt.
+- Tablet: cửa sổ học (học từ Kho từ và khi kiểm tra) nằm giữa màn hình theo chiều dọc. Máy tính giữ như cũ.
+
 3.0.0-alpha.82
 - Đưa giao diện trang Học và Luyện từ về như alpha.80: thẻ "Dùng từ hôm nay" trong Luyện sâu giống bản 80; mỗi thẻ Luyện sâu được bọc riêng để một thẻ lỗi không làm mất cả khu Luyện sâu.
 - Cửa sổ học về bố cục alpha.80 (vị trí cửa sổ, nút ✕, khoảng cách như cũ). Chỉ giữ giới hạn chiều cao ô ảnh để thẻ không bị kéo cao.
