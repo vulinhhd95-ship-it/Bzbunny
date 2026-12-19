@@ -1,3 +1,8 @@
+3.0.0-alpha.84
+- Giới hạn khoảng cách ôn theo cấp: cấp 1–2 tối đa 7 ngày, cấp 3 tối đa 30 ngày, cấp 4 tối đa 60 ngày, cấp 5 mới tới 120 ngày.
+- Từ đang bị giãn quá xa so với cấp của nó được kéo về gần (tính từ lần ôn gần nhất). Nếu đã quá hạn thì vào hàng ôn, và vẫn chia đều theo giới hạn ôn mỗi ngày.
+- Câu giải thích lịch ôn trong app ghi thêm giới hạn này.
+
 3.0.0-alpha.82
 - Đưa giao diện trang Học và Luyện từ về như alpha.80: thẻ "Dùng từ hôm nay" trong Luyện sâu giống bản 80; mỗi thẻ Luyện sâu được bọc riêng để một thẻ lỗi không làm mất cả khu Luyện sâu.
 - Cửa sổ học về bố cục alpha.80 (vị trí cửa sổ, nút ✕, khoảng cách như cũ). Chỉ giữ giới hạn chiều cao ô ảnh để thẻ không bị kéo cao.
