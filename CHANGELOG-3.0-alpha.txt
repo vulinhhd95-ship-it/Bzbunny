@@ -1,3 +1,8 @@
+3.0.0-alpha.84
+- Giới hạn khoảng cách ôn theo cấp: cấp 1–2 tối đa 7 ngày, cấp 3 tối đa 30 ngày, cấp 4 tối đa 60 ngày, cấp 5 mới tới 120 ngày.
+- Từ đang bị giãn quá xa so với cấp của nó được kéo về gần (tính từ lần ôn gần nhất). Nếu đã quá hạn thì vào hàng ôn, và vẫn chia đều theo giới hạn ôn mỗi ngày.
+- Câu giải thích lịch ôn trong app ghi thêm giới hạn này.
+
 3.0.0-alpha.83
 - Trang Học: đổi tiêu đề "Bạn muốn học gì hôm nay?" thành "Làm quen từ" (Từ cấp 0 lên cấp 2), đi trước mục Luyện sâu (cấp 2 lên cấp 5).
 - 3 ô Từ mới, Ôn tập, Cần củng cố làm cùng kiểu thẻ Luyện sâu: nhãn cấp ở góc, ảnh bunny rõ nét trong vòng tròn (bỏ ảnh bunny chìm), số từ trong ô trắng, nút Học ngay rộng. Màu: xanh pastel, xanh nước biển, đỏ nhạt.
