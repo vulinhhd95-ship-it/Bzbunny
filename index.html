@@ -5515,10 +5515,15 @@ html body #bzUseCards .c3 .bz-dc-stats b{color:#9a7b2f!important}
 html body #bzUseCards .c3 .bz-dc-act .btn.bz-dc-main{background:#f1d98a!important;color:#6b4f0d!important}
 html body #bzUseCards .c3 .bz-dc-act .btn.bz-dc-sub{color:#9a7b2f!important}
 /* alpha.83: Thiết lập phiên học là chip thu gọn được, mặc định thu gọn */
-.bz-cfg-chip{display:inline-flex;align-items:center;gap:8px;margin:6px 0 4px;padding:8px 16px;border-radius:999px;border:1.5px solid #f0cfdd;background:#fff;color:var(--navy,#173e54);font-weight:700;font-size:14.5px;cursor:pointer;box-shadow:0 2px 6px rgba(212,85,143,.08)}
-.bz-cfg-chip:hover{background:#fff7fb}
-.bz-cfg-chip .bz-cfg-arrow{font-size:12px;transition:transform .2s}
+.bz-cfg-chip{display:inline-flex;align-items:center;gap:10px;margin:10px 0 14px;padding:8px 10px 8px 8px;border-radius:999px;border:0;background:linear-gradient(135deg,#fff0f6 0%,#ffe3ee 100%);color:#4a2c4f;font-weight:700;font-size:14.5px;cursor:pointer;box-shadow:0 6px 16px rgba(212,85,143,.16),inset 0 0 0 1.5px #fbcfe0;transition:transform .15s,box-shadow .15s}
+.bz-cfg-chip:hover{transform:translateY(-1px);box-shadow:0 9px 20px rgba(212,85,143,.2),inset 0 0 0 1.5px #f7b9d1}
+.bz-cfg-chip:active{transform:translateY(0)}
+.bz-cfg-chip .bz-cfg-ic{width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:15px;box-shadow:0 2px 5px rgba(212,85,143,.18)}
+.bz-cfg-chip .bz-cfg-tx{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2;text-align:left}
+.bz-cfg-chip .bz-cfg-tx small{font-size:11.5px;font-weight:500;color:#9a7a90;margin-top:1px}
+.bz-cfg-chip .bz-cfg-arrow{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.8);display:grid;place-items:center;font-size:10px;color:#c2477f;margin-left:2px;transition:transform .2s}
 .bz-cfg-chip[aria-expanded="true"] .bz-cfg-arrow{transform:rotate(180deg)}
+.study-config:not(.cfg-collapsed) .study-options-new{background:#fff;border:1px solid #f5d6e2;border-radius:22px;padding:16px;margin-top:10px;box-shadow:0 8px 22px rgba(212,85,143,.08)}
 .study-config .study-config-title{display:none!important}
 .study-config.cfg-collapsed .study-options-new{display:none!important}
 /* alpha.83: tiêu đề Làm quen từ và Luyện sâu cùng cỡ chữ */
@@ -5531,6 +5536,9 @@ html body .bz-tc-bar.l1 .bz-tc-ic{background:#f9d9e6!important;color:#b0577d}htm
 html body .bz-tc-lv{color:#b3416f}
 html body .bz-tc-bar.soon{outline-color:#c2477f}
 html body .bz-tut-tips>div{background:#fff3f8}
+/* alpha.83: bỏ khung trắng bo viền quanh khu Làm quen từ, các thẻ nằm thẳng trên nền trang */
+html body #content .panel.study-config.study-config{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;backdrop-filter:none!important}
+html body .study-config .sg-head{margin-top:0}
 /* alpha.83: tablet: cửa sổ học căn giữa màn hình theo chiều dọc */
 @media (min-width:641px) and (pointer:coarse){
 body.bz-spop #studyArea:not(:empty){top:var(--spop-top,max(14px,3vh))}
@@ -5557,7 +5565,7 @@ body.bz-spop #bzSpopX{top:calc(var(--spop-top,max(14px,3vh)) + 10px)}
   try{const c=document.querySelector('#content .study-config'),t=c&&c.querySelector('.study-config-title');
    if(c&&t&&!c.querySelector('.bz-cfg-chip')){
     const b=document.createElement('button');b.type='button';b.className='bz-cfg-chip';
-    b.innerHTML='<span aria-hidden="true">⚙️</span><span>Thiết lập phiên học</span><span class="bz-cfg-arrow" aria-hidden="true">▼</span>';
+    b.innerHTML='<span class="bz-cfg-ic" aria-hidden="true">⚙️</span><span class="bz-cfg-tx">Thiết lập phiên học<small>Hướng học · Dạng bài · Chủ đề</small></span><span class="bz-cfg-arrow" aria-hidden="true">▼</span>';
     const apply=()=>{c.classList.toggle('cfg-collapsed',!window.bzCfgOpen);b.setAttribute('aria-expanded',window.bzCfgOpen?'true':'false')};
     b.onclick=()=>{window.bzCfgOpen=!window.bzCfgOpen;apply()};
     t.insertAdjacentElement('beforebegin',b);apply();
