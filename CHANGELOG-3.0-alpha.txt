@@ -3,8 +3,9 @@
 - 3 ô Từ mới, Ôn tập, Cần củng cố làm cùng kiểu thẻ Luyện sâu: nhãn cấp ở góc, ảnh bunny rõ nét trong vòng tròn (bỏ ảnh bunny chìm), số từ trong ô trắng, nút Học ngay rộng. Màu: xanh pastel, xanh nước biển, đỏ nhạt.
 - Tablet: cửa sổ học (học từ Kho từ và khi kiểm tra) nằm giữa màn hình theo chiều dọc. Máy tính giữ như cũ.
 - Cửa sổ Ghép cặp gọn hơn: một khung trắng, thanh tiến độ ngang nút ✕, tiêu đề tiếng Việt "Ghép cặp", hai cột có nhãn "Từ tiếng Anh" và "Nghĩa", ô đang chọn tô hồng, ô ghép đúng tô xanh có dấu ✓, nút Hoàn thành lượt ở giữa. Thanh bên trái không còn che cửa sổ học trên tablet.
-- Thêm biểu tượng kính hiển vi 🔬 cạnh tiêu đề "Luyện sâu".
-- Thẻ Bài tập ngữ cảnh (cấp 3) đổi sang màu vàng.
+- Biểu tượng: 🎒 cạnh "Làm quen từ", 🎯 cạnh "Luyện sâu".
+- Thẻ Bài tập ngữ cảnh (cấp 3) màu vàng bơ nhẹ.
+- "Thiết lập phiên học" thành chip bấm để mở/thu gọn, mặc định thu gọn.
 - Thu gọn chiều cao các thẻ học (Làm quen từ và Luyện sâu): ảnh bunny nhỏ nằm cạnh tên thẻ, số liệu và nút gọn hơn. Màn hẹp (tablet dọc) thì nhãn cấp nằm trên, ảnh và tên thẻ nằm dưới.
 
 3.0.0-alpha.82
