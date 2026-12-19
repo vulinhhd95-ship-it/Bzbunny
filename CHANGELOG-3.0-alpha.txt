@@ -2,6 +2,9 @@
 - Trang Học: đổi tiêu đề "Bạn muốn học gì hôm nay?" thành "Làm quen từ" (Từ cấp 0 lên cấp 2), đi trước mục Luyện sâu (cấp 2 lên cấp 5).
 - 3 ô Từ mới, Ôn tập, Cần củng cố làm cùng kiểu thẻ Luyện sâu: nhãn cấp ở góc, ảnh bunny rõ nét trong vòng tròn (bỏ ảnh bunny chìm), số từ trong ô trắng, nút Học ngay rộng. Màu: xanh pastel, xanh nước biển, đỏ nhạt.
 - Tablet: cửa sổ học (học từ Kho từ và khi kiểm tra) nằm giữa màn hình theo chiều dọc. Máy tính giữ như cũ.
+- Cửa sổ Ghép cặp gọn hơn: một khung trắng, thanh tiến độ ngang nút ✕, tiêu đề tiếng Việt "Ghép cặp", hai cột có nhãn "Từ tiếng Anh" và "Nghĩa", ô đang chọn tô hồng, ô ghép đúng tô xanh có dấu ✓, nút Hoàn thành lượt ở giữa. Thanh bên trái không còn che cửa sổ học trên tablet.
+- Thêm biểu tượng kính hiển vi 🔬 cạnh tiêu đề "Luyện sâu".
+- Thẻ Bài tập ngữ cảnh (cấp 3) đổi sang màu vàng.
 
 3.0.0-alpha.82
 - Đưa giao diện trang Học và Luyện từ về như alpha.80: thẻ "Dùng từ hôm nay" trong Luyện sâu giống bản 80; mỗi thẻ Luyện sâu được bọc riêng để một thẻ lỗi không làm mất cả khu Luyện sâu.
