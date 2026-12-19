@@ -1,3 +1,16 @@
+3.0.0-alpha.83
+- Trang Học: đổi tiêu đề "Bạn muốn học gì hôm nay?" thành "Làm quen từ" (Từ cấp 0 lên cấp 2), đi trước mục Luyện sâu (cấp 2 lên cấp 5).
+- 3 ô Từ mới, Ôn tập, Cần củng cố làm cùng kiểu thẻ Luyện sâu: nhãn cấp ở góc, ảnh bunny rõ nét trong vòng tròn (bỏ ảnh bunny chìm), số từ trong ô trắng, nút Học ngay rộng. Màu: xanh pastel, xanh nước biển, đỏ nhạt.
+- Tablet: cửa sổ học (học từ Kho từ và khi kiểm tra) nằm giữa màn hình theo chiều dọc. Máy tính giữ như cũ.
+- Cửa sổ Ghép cặp gọn hơn: một khung trắng, thanh tiến độ ngang nút ✕, tiêu đề tiếng Việt "Ghép cặp", hai cột có nhãn "Từ tiếng Anh" và "Nghĩa", ô đang chọn tô hồng, ô ghép đúng tô xanh có dấu ✓, nút Hoàn thành lượt ở giữa. Thanh bên trái không còn che cửa sổ học trên tablet.
+- Biểu tượng: 🎒 cạnh "Làm quen từ", 🎯 cạnh "Luyện sâu".
+- Thẻ Bài tập ngữ cảnh (cấp 3) màu vàng bơ nhẹ.
+- Tiêu đề "Làm quen từ" và "Luyện sâu" cùng cỡ chữ (22.5px), dòng phụ cùng 13px.
+- Biểu đồ cột "Mỗi từ leo 5 bậc" ở phần hướng dẫn đổi từ xanh dương sang hồng pastel (đậm dần từ cấp 1 đến cấp 5), cả hộp ghi chú bên dưới.
+- "Thiết lập phiên học" thành nút nhỏ gọn một dòng có bánh răng hồng, bấm để mở/thu gọn, mặc định thu gọn; khi mở thì các lựa chọn nằm trong một khung trắng riêng.
+- Bỏ khung trắng bo viền quanh khu Làm quen từ; tiêu đề và các thẻ thẳng hàng với Luyện sâu.
+- Thu gọn chiều cao các thẻ học (Làm quen từ và Luyện sâu): ảnh bunny nhỏ nằm cạnh tên thẻ, số liệu và nút gọn hơn. Màn hẹp (tablet dọc) thì nhãn cấp nằm trên, ảnh và tên thẻ nằm dưới.
+
 3.0.0-alpha.82
 - Đưa giao diện trang Học và Luyện từ về như alpha.80: thẻ "Dùng từ hôm nay" trong Luyện sâu giống bản 80; mỗi thẻ Luyện sâu được bọc riêng để một thẻ lỗi không làm mất cả khu Luyện sâu.
 - Cửa sổ học về bố cục alpha.80 (vị trí cửa sổ, nút ✕, khoảng cách như cũ). Chỉ giữ giới hạn chiều cao ô ảnh để thẻ không bị kéo cao.
