@@ -5,6 +5,7 @@
 - Cửa sổ Ghép cặp gọn hơn: một khung trắng, thanh tiến độ ngang nút ✕, tiêu đề tiếng Việt "Ghép cặp", hai cột có nhãn "Từ tiếng Anh" và "Nghĩa", ô đang chọn tô hồng, ô ghép đúng tô xanh có dấu ✓, nút Hoàn thành lượt ở giữa. Thanh bên trái không còn che cửa sổ học trên tablet.
 - Biểu tượng: 🎒 cạnh "Làm quen từ", 🎯 cạnh "Luyện sâu".
 - Thẻ Bài tập ngữ cảnh (cấp 3) màu vàng bơ nhẹ.
+- Tiêu đề "Làm quen từ" và "Luyện sâu" cùng cỡ chữ (22.5px), dòng phụ cùng 13px.
 - "Thiết lập phiên học" thành chip bấm để mở/thu gọn, mặc định thu gọn.
 - Thu gọn chiều cao các thẻ học (Làm quen từ và Luyện sâu): ảnh bunny nhỏ nằm cạnh tên thẻ, số liệu và nút gọn hơn. Màn hẹp (tablet dọc) thì nhãn cấp nằm trên, ảnh và tên thẻ nằm dưới.
 
