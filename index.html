@@ -5515,13 +5515,14 @@ html body #bzUseCards .c3 .bz-dc-stats b{color:#9a7b2f!important}
 html body #bzUseCards .c3 .bz-dc-act .btn.bz-dc-main{background:#f1d98a!important;color:#6b4f0d!important}
 html body #bzUseCards .c3 .bz-dc-act .btn.bz-dc-sub{color:#9a7b2f!important}
 /* alpha.83: Thiết lập phiên học là chip thu gọn được, mặc định thu gọn */
-.bz-cfg-chip{display:inline-flex;align-items:center;gap:10px;margin:10px 0 14px;padding:8px 10px 8px 8px;border-radius:999px;border:0;background:linear-gradient(135deg,#fff0f6 0%,#ffe3ee 100%);color:#4a2c4f;font-weight:700;font-size:14.5px;cursor:pointer;box-shadow:0 6px 16px rgba(212,85,143,.16),inset 0 0 0 1.5px #fbcfe0;transition:transform .15s,box-shadow .15s}
-.bz-cfg-chip:hover{transform:translateY(-1px);box-shadow:0 9px 20px rgba(212,85,143,.2),inset 0 0 0 1.5px #f7b9d1}
+.bz-cfg-chip{display:flex;align-items:center;gap:14px;width:100%;max-width:420px;margin:12px 0 16px;padding:10px 18px 10px 10px;border-radius:26px;border:2px solid #f9cadd;background:linear-gradient(135deg,#fff7fb 0%,#ffe6f0 100%);color:#4a2c4f;cursor:pointer;text-align:left;box-shadow:0 8px 20px rgba(212,85,143,.14);transition:transform .15s,box-shadow .15s,border-color .15s}
+.bz-cfg-chip:hover{transform:translateY(-2px);border-color:#f4a9c6;box-shadow:0 12px 26px rgba(212,85,143,.2)}
 .bz-cfg-chip:active{transform:translateY(0)}
-.bz-cfg-chip .bz-cfg-ic{width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:15px;box-shadow:0 2px 5px rgba(212,85,143,.18)}
-.bz-cfg-chip .bz-cfg-tx{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2;text-align:left}
-.bz-cfg-chip .bz-cfg-tx small{font-size:11.5px;font-weight:500;color:#9a7a90;margin-top:1px}
-.bz-cfg-chip .bz-cfg-arrow{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.8);display:grid;place-items:center;font-size:10px;color:#c2477f;margin-left:2px;transition:transform .2s}
+.bz-cfg-chip .bz-cfg-ic{flex:none;width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:inset 0 0 0 3px #fbd3e2,0 2px 6px rgba(212,85,143,.16);overflow:hidden}
+.bz-cfg-chip .bz-cfg-ic img{width:44px;height:44px;object-fit:contain}
+.bz-cfg-chip .bz-cfg-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:16.5px;font-weight:800;line-height:1.25;color:#3d2547}
+.bz-cfg-chip .bz-cfg-tx small{font-size:12.5px;font-weight:500;color:#8f7487}
+.bz-cfg-chip .bz-cfg-arrow{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:11px;color:#c2477f;box-shadow:0 2px 5px rgba(212,85,143,.18);transition:transform .2s}
 .bz-cfg-chip[aria-expanded="true"] .bz-cfg-arrow{transform:rotate(180deg)}
 .study-config:not(.cfg-collapsed) .study-options-new{background:#fff;border:1px solid #f5d6e2;border-radius:22px;padding:16px;margin-top:10px;box-shadow:0 8px 22px rgba(212,85,143,.08)}
 .study-config .study-config-title{display:none!important}
@@ -5565,7 +5566,7 @@ body.bz-spop #bzSpopX{top:calc(var(--spop-top,max(14px,3vh)) + 10px)}
   try{const c=document.querySelector('#content .study-config'),t=c&&c.querySelector('.study-config-title');
    if(c&&t&&!c.querySelector('.bz-cfg-chip')){
     const b=document.createElement('button');b.type='button';b.className='bz-cfg-chip';
-    b.innerHTML='<span class="bz-cfg-ic" aria-hidden="true">⚙️</span><span class="bz-cfg-tx">Thiết lập phiên học<small>Hướng học · Dạng bài · Chủ đề</small></span><span class="bz-cfg-arrow" aria-hidden="true">▼</span>';
+    b.innerHTML='<span class="bz-cfg-ic" aria-hidden="true"><img src="thinking.png" alt=""></span><span class="bz-cfg-tx">Thiết lập phiên học<small>Hướng học · Dạng bài · Chủ đề</small></span><span class="bz-cfg-arrow" aria-hidden="true">▼</span>';
     const apply=()=>{c.classList.toggle('cfg-collapsed',!window.bzCfgOpen);b.setAttribute('aria-expanded',window.bzCfgOpen?'true':'false')};
     b.onclick=()=>{window.bzCfgOpen=!window.bzCfgOpen;apply()};
     t.insertAdjacentElement('beforebegin',b);apply();
