@@ -5518,7 +5518,7 @@ html body #bzUseCards .c3 .bz-dc-act .btn.bz-dc-sub{color:#9a7b2f!important}
 .bz-cfg-chip{display:inline-flex;align-items:center;gap:8px;width:auto;max-width:100%;margin:8px 0 12px;padding:4px 12px 4px 4px;border-radius:999px;border:1.5px solid #f6c3d8;background:#fff0f6;color:#4a2c4f;cursor:pointer;text-align:left;box-shadow:0 3px 8px rgba(212,85,143,.12);transition:background .15s,box-shadow .15s}
 .bz-cfg-chip:hover{background:#ffe6f0;box-shadow:0 5px 12px rgba(212,85,143,.18)}
 .bz-cfg-chip .bz-cfg-ic{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden}
-.bz-cfg-chip .bz-cfg-ic img{width:26px;height:26px;object-fit:contain}
+.bz-cfg-chip .bz-cfg-ic svg{display:block}
 .bz-cfg-chip .bz-cfg-tx{display:block;font-size:14px;font-weight:700;line-height:1.2;color:#4a2c4f;white-space:nowrap}
 .bz-cfg-chip .bz-cfg-tx small{display:none}
 .bz-cfg-chip .bz-cfg-arrow{flex:none;font-size:9px;color:#c2477f;margin-left:2px;transition:transform .2s}
@@ -5565,7 +5565,7 @@ body.bz-spop #bzSpopX{top:calc(var(--spop-top,max(14px,3vh)) + 10px)}
   try{const c=document.querySelector('#content .study-config'),t=c&&c.querySelector('.study-config-title');
    if(c&&t&&!c.querySelector('.bz-cfg-chip')){
     const b=document.createElement('button');b.type='button';b.className='bz-cfg-chip';
-    b.innerHTML='<span class="bz-cfg-ic" aria-hidden="true"><img src="thinking.png" alt=""></span><span class="bz-cfg-tx">Thiết lập phiên học<small>Hướng học · Dạng bài · Chủ đề</small></span><span class="bz-cfg-arrow" aria-hidden="true">▼</span>';
+    b.innerHTML='<span class="bz-cfg-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#e0679a" d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg></span><span class="bz-cfg-tx">Thiết lập phiên học<small>Hướng học · Dạng bài · Chủ đề</small></span><span class="bz-cfg-arrow" aria-hidden="true">▼</span>';
     const apply=()=>{c.classList.toggle('cfg-collapsed',!window.bzCfgOpen);b.setAttribute('aria-expanded',window.bzCfgOpen?'true':'false')};
     b.onclick=()=>{window.bzCfgOpen=!window.bzCfgOpen;apply()};
     t.insertAdjacentElement('beforebegin',b);apply();
