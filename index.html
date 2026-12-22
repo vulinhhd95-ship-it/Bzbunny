@@ -5628,7 +5628,8 @@ button.bzn-trb,html body .study-group .sg-cfg,.bz-cfg-h button{min-height:0!impo
 #studyArea:has(.bz-cloze) .study-feedback-action-row>:nth-child(2){grid-column:2}
 @media(max-width:560px){#studyArea:has(.bz-cloze) .study-feedback-action-row{grid-template-columns:minmax(0,1fr);justify-items:center;gap:4px}#studyArea:has(.bz-cloze) .study-feedback-action-row>:nth-child(2){grid-column:1}#studyArea:has(.bz-cloze) .study-result-message{width:100%}}
 /* màn ngang: khung hoạt cảnh thấp hơn, nút Tiếp tục luôn ở đáy */
-@media(orientation:landscape){#bzGameStage{height:130px}}
+@media(orientation:landscape){#bzGameStage{height:138px!important;max-width:442px!important}}
+@media(max-width:480px) and (orientation:portrait){#bzGameStage{height:auto!important;aspect-ratio:8/5}}
 #studyArea:has(.bz-cloze) .study-feedback-action-row{position:sticky;bottom:-18px;z-index:5;background:inherit;width:calc(100% + 32px);margin:2px -16px 0;padding:4px max(18px,calc((100% - 760px)/2)) 6px}
 @media(orientation:landscape){#studyArea .flashcard.bz-cloze{padding-top:14px;padding-bottom:12px}.bz-cloze .bz-cwtip{margin-bottom:4px}#studyArea .bz-cloze .bz-q{margin-bottom:14px}}
 /* nền tối: chữ trong ô nghĩa và từ đang chọn vẫn đọc rõ */
@@ -5639,6 +5640,7 @@ body[data-theme="midnight"] #bzSwBox .sh-card{color:#173e54}body[data-theme="mid
 body[data-theme="midnight"] .sh-split,body[data-theme="midnight"] .bzn-vi{background:#202d40;color:#dbe7f5}
 body[data-theme="midnight"] .bz-svi{color:#dbe7f5}
 </style>
+<script async src="bz-game.js"></script>
 <script id="a86-js">
 // ===== alpha.86 =====
 // ---------- 1. Từ loại: một kiểu tên duy nhất ----------
@@ -5879,7 +5881,7 @@ async function bzSwAdd(){const c=bzSw;if(!c||c.state==='loading'||bzSwKho(c))ret
  const game=(host,key,ok)=>{const G=window.BzGame;if(!G||typeof G.mount!=='function'||!host)return;try{
   let slot=host.querySelector('#bzGameSlot');if(!slot){slot=document.createElement('div');slot.id='bzGameSlot';host.insertBefore(slot,host.querySelector('.bz-q'))}
   const first=!stage;if(first){stage=document.createElement('div');stage.id='bzGameStage'}slot.appendChild(stage);if(first)G.mount(stage);
-  if(ok===null){if(played!==key+'?'){played=key+'?';if(G.reset)G.reset()}}else if(played!==key+'!'){played=key+'!';G.play(ok)}}catch(e){console.warn('BzGame',e)}};
+  if(ok===null){if(played!==key+'?'){played=key+'?';if(G.reset)G.reset()}}else if(played!==key+'!'){played=key+'!';G.muted=state.settings?.sound===false;G.play(ok)}}catch(e){console.warn('BzGame',e)}};
  const fill=(q,w)=>{if(q&&w)q.innerHTML=bzSwSentence(w)};
  const after=()=>{const area=document.getElementById('studyArea');if(!area)return;
   const pr=study.mode==='practice'&&typeof bzPr!=='undefined'&&bzPr&&bzPr.i<bzPr.queue.length;

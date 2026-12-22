@@ -6,9 +6,9 @@
 - Trang Học: bỏ nút Thiết lập phiên học, thay bằng nút nhỏ "Kiểu ôn" ngay trên thẻ Ôn tập và chỉ áp dụng cho thẻ này. Cần củng cố luôn ôn bằng flashcard.
 - Bài tập ngữ cảnh (cấp 3): trả lời xong hiện bản dịch cả câu, nghĩa của từ đáp án in đậm; bấm từ bất kỳ trong câu để tra và thêm vào kho.
 - Tổng quan: từ gợi ý hiện cấp hiện tại; từ đã học thì vào ôn (đúng thì lên cấp 2) thay vì học lại từ đầu. Từ từng trả lời đúng mà còn ghi cấp 0-1 được đưa về cấp 2.
-- Chừa sẵn chỗ gắn hình động cho bài ngữ cảnh (window.BzGame), chưa có hình thì không hiện gì.
+- Bài ngữ cảnh có hoạt cảnh Bunny bắn cung và sút bóng (file bz-game.js), luân phiên mỗi câu; tắt âm thanh trong Cài đặt thì hoạt cảnh cũng im.
 - Bài cấp 3: nút Tiếp tục nằm giữa; ô nghĩa của từ bấm trong câu nổi trên phần đáp án, không làm khung bài dài ra, chạm ra ngoài để đóng.
-- Bài cấp 3 trên màn ngang: khung hoạt cảnh cao 130px (màn dọc 200px), nút Tiếp tục luôn ở đáy, không cần cuộn.
+- Bài cấp 3 trên màn ngang: khung hoạt cảnh thấp hơn (138px, màn dọc 200px), nút Tiếp tục luôn ở đáy, không cần cuộn.
 
 3.0.0-alpha.85
 - Sửa lỗi thẻ Sửa từ tự biến mất: trước đây khi bôi chọn/dán chữ rồi thả chuột ra ngoài khung, app hiểu nhầm là bấm ra ngoài nên đóng thẻ. Giờ thẻ Sửa từ chỉ đóng khi bấm ×, Hủy hoặc Lưu.
