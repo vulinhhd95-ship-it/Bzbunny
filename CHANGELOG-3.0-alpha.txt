@@ -1,3 +1,13 @@
+3.0.0-alpha.86
+- Kho từ: từ loại quy về một kiểu tên (Noun, Verb, Adjective, Adverb, Phrase, Phrasal verb, Idiom, Preposition...). Từ cũ tự đổi, từ mới thêm từ mọi nguồn cũng theo kiểu này. Sửa lỗi trạng từ tra từ điển bị ghi nhầm thành Verb.
+- Đọc báo và hộp Lưu từ: chọn các từ cạnh nhau thì có 2 lựa chọn "Cả cụm" hoặc "Từng từ". Cụm từ không có trong từ điển được tra nghĩa bằng Google Dịch.
+- Nhận ra từ gốc của số nhiều, quá khứ, phân từ, -ing (stakes → stake, lapping → lap, lulled → lull), nghĩa đúng loại từ đứng trước. Có nút đổi giữa từ gốc và dạng trong bài.
+- Đọc báo: nút dịch bên phải từng đoạn, bản dịch hiện ngay dưới đoạn đó; nút Dịch cả bài ở trên cùng. Dùng Google Dịch, khi lỗi thì dùng Claude Haiku. Bản dịch được lưu lại cùng bài.
+- Trang Học: bỏ nút Thiết lập phiên học, thay bằng nút nhỏ "Kiểu ôn" ngay trên thẻ Ôn tập và chỉ áp dụng cho thẻ này. Cần củng cố luôn ôn bằng flashcard.
+- Bài tập ngữ cảnh (cấp 3): trả lời xong hiện bản dịch cả câu, nghĩa của từ đáp án in đậm; bấm từ bất kỳ trong câu để tra và thêm vào kho.
+- Tổng quan: từ gợi ý hiện cấp hiện tại; từ đã học thì vào ôn (đúng thì lên cấp 2) thay vì học lại từ đầu. Từ từng trả lời đúng mà còn ghi cấp 0-1 được đưa về cấp 2.
+- Chừa sẵn chỗ gắn hình động cho bài ngữ cảnh (window.BzGame), chưa có hình thì không hiện gì.
+
 3.0.0-alpha.85
 - Sửa lỗi thẻ Sửa từ tự biến mất: trước đây khi bôi chọn/dán chữ rồi thả chuột ra ngoài khung, app hiểu nhầm là bấm ra ngoài nên đóng thẻ. Giờ thẻ Sửa từ chỉ đóng khi bấm ×, Hủy hoặc Lưu.
 - Các cửa sổ khác vẫn đóng khi bấm ra nền mờ, nhưng chỉ khi nhấn và thả chuột đều ở nền (kéo chọn chữ ra ngoài không còn làm đóng cửa sổ).
