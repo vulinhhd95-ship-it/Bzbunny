@@ -5613,13 +5613,20 @@ html body .study-config:not(.cfg-collapsed) .study-options-new{border-color:#cfe
 .bz-cw{cursor:pointer;border-radius:6px;padding:1px 2px;border-bottom:1.5px dotted #d9b3c6}.bz-cw:hover,.bz-cw.on{background:#fdeef4}.bz-cw.bz-fill{border-bottom-color:transparent}
 .bz-cwtip{text-align:center;font-size:12.5px;color:var(--muted);margin:-6px 0 12px}
 #bzSwBox:empty{display:none}
-#bzSwBox{max-width:560px;margin:0 auto 14px;text-align:left;cursor:default}
-#bzSwBox .sh-card{border:1.5px solid #f3cfe0;box-shadow:none;width:100%;box-sizing:border-box}
+/* ô nghĩa nổi trên phần đáp án, không đẩy khung bài dài ra */
+#bzSwBox{position:relative;z-index:6;height:0;width:min(400px,100%);margin:0 auto;text-align:left;cursor:default}
+#bzSwBox .sh-card{position:absolute;left:0;right:0;top:-30px;border:1.5px solid #f3cfe0;box-shadow:0 14px 34px rgba(80,40,65,.2);box-sizing:border-box;padding:12px 14px}
+#bzSwBox .sh-card-top{padding-right:46px}#bzSwBox .sh-ic.x{position:absolute;right:12px;top:12px}
+#bzSwBox .sh-chips{max-height:92px;overflow:auto}
 #bzSwBox .bz-cw-act{display:flex;justify-content:flex-end;margin-top:10px}
 #bzSwBox .sh-chip,#bzSwBox .sh-ic{box-shadow:none}
 #bzGameSlot{width:100%}#bzGameSlot:empty{display:none}
 button.bzn-trb,html body .study-group .sg-cfg,.bz-cfg-h button{min-height:0!important;min-width:0!important}
 #bzGameStage{width:100%;max-width:640px;height:200px;margin:0 auto 10px;border-radius:20px;overflow:hidden;position:relative}
+/* cấp 3: nút Tiếp tục nằm giữa, Bunny ở bên trái */
+#studyArea:has(.bz-cloze) .study-feedback-action-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+#studyArea:has(.bz-cloze) .study-feedback-action-row>:nth-child(2){grid-column:2}
+@media(max-width:560px){#studyArea:has(.bz-cloze) .study-feedback-action-row{grid-template-columns:minmax(0,1fr);justify-items:center;gap:4px}#studyArea:has(.bz-cloze) .study-feedback-action-row>:nth-child(2){grid-column:1}#studyArea:has(.bz-cloze) .study-result-message{width:100%}}
 /* từ gợi ý ở Tổng quan: nhãn cấp */
 .dw-lv{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 12px;background:#e3f0ff;color:#1f6fc5}.dw-lv.new{background:#dcf4e7;color:#2f8a5c}.dw-lv.weak{background:#ffe4e4;color:#c24848}.dw-lv.hi{background:#fcf1d3;color:#8a6a1c}
 body[data-theme="midnight"] .sh-split,body[data-theme="midnight"] .bzn-vi{background:#202d40;color:#dbe7f5}
@@ -5852,6 +5859,9 @@ function bzSwMean(i){const c=bzSw;if(!c)return;const m=c.meanings[i],p=c.chosen.
 function bzSwDraw(){const box=document.getElementById('bzSwBox');if(!box)return;const c=bzSw;if(!c){box.innerHTML='';return}
  const kho=bzSwKho(c),name=c.base||c.term;
  box.innerHTML=`<div class="sh-card"><div class="sh-card-top"><b class="sh-term">${esc(name)}</b>${c.ipa?`<span class="sh-ipa">${esc(c.ipa)}</span>`:''}${c.pos?`<span class="sh-pos">${esc(c.pos)}</span>`:''}<button type="button" class="sh-ic" aria-label="Nghe phát âm" onclick="speakDictionaryWord(bzSw.base||bzSw.term)">▶</button><button type="button" class="sh-ic x" aria-label="Đóng" onclick="document.querySelectorAll('.bz-cw.on').forEach(x=>x.classList.remove('on'));bzSw=null;bzSwDraw()">×</button></div>${kho?'':bzBaseLine(c,'bzSwBase(')}<div class="sh-chips">${kho?`<span class="sh-load">${esc(kho.meaning||'')}</span>`:c.state==='loading'?'<span class="sh-load">Đang tra nghĩa…</span>':c.meanings.map((m,j)=>`<button type="button" class="sh-chip ${c.chosen.includes(m)?'on':''}" onclick="bzSwMean(${j})">${esc(m)}</button>`).join('')||'<span class="sh-load">Chưa tìm thấy nghĩa. Cậu có thể thêm từ rồi bổ sung nghĩa sau.</span>'}</div><div class="bz-cw-act">${kho?`<span class="sh-load">✓ Đã có trong kho · Cấp ${bzLevel(kho)}</span>`:`<button type="button" class="btn small primary" ${c.state==='loading'?'disabled':''} onclick="bzSwAdd()">＋ Thêm vào kho</button>`}</div></div>`}
+// chạm ra ngoài thì đóng ô nghĩa (không tính là bấm sang câu khác)
+document.addEventListener('click',e=>{if(!bzSw||!document.getElementById('bzSwBox')?.firstChild||e.target.closest('#bzSwBox,.bz-cw,.modal,#modal'))return;
+ document.querySelectorAll('.bz-cw.on').forEach(x=>x.classList.remove('on'));bzSw=null;bzSwDraw();if(!e.target.closest('button,a,input'))e.stopPropagation()},true);
 async function bzSwAdd(){const c=bzSw;if(!c||c.state==='loading'||bzSwKho(c))return;const term=c.base||c.term;
  const now=Date.now(),w={id:uid(),term,ipa:c.ipa,pos:c.pos,deck:canonDeck('Từ bài ngữ cảnh'),meaning:c.chosen.join('; '),translationPending:!c.chosen.length,otherMeanings:c.meanings.filter(m=>!c.chosen.includes(m)).slice(0,5).join('; '),synonyms:'',antonyms:'',collocations:'',example:c.sent,mySentence:'',manualStatus:null,statusAt:0,images:[],addSrc:'single',createdAt:now,updatedAt:now,schedule:null,dictionarySources:[],dictionarySourceLinks:null};
  const prev=state.words;state.words=[...words(),w];try{await saveState()}catch(e){state.words=prev;return}
