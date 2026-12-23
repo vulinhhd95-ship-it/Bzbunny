@@ -1,3 +1,6 @@
+3.0.0-alpha.87
+- Hoạt cảnh sút bóng: khi trả lời đúng, rùa giữ nguyên cỡ và bay người ra trước cầu môn, không còn bị thu nhỏ lọt vào trong. Bóng bay qua sau lưng rùa vào góc lưới.
+
 3.0.0-alpha.86
 - Kho từ: từ loại quy về một kiểu tên (Noun, Verb, Adjective, Adverb, Phrase, Phrasal verb, Idiom, Preposition...). Từ cũ tự đổi, từ mới thêm từ mọi nguồn cũng theo kiểu này. Sửa lỗi trạng từ tra từ điển bị ghi nhầm thành Verb.
 - Đọc báo và hộp Lưu từ: chọn các từ cạnh nhau thì có 2 lựa chọn "Cả cụm" hoặc "Từng từ". Cụm từ không có trong từ điển được tra nghĩa bằng Google Dịch.
