@@ -1,3 +1,7 @@
+3.0.0-alpha.90
+- Kiểu ôn: khi bật "Tự động thay đổi dạng bài", các ô dạng bài mờ đi, không ô nào sáng. Bấm một ô thì tắt tự động và học cố định dạng đó.
+- Ghi rõ chế độ tự động đổi ngẫu nhiên giữa Flashcard và Trắc nghiệm. Câu đầu tiên cũng theo chế độ này; trước đây câu đầu theo ô đang sáng, và nếu ô đó là Ghép cặp thì cả phiên chỉ có ghép cặp.
+
 3.0.0-alpha.89
 - Carrot và lộ trình dùng chung một con số: mỗi từ từ cấp 3 trở lên là 1 carrot. Bỏ cách cộng trừ carrot cũ.
 - Quên từ khi ôn: cấp và carrot giữ nguyên, từ được ôn lại sớm. Xóa, đặt lại hoặc hạ từ xuống dưới cấp 3 thì carrot và lộ trình cùng giảm.
