@@ -1024,7 +1024,7 @@ body[data-theme="midnight"] .bz-drop{background:#2a2140;border-color:#5a3a49}
 .bzn-text .share-word.known.st-mastered{background:#e6f6ee}
 .bzn-hint{color:var(--muted)}
 /* giỏ từ: chip thu gọn, chỉ từ vừa thêm nằm bên ngoài, từ cũ nằm trong giỏ */
-.bzn-cart{position:sticky;top:12px;display:flex;flex-direction:column;gap:12px;max-height:calc(100vh - 110px);overflow:auto;padding:2px 4px 22px}
+.bzn-cart{position:sticky;top:82px;display:flex;flex-direction:column;gap:12px;max-height:calc(100vh - 92px);overflow:auto;padding:2px 4px 22px}
 .bk-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .bk-chip{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:8px 16px;border-radius:999px;border:1.5px solid #f3cfe0;background:#fff;color:var(--ink);font:inherit;font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 6px 16px rgba(120,80,110,.12)}
 .bk-chip i{font-style:normal;min-width:24px;height:24px;padding:0 7px;border-radius:999px;background:#d8558f;color:#fff;font-size:13px;display:inline-grid;place-items:center}
@@ -1058,7 +1058,18 @@ body[data-theme="midnight"] .bk-chip,body[data-theme="midnight"] .bk-in,body[dat
 body[data-theme="midnight"] .bk-row .t{color:#dbe7f5}
 .bzn-done{width:100%}
 .bzn-lem{font-size:13px;color:var(--muted);font-weight:600}
-@media (max-width:899px){
+@media (min-width:641px) and (max-width:899px){
+ .bzn-rd{grid-template-columns:minmax(0,1fr) 232px;gap:10px}
+ .bzn-paper{padding:16px 14px}.bzn-paper h2{font-size:21px}.bzn-text{font-size:17px}.bzn-tl{display:none}
+ .bk-bar{gap:8px}.bk-now .sh-card{padding:12px 12px 6px}.bk-now .sh-card-top{padding-right:40px;gap:6px}.bk-now .sh-ic.x{right:8px;top:8px}
+ .bk-now .sh-term{overflow-wrap:anywhere;font-size:19px}.bk-now .sh-ex{display:none}.bk-in{padding:10px}
+ .bk-row .t{flex-direction:column;gap:0;align-items:flex-start;padding:6px 8px}.bk-row .t span{max-width:100%;flex:none}
+ .bk-bar{flex-wrap:nowrap}.bk-chip{padding:8px 10px;gap:5px;font-size:14px;white-space:nowrap}.bk-bar .btn{flex:1;min-width:0;padding:8px 6px;font-size:13px;white-space:nowrap}
+ .bk-foot{flex-wrap:wrap;gap:0 8px}.bk-in .sh-deck{display:block}.bk-in .sh-deck input{margin-top:4px}
+ .bk-now .sh-split{flex-wrap:wrap}.bk-in .sh-deck{flex-wrap:wrap}.bk-in .sh-deck input{width:100%;min-width:0;box-sizing:border-box}
+ .bzn-art h3{font-size:16px}.bzn-thumb{width:112px}
+}
+@media (max-width:640px){
  .bzn-rd{grid-template-columns:minmax(0,1fr)}
  .bzn-paper{padding:18px 18px;margin-bottom:250px}
  .bzn-paper h2{font-size:22px}
@@ -3413,7 +3424,7 @@ function bznPaint(){
  ${n?`<div class="sh-actions"><button type="button" class="btn" onclick="shareClear()">Bỏ hết</button><button type="button" class="btn primary" onclick="shareSaveAll()">Lưu tất cả (${n} từ)</button></div>`:''}</div>`:''}`;
  bznCartPos();const f=document.getElementById('shMeaningInput');if(f)f.focus();
 }
-function bznCartPos(){const c=document.getElementById('bznCart'),m=document.querySelector('main.main');if(!c)return;if(window.matchMedia&&window.matchMedia('(max-width: 899px)').matches&&m){const r=m.getBoundingClientRect();c.style.left=Math.max(0,r.left)+'px';c.style.right=Math.max(0,window.innerWidth-r.right)+'px';const sb=document.querySelector('.sidebar')?.getBoundingClientRect(),low=sb&&sb.top>window.innerHeight/2&&sb.width>window.innerWidth*.6;c.style.bottom=low?Math.max(0,window.innerHeight-sb.top)+'px':''}else{c.style.left='';c.style.right='';c.style.bottom=''}}
+function bznCartPos(){const c=document.getElementById('bznCart'),m=document.querySelector('main.main');if(!c)return;if(window.matchMedia&&window.matchMedia('(max-width: 640px)').matches&&m){const r=m.getBoundingClientRect();c.style.left=Math.max(0,r.left)+'px';c.style.right=Math.max(0,window.innerWidth-r.right)+'px';const sb=document.querySelector('.sidebar')?.getBoundingClientRect(),low=sb&&sb.top>window.innerHeight/2&&sb.width>window.innerWidth*.6;c.style.bottom=low?Math.max(0,window.innerHeight-sb.top)+'px':''}else{c.style.left='';c.style.right='';c.style.bottom=''}}
 window.addEventListener('resize',()=>{if(currentPage==='news')bznCartPos()});
 function bznCartToggle(){bzN.cartOpen=!bzN.cartOpen;bznPaint()}
 // cất từ đang hiện vào giỏ / lấy một từ trong giỏ ra đặt lên trên cùng
