@@ -8,6 +8,7 @@
 - Tổng quan: từ gợi ý hiện cấp hiện tại; từ đã học thì vào ôn (đúng thì lên cấp 2) thay vì học lại từ đầu. Từ từng trả lời đúng mà còn ghi cấp 0-1 được đưa về cấp 2.
 - Bài ngữ cảnh có hoạt cảnh Bunny bắn cung và sút bóng (file bz-game.js), luân phiên mỗi câu; tắt âm thanh trong Cài đặt thì hoạt cảnh cũng im.
 - Bài cấp 3: chọn đáp án xong Bunny bắn/sút trước, chạm đích mới phát tiếng và hiện đúng/sai, bản dịch. Đáp án rộng bằng khung hoạt cảnh, chữ to hơn.
+- Chữ trong hoạt cảnh dùng Quicksand đậm nghiêng.
 - Bài cấp 3: nút Tiếp tục nằm giữa; ô nghĩa của từ bấm trong câu nổi trên phần đáp án, không làm khung bài dài ra, chạm ra ngoài để đóng.
 - Bài cấp 3 trên màn ngang: khung hoạt cảnh thấp hơn (138px, màn dọc 200px), nút Tiếp tục luôn ở đáy, không cần cuộn.
 
