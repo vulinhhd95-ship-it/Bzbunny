@@ -1,3 +1,8 @@
+3.0.0-alpha.91
+- Đổi tài khoản trên cùng một máy: mỗi tài khoản có kho từ, tiến độ và khóa API riêng. Kho của người trước được cất lại trên máy (kể cả phần chưa đồng bộ) và mở lại khi họ đăng nhập.
+- Nhập file sao lưu và tải dữ liệu Cloud: lọc mã độc trong mã số từ, ảnh và màu trước khi dùng.
+- Sửa nút nghe không chạy với từ có dấu nháy đơn (ví dụ don't).
+
 3.0.0-alpha.90
 - Kiểu ôn: khi bật "Tự động thay đổi dạng bài", các ô dạng bài mờ đi, không ô nào sáng. Bấm một ô thì tắt tự động và học cố định dạng đó.
 - Ghi rõ chế độ tự động đổi ngẫu nhiên giữa Flashcard và Trắc nghiệm. Câu đầu tiên cũng theo chế độ này; trước đây câu đầu theo ô đang sáng, và nếu ô đó là Ghép cặp thì cả phiên chỉ có ghép cặp.
