@@ -5554,7 +5554,9 @@ body.bz-spop #bzSpopX{top:calc(var(--spop-top,max(14px,3vh)) + 10px)}
  // tablet: giữ cửa sổ học ở giữa màn hình theo chiều dọc
  const area=()=>document.getElementById('studyArea');
  const sync=()=>{const a=area();if(!a||!document.body.classList.contains('bz-spop'))return;
-  const vh=window.innerHeight,h=a.offsetHeight,m=Math.max(14,vh*.03);
+  const vh=window.innerHeight,m=Math.max(14,vh*.03);let h=a.offsetHeight;
+  // bài cấp 3 có hoạt cảnh: chừa sẵn chỗ cho phần hiện sau khi trả lời để khung không nhảy lên giữa chừng
+  if(a.querySelector('#bzGameStage')){const top=parseFloat(document.body.style.getPropertyValue('--spop-top'));if(!a.querySelector('.bz-svi'))h+=170;else if(top>0&&top+h<=vh-m+1)return}
   document.body.style.setProperty('--spop-top',Math.max(m,Math.round((vh-h)/2))+'px')};
  let ro=null,seen=null;const watch=()=>{const a=area();if(!a||a===seen||!('ResizeObserver' in window))return;if(!ro)ro=new ResizeObserver(sync);if(seen)ro.unobserve(seen);ro.observe(a);seen=a};
  const kick=()=>{watch();sync()};
@@ -5635,6 +5637,12 @@ button.bzn-trb,html body .study-group .sg-cfg,.bz-cfg-h button{min-height:0!impo
 /* nền tối: chữ trong ô nghĩa và từ đang chọn vẫn đọc rõ */
 body[data-theme="midnight"] .bz-cw:hover,body[data-theme="midnight"] .bz-cw.on{background:#4a3350}
 body[data-theme="midnight"] #bzSwBox .sh-card{color:#173e54}body[data-theme="midnight"] #bzSwBox .sh-term{color:#d8558f!important}body[data-theme="midnight"] #bzSwBox :is(.sh-ipa,.sh-load){color:#5b6b7c}
+/* đáp án cấp 3: rộng bằng khung hoạt cảnh, chữ to hơn; lúc chờ kết quả chỉ tô màu trung tính */
+#studyArea .bz-cloze .option-list{width:100%;max-width:640px;gap:10px}#studyArea .bz-pr .bz-pr-opts{width:100%;max-width:640px;margin-left:auto;margin-right:auto}
+#studyArea .bz-cloze .option,#studyArea .bz-pr .bz-pr-opts button{font-size:18.5px;font-weight:600;min-height:52px;padding:11px 14px;border-radius:14px}
+@media(orientation:landscape){#studyArea .bz-cloze:has(#bzGameStage) .option-list,#studyArea .bz-pr:has(#bzGameStage) .bz-pr-opts{max-width:442px}#studyArea .bz-cloze .option,#studyArea .bz-pr .bz-pr-opts button{min-height:46px;padding:8px 14px}}
+#studyArea .flashcard .bz-pick{background:#e3f0ff!important;border-color:#5b9bd5!important;color:#173e54!important;opacity:1!important}
+#studyArea .flashcard .bz-rest{opacity:1!important;color:#8d95a3!important}
 /* từ gợi ý ở Tổng quan: nhãn cấp */
 .dw-lv{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 12px;background:#e3f0ff;color:#1f6fc5}.dw-lv.new{background:#dcf4e7;color:#2f8a5c}.dw-lv.weak{background:#ffe4e4;color:#c24848}.dw-lv.hi{background:#fcf1d3;color:#8a6a1c}
 body[data-theme="midnight"] .sh-split,body[data-theme="midnight"] .bzn-vi{background:#202d40;color:#dbe7f5}
@@ -5877,10 +5885,11 @@ async function bzSwAdd(){const c=bzSw;if(!c||c.state==='loading'||bzSwKho(c))ret
  toast('Đã thêm “'+term+'” vào kho.');bzSwDraw();setTimeout(()=>{try{bzFillCollocations(w.id)}catch(e){}},600)}
 (function(){
  // chỗ gắn hình động: chỉ hiện khi có window.BzGame (mount, play)
- let stage=null,played='';
+ let stage=null,played='',waiting=null,quiet=false;
  const game=(host,key,ok)=>{const G=window.BzGame;if(!G||typeof G.mount!=='function'||!host)return;try{
   let slot=host.querySelector('#bzGameSlot');if(!slot){slot=document.createElement('div');slot.id='bzGameSlot';host.insertBefore(slot,host.querySelector('.bz-q'))}
   const first=!stage;if(first){stage=document.createElement('div');stage.id='bzGameStage'}slot.appendChild(stage);if(first)G.mount(stage);
+  if(waiting&&waiting.card!==host){clearTimeout(waiting.t);waiting=null}
   if(ok===null){if(played!==key+'?'){played=key+'?';if(G.reset)G.reset()}}else if(played!==key+'!'){played=key+'!';G.muted=state.settings?.sound===false;G.play(ok)}}catch(e){console.warn('BzGame',e)}};
  const fill=(q,w)=>{if(q&&w)q.innerHTML=bzSwSentence(w)};
  const after=()=>{const area=document.getElementById('studyArea');if(!area)return;
@@ -5891,6 +5900,20 @@ async function bzSwAdd(){const c=bzSw;if(!c||c.state==='loading'||bzSwKho(c))ret
   if(done){fill(q,w);q.insertAdjacentHTML('afterend',bzCtxAnswer(w))}
   else{bzEnsureSvi(w);const nx=pr?bzPr.queue[bzPr.i+1]:study.queue[study.index+1];if(nx&&bzClaudeKey())Promise.resolve(bzSviBusy[w.id+'|'+bzFilled(w)]).then(()=>bzEnsureSvi(nx))}
   game(area.querySelector('.flashcard'),w.id+'|'+(pr?bzPr.i:study.index),done?String((opts||[])[sel]||'').toLowerCase()===w.term.toLowerCase():null)};
+ // chọn đáp án → Bunny bắn/sút → chạm đích mới báo đúng/sai (màu, tiếng, bản dịch, chấm điểm)
+ const cur=pr=>{const w=pr?(bzPr&&bzPr.queue[bzPr.i]):currentWord();return w?{w,key:w.id+'|'+(pr?bzPr.i:study.index),opts:(pr?bzPr.opts:study.options)||[]}:null};
+ const hold=(name,pr,sel)=>{const o=window[name];if(typeof o==='function')window[name]=function(i){
+  const G=window.BzGame,c=cur(pr),card=stage&&stage.closest('#studyArea .flashcard');
+  if(waiting&&waiting.card===card&&card)return;
+  if(!G||!card||!c||G.play.length<2)return o.apply(this,arguments);
+  const ok=String(c.opts[i]||'').toLowerCase()===c.w.term.toLowerCase(),my=waiting={card,t:0};
+  card.querySelectorAll(sel).forEach((b,j)=>{b.disabled=true;b.classList.add(j===i?'bz-pick':'bz-rest')});
+  const done=()=>{if(waiting!==my)return;waiting=null;clearTimeout(my.t);if(!card.isConnected||cur(pr)?.key!==c.key)return;quiet=ok;try{o(i)}finally{quiet=false}};
+  my.t=setTimeout(done,2600); // phòng khi hoạt cảnh bị dừng giữa chừng
+  played=c.key+'!';G.muted=state.settings?.sound===false;G.play(ok,done)}};
+ hold('bzChooseCloze',false,'.option');hold('bzPrChoose',true,'.bz-pr-opts button');
+ // câu đúng đã có tiếng trúng đích của hoạt cảnh, không phát chồng tiếng "đúng" chung
+ const se=window.soundEffect;if(typeof se==='function')window.soundEffect=function(k){if(quiet&&k==='correct'){lastSoundEffectAt=Date.now();return}return se.apply(this,arguments)};
  ['drawStudyCard','bzDrawPractice'].forEach(n=>{const o=window[n];if(typeof o==='function')window[n]=function(){const r=o.apply(this,arguments);try{after()}catch(e){console.warn('a86 ngữ cảnh',e)}return r}});
 })();
 

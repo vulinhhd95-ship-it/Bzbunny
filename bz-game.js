@@ -31,7 +31,7 @@
     brown: "#704638", wood: "#C98542", grass: "#8FCB9F"
   };
   let host = null, svg = null, mounted = false, styleNode = null;
-  let scene = "archery", sceneIndex = 0, streak = 0;
+  let scene = "archery", sceneIndex = 0, streak = 0, hot = false;
   let compact = false, viewW = 640, active = false, raf = 0, startTime = 0;
   let reduced = false, played = false, hasPlayed = false, currentResult = null;
   let audioArchery = null, audioSoccer = null, observer = null;
@@ -399,7 +399,6 @@
     for (let i=0;i<7;i++) trailNodes.push(star(fx, 0, 0, 5.2 + (i%2)*1.5));
   }
   function moveTrail(x, y, p) {
-    if (streak < 3) return;
     if (!trailNodes.length) makeTrail();
     trailNodes.forEach((n,i) => {
       const xx = x - i*(compact?9:15), yy = y + (i%2 ? 4 : -4) + i*1.2;
@@ -488,6 +487,17 @@
         `translate(${x} ${y - bounce}) rotate(${item.spin * t}) scale(${item.size * scaleIn})`);
       item.node.setAttribute("opacity", String(q < .06 ? q / .06 : 1));
     });
+  }
+  // Động tác chạy đà và sút, dùng chung cho cả câu đúng lẫn câu sai.
+  function kickPose(p) {
+    const lunge = compact ? 10 : 18;
+    if (p < .18) { const run = ease(p/.18); setBunnyPose(lunge*.2*run, -Math.sin(p/.18*Math.PI)*4, -5*run, 1.03, .97); }
+    else if (p < .31) { const kick = ease((p-.18)/.13); setBunnyPose(lunge*kick, -3-5*kick, -8-7*kick, 1.05, .95); }
+    else if (p < .48) { const follow = 1-ease((p-.31)/.17); setBunnyPose(lunge*follow, 3*follow, 8*follow, .98, 1.03); }
+    if (p >= .29 && p < .5) {
+      addKickBurst(compact ? 152 : 239, 151);
+      const m = $("bzg-kick-burst"); if (m) m.setAttribute("opacity",String(clamp(1-(p-.29)*4,0,1)));
+    }
   }
   function addKickBurst(x, y) {
     if ($("bzg-kick-burst")) return;
@@ -580,19 +590,24 @@
     else addSpeech();
   }
 
-  function play(correct) {
+  // onHit: app gọi play(kết quả, hàm). Hàm chạy đúng lúc tên/bóng chạm đích,
+  // để app chỉ hiện đúng/sai từ thời điểm đó.
+  function play(correct, onHit) {
+    let hitSent = false;
+    const hit = () => { if (hitSent) return; hitSent = true; if (typeof onHit === "function") { try { onHit(); } catch (e) { console.warn("BzGame onHit", e); } } };
     if (!host || !svg) return;
     ensureAttached();
     if (!host.isConnected || hasPlayed || active) return;
     hasPlayed = true;
     currentResult = !!correct;
     played = false;
+    hot = streak >= 2; // vệt sao khi đang có chuỗi, không cho biết trước kết quả
     streak = correct ? streak + 1 : 0;
     clearEffects();
-    if (reduced) { drawReducedResult(!!correct); return; }
+    if (reduced) { drawReducedResult(!!correct); hit(); return; }
     startTime = performance.now(); active = true;
     const duration = 1880;
-    let hitDone = false, confettiDone = false, carrotDone = false, speechDone = false, streakStarted = false, carrotStart = null;
+    let hitDone = false, confettiDone = false, carrotDone = false, speechDone = false, streakStart = null, carrotStart = null, trailOff = false;
     const ax = $("bzg-arrow");
     const bx = $("bzg-ball-motion");
     const bunny = $("bzg-bunny-wrap");
@@ -601,9 +616,13 @@
       if (!active) return;
       if (!host.isConnected || document.hidden) { stopLoop(); return; }
       const p = clamp((now-startTime)/duration,0,1);
-      if (streak >= 3) {
-        if (!streakStarted && p > .055) { addStreak(); streakStarted = true; }
-        updateStreak(clamp((p-.055)/.52,0,1));
+      // Trước lúc chạm đích không hiện gì cho biết đúng hay sai.
+      const landed = p >= (correct ? .79 : scene === "archery" ? .68 : .66);
+      if (landed && hot && !trailOff) { trailNodes.forEach(n => n.remove()); trailNodes = []; trailOff = true; }
+      if (landed) { const k = $("bzg-kick-burst"); if (k) k.remove(); }
+      if (landed && streak >= 3) {
+        if (streakStart === null) { addStreak(); streakStart = now; }
+        updateStreak(clamp((now-streakStart)/980,0,1));
       }
       // Clouds drift only during the short interaction, never as an idle background loop.
       const ca = $("bzg-cloud-a"), cb = $("bzg-cloud-b");
@@ -624,7 +643,7 @@
           const y = startY + (endY-startY)*e - 4*arc*e*(1-e);
           const angle = Math.atan(((endY-startY)-4*arc*(1-2*e))/(hitX-startX))*180/Math.PI;
           ax.setAttribute("transform",`translate(${x} ${y}) rotate(${angle})`);
-          if (streak >= 3 && p > .27 && p < .78) moveTrail(x+30,y,p);
+          if (hot && p > .27 && p < .78) moveTrail(x+30,y,p);
           if (p >= .79) {
             const target = $("bzg-target"), burst = $("bzg-hit-burst");
             const cx = target ? Number(target.dataset.centerX) : (compact ? 282 : 565);
@@ -639,7 +658,7 @@
             makeConfetti(Number(target.dataset.centerX), Number(target.dataset.centerY));
             addStreak(); confettiDone = true;
           }
-          if (p > .68 && !carrotDone) { addCarrot(compact?207:420,compact?137:132); carrotDone = true; carrotStart = p; }
+          if (landed && !carrotDone) { addCarrot(compact?207:420,compact?137:132); carrotDone = true; carrotStart = now; }
         } else {
           const q = clamp((p-.2)/.48,0,1), e = ease(q);
           setBowPull(p < .2 ? ease(p/.2) : 0);
@@ -647,6 +666,8 @@
           const y = startY + 57*q*q - 9*Math.sin(Math.PI*q);
           const angle = 4 + 47*q;
           ax.setAttribute("transform",`translate(${x} ${y}) rotate(${angle})`);
+          if (p < .22) setBunnyPose(0,Math.sin(p/.22*Math.PI)*2,p<.2?-2*ease(p/.2):0,1.01,.99);
+          if (hot && p > .27 && !landed) moveTrail(x+30,y,p);
           if (p > .68) setBunnyMood("sad");
           if (p > .72) setBunnyPose(2,2,5,1.01,.99);
           if (p > .76 && !speechDone) { addSpeech(); speechDone = true; }
@@ -688,20 +709,22 @@
             // The dive artwork is mirrored so the turtle lunges toward the incoming ball.
             turtle.setAttribute("transform",`translate(${2*tx+tw} 0) scale(-1 1) rotate(-10 ${tx+tw/2} ${ty+th/2})`);
           }
-          if (streak >= 3 && p > .3 && p < .78) moveTrail(x+8,y,p);
+          if (hot && p > .3 && p < .78) moveTrail(x+8,y,p);
           if (p >= .79) {
             const goal = $("bzg-goal");
             if (goal) goal.setAttribute("transform",`translate(${Math.sin(p*180)*2.4} 0) rotate(${Math.sin(p*160)*.7} ${Number(goal.dataset.centerX)} ${Number(goal.dataset.centerY)})`);
             if (!hitDone) { playSound(); hitDone = true; }
           }
           if (p > .83 && !confettiDone) { makeConfetti(goalX,goalY); addStreak(); confettiDone = true; }
-          if (p > .68 && !carrotDone) { addCarrot(compact?226:462,compact?132:128); carrotDone = true; carrotStart = p; }
+          if (landed && !carrotDone) { addCarrot(compact?226:462,compact?132:128); carrotDone = true; carrotStart = now; }
         } else {
           const q = clamp((p-.2)/.48,0,1), e = ease(q);
           const keeperX = Number(bx.dataset.keeperX), keeperY = Number(bx.dataset.keeperY);
           const x = startX + (keeperX-startX)*e;
           const y = startY - 18*Math.sin(Math.PI*q) - 8*q;
           bx.setAttribute("transform",`translate(${x} ${y}) rotate(${250*q})`);
+          kickPose(p);
+          if (hot && p > .3 && !landed) moveTrail(x+8,y,p);
           if (p > .62) {
             setTurtleCatchPose();
             bx.setAttribute("opacity", p > .68 ? "0" : String(1-(p-.62)/.06));
@@ -712,9 +735,11 @@
       }
       updateConfetti(Math.max(0,(p-(scene==="archery"?.85:.84))*duration/1000));
       if (carrotStart !== null) {
-        updateCarrotBurst(clamp((p - carrotStart) / Math.max(.001, 1 - carrotStart), 0, 1));
+        updateCarrotBurst(clamp((now - carrotStart) / 600, 0, 1));
       }
-      if (p < 1) raf = requestAnimationFrame(tick);
+      if (landed) hit();
+      if (!active) return;
+      if (p < 1 || (carrotStart !== null && now - carrotStart < 600) || (streakStart !== null && now - streakStart < 980)) raf = requestAnimationFrame(tick);
       else { if (streak >= 3) updateStreak(1); finish(!!correct); }
     };
     raf = requestAnimationFrame(tick);
