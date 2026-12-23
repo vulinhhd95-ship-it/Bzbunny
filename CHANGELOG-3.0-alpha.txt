@@ -1,3 +1,9 @@
+3.0.0-alpha.89
+- Carrot và lộ trình dùng chung một con số: mỗi từ từ cấp 3 trở lên là 1 carrot. Bỏ cách cộng trừ carrot cũ.
+- Quên từ khi ôn: cấp và carrot giữ nguyên, từ được ôn lại sớm. Xóa, đặt lại hoặc hạ từ xuống dưới cấp 3 thì carrot và lộ trình cùng giảm.
+- Lộ trình: ô "Carrot 30 ngày" đếm số từ lên cấp 3 trong 30 ngày; ô "Carrot chín / đang lớn" là từ cấp 4-5 / từ cấp 3.
+- Sửa câu chữ ở Tổng quan, Học, Lộ trình, Kho từ cho khớp cách đếm mới. Dữ liệu carrot cũ vẫn được giữ trong máy, không xóa.
+
 3.0.0-alpha.88
 - Đọc báo: giỏ từ thu gọn thành một chip. Chỉ từ vừa thêm hiện bên cạnh; thêm từ mới thì từ cũ tự nằm vào giỏ. Bấm chip để xem các từ trong giỏ, bấm một từ để lấy ra xem lại.
 - Nút "Đọc xong bài này" chuyển xuống cuối bài báo.
