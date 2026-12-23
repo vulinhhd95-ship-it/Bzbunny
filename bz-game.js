@@ -270,10 +270,12 @@
     const ballX = compact ? 145 : 219, ballY = compact ? 156 : 157;
     addBall(p, ballX, ballY, compact ? 32 : 42, compact ? 36 : 46);
     const ball = $("bzg-ball-motion");
+    // Thứ tự lớp: khung thành ở sau cùng, rồi bóng, rồi rùa.
+    p.insertBefore(ball, turtle);
     ball.dataset.startX = String(ballX); ball.dataset.startY = String(ballY);
     // Land within the net opening with a margin from the posts and crossbar.
-    ball.dataset.goalX = String(compact ? 267 : 558);
-    ball.dataset.goalY = String(compact ? 93 : 97);
+    ball.dataset.goalX = String(compact ? 268 : 561);
+    ball.dataset.goalY = String(compact ? 87 : 76);
     ball.dataset.keeperX = String(compact ? 237 : 520);
     ball.dataset.keeperY = String(compact ? 137 : 140);
     turtle.dataset.x = String(tx); turtle.dataset.y = String(ty);
@@ -304,6 +306,23 @@
     turtle.setAttribute("width", w);
     turtle.setAttribute("height", h);
     turtle.removeAttribute("transform");
+  }
+  // Rùa bay người khi bóng vào lưới. Cỡ hình được tính để đầu rùa to bằng lúc đứng chờ,
+  // rùa ở phía trước khung thành và che một phần cột bên trái.
+  function setTurtleDivePose(progress) {
+    const turtle = $("bzg-turtle-art");
+    if (!turtle) return;
+    const d = ease(progress);
+    setHref(turtle, IMG.turtleDive);
+    const w = compact ? 115 : 138, h = compact ? 86 : 103;
+    const fromX = compact ? 190 : 486, toX = compact ? 143 : 398;
+    const ground = compact ? 170 : 184;
+    const x = fromX + (toX - fromX) * d;
+    const y = ground - h - Math.sin(Math.PI * d) * (compact ? 9 : 14);
+    turtle.setAttribute("x", x); turtle.setAttribute("y", y);
+    turtle.setAttribute("width", w); turtle.setAttribute("height", h);
+    // Hình gốc nhìn sang phải nên lật lại để rùa với tay về phía bóng bay tới.
+    turtle.setAttribute("transform", `translate(${2*x+w} 0) scale(-1 1) rotate(${-8*Math.sin(Math.PI*d)} ${x+w/2} ${y+h/2})`);
   }
   function setBunnyPose(x, y, rotate, scaleX, scaleY) {
     const g = $("bzg-bunny-wrap");
@@ -572,14 +591,7 @@
         ball.setAttribute("transform",`translate(${Number(ball.dataset.goalX)} ${Number(ball.dataset.goalY)}) rotate(300)`);
         const turtle = $("bzg-turtle-art");
         if (turtle) {
-          setHref(turtle, IMG.turtleDive);
-          const tx = compact ? 188 : 471, ty = compact ? 91 : 99;
-          const tw = compact ? 76 : 92, th = compact ? 57 : 70;
-          turtle.setAttribute("x", tx);
-          turtle.setAttribute("y", ty);
-          turtle.setAttribute("width", tw);
-          turtle.setAttribute("height", th);
-          turtle.setAttribute("transform", `translate(${2*tx+tw} 0) scale(-1 1) rotate(-10 ${tx+tw/2} ${ty+th/2})`);
+          setTurtleDivePose(1);
         }
       }
       if (!correct) {
@@ -596,7 +608,7 @@
       } else {
         const ball = $("bzg-ball-motion");
         makeConfetti(Number(ball.dataset.goalX), Number(ball.dataset.goalY));
-        addCarrot(compact ? 226 : 462, compact ? 132 : 128);
+        addCarrot(compact ? 126 : 318, compact ? 137 : 134);
       }
       updateCarrotBurst(1); addStreak(); updateStreak(1);
     }
@@ -712,16 +724,7 @@
             const kickMark = $("bzg-kick-burst"); if (kickMark) kickMark.setAttribute("opacity",String(clamp(1-(p-.29)*4,0,1)));
           }
           const turtle = $("bzg-turtle-art");
-          if (p > .57 && turtle) {
-            setHref(turtle,IMG.turtleDive);
-            const tx = compact ? 196 - e*8 : 486 - e*15;
-            const ty = compact ? 92 - e*7 : 99 - e*8;
-            const tw = compact ? 76 : 92, th = compact ? 57 : 70;
-            turtle.setAttribute("x",tx); turtle.setAttribute("y",ty);
-            turtle.setAttribute("width",tw); turtle.setAttribute("height",th);
-            // The dive artwork is mirrored so the turtle lunges toward the incoming ball.
-            turtle.setAttribute("transform",`translate(${2*tx+tw} 0) scale(-1 1) rotate(-10 ${tx+tw/2} ${ty+th/2})`);
-          }
+          if (p > .5 && turtle) setTurtleDivePose((p-.5)/.26);
           if (hot && p > .3 && p < .78) moveTrail(x+8,y,p);
           if (p >= .79) {
             const goal = $("bzg-goal");
@@ -729,7 +732,7 @@
             if (!hitDone) { playSound(); hitDone = true; }
           }
           if (p > .83 && !confettiDone) { makeConfetti(goalX,goalY); addStreak(); confettiDone = true; }
-          if (landed && !carrotDone) { addCarrot(compact?226:462,compact?132:128); carrotDone = true; carrotStart = now; }
+          if (landed && !carrotDone) { addCarrot(compact?126:318,compact?137:134); carrotDone = true; carrotStart = now; }
         } else {
           const q = clamp((p-.2)/.48,0,1), e = ease(q);
           const keeperX = Number(bx.dataset.keeperX), keeperY = Number(bx.dataset.keeperY);
