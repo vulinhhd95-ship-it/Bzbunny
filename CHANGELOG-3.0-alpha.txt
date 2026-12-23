@@ -1,3 +1,7 @@
+3.0.0-alpha.88
+- Đọc báo: giỏ từ thu gọn thành một chip. Chỉ từ vừa thêm hiện bên cạnh; thêm từ mới thì từ cũ tự nằm vào giỏ. Bấm chip để xem các từ trong giỏ, bấm một từ để lấy ra xem lại.
+- Nút "Đọc xong bài này" chuyển xuống cuối bài báo.
+
 3.0.0-alpha.87
 - Hoạt cảnh sút bóng: khi trả lời đúng, rùa giữ nguyên cỡ và bay người ra trước cầu môn, không còn bị thu nhỏ lọt vào trong. Bóng bay qua sau lưng rùa vào góc lưới.
 
