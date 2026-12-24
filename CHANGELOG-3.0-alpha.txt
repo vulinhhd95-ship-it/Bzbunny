@@ -1,3 +1,7 @@
+3.0.0-alpha.96
+- Đọc báo: bấm được lại các chủ đề khác (Đời sống, Thể thao, Đã lưu...). Lỗi có từ alpha.88: nút chọn chủ đề và nút xem từ trong giỏ bị trùng tên nên bấm chủ đề không có gì xảy ra.
+- Đọc báo: bỏ chủ đề đang xem khỏi thanh thì danh sách bài chuyển theo chủ đề còn lại, không giữ bài của chủ đề cũ.
+
 3.0.0-alpha.94
 - Bunny Writing: chấm điểm xong có nút "Xem bài mẫu". Bunny sửa lại từ chính bài đã nộp, giữ ý của người viết và dùng đủ các từ cần dùng của bài, không thay bằng từ khác.
 - Bài mẫu đặt cạnh bài đã nộp (điện thoại thì xếp trên dưới), tô màu các từ cần dùng và ghi Bunny đã sửa gì. Thiếu từ nào thì tự soạn lại một lần, vẫn thiếu thì báo rõ.
