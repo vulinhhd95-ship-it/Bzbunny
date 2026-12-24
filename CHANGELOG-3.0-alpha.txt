@@ -1,3 +1,8 @@
+3.0.0-alpha.94
+- Bunny Writing: chấm điểm xong có nút "Xem bài mẫu". Bunny sửa lại từ chính bài đã nộp, giữ ý của người viết và dùng đủ các từ cần dùng của bài, không thay bằng từ khác.
+- Bài mẫu đặt cạnh bài đã nộp (điện thoại thì xếp trên dưới), tô màu các từ cần dùng và ghi Bunny đã sửa gì. Thiếu từ nào thì tự soạn lại một lần, vẫn thiếu thì báo rõ.
+- Bài mẫu được lưu theo bài và đồng bộ giữa các máy. Các bài đã chấm trước đây cũng xem được bài mẫu.
+
 3.0.0-alpha.92
 - Bunny Writing và Dùng từ hôm nay: nhận đúng từ có gạch nối. Từ chép từ báo hay web có thể mang dấu gạch nối khác với dấu trên bàn phím nên trước đây không được ✓, và khi chấm có thể bị ghi "chưa dùng".
 - Từ có gạch nối được nhận cả khi viết rời (biological age) hoặc số nhiều (biological-ages).
