@@ -1,3 +1,7 @@
+3.0.0-alpha.96
+- Đọc báo: bấm được lại các chủ đề khác (Đời sống, Thể thao, Đã lưu...). Lỗi có từ alpha.88: nút chọn chủ đề và nút xem từ trong giỏ bị trùng tên nên bấm chủ đề không có gì xảy ra.
+- Đọc báo: bỏ chủ đề đang xem khỏi thanh thì danh sách bài chuyển theo chủ đề còn lại, không giữ bài của chủ đề cũ.
+
 3.0.0-alpha.95
 - Kho từ: nút "Tạo câu" và "Tạo câu bằng Bunny" chuyển từ Claude sang Gemini, dùng mã Gemini đã lưu trong Nâng cao, không tốn tiền Claude nữa.
 - Câu tạo ra được kiểm tra có chứa đúng từ và dài 3–12 từ; chưa đạt hoặc hết lượt miễn phí thì tự thử thêm một mẫu Gemini khác.
