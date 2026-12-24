@@ -1,3 +1,8 @@
+3.0.0-alpha.92
+- Bunny Writing và Dùng từ hôm nay: nhận đúng từ có gạch nối. Từ chép từ báo hay web có thể mang dấu gạch nối khác với dấu trên bàn phím nên trước đây không được ✓, và khi chấm có thể bị ghi "chưa dùng".
+- Từ có gạch nối được nhận cả khi viết rời (biological age) hoặc số nhiều (biological-ages).
+- Kho từ: dấu gạch nối lạ tự đổi về dấu thường, cấp và lịch ôn giữ nguyên. Đọc báo không còn tách đôi từ có dấu này.
+
 3.0.0-alpha.90
 - Kiểu ôn: khi bật "Tự động thay đổi dạng bài", các ô dạng bài mờ đi, không ô nào sáng. Bấm một ô thì tắt tự động và học cố định dạng đó.
 - Ghi rõ chế độ tự động đổi ngẫu nhiên giữa Flashcard và Trắc nghiệm. Câu đầu tiên cũng theo chế độ này; trước đây câu đầu theo ô đang sáng, và nếu ô đó là Ghép cặp thì cả phiên chỉ có ghép cặp.
