@@ -1,3 +1,8 @@
+3.0.0-alpha.95
+- Kho từ: nút "Tạo câu" và "Tạo câu bằng Bunny" chuyển từ Claude sang Gemini, dùng mã Gemini đã lưu trong Nâng cao, không tốn tiền Claude nữa.
+- Câu tạo ra được kiểm tra có chứa đúng từ và dài 3–12 từ; chưa đạt hoặc hết lượt miễn phí thì tự thử thêm một mẫu Gemini khác.
+- Writing, Dùng từ hôm nay, gợi ý cụm từ và bài tập ngữ cảnh vẫn dùng Claude như cũ.
+
 3.0.0-alpha.94
 - Bunny Writing: chấm điểm xong có nút "Xem bài mẫu". Bunny sửa lại từ chính bài đã nộp, giữ ý của người viết và dùng đủ các từ cần dùng của bài, không thay bằng từ khác.
 - Bài mẫu đặt cạnh bài đã nộp (điện thoại thì xếp trên dưới), tô màu các từ cần dùng và ghi Bunny đã sửa gì. Thiếu từ nào thì tự soạn lại một lần, vẫn thiếu thì báo rõ.
