@@ -1,3 +1,8 @@
+3.0.0-alpha.98
+- Kho từ: ô tìm kiếm kiêm luôn từ điển Anh ⇄ Việt. Gõ thì lọc kho như cũ; nhấn Enter, bấm "Tra từ" hoặc chọn một gợi ý thì nghĩa hiện trong cửa sổ nổi, lưu được từ vào kho.
+- Tra Việt → Anh: xem chi tiết một từ rồi bấm nút ← để quay lại danh sách từ gợi ý.
+- Bỏ mục "Tra từ điển" ở thanh bên. Ô tra nhanh ở Tổng quan giữ nguyên, kết quả mở trong Kho từ.
+
 3.0.0-alpha.96
 - Đọc báo: bấm được lại các chủ đề khác (Đời sống, Thể thao, Đã lưu...). Lỗi có từ alpha.88: nút chọn chủ đề và nút xem từ trong giỏ bị trùng tên nên bấm chủ đề không có gì xảy ra.
 - Đọc báo: bỏ chủ đề đang xem khỏi thanh thì danh sách bài chuyển theo chủ đề còn lại, không giữ bài của chủ đề cũ.
