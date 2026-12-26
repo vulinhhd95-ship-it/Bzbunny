@@ -1,3 +1,6 @@
+3.0.0-alpha.108
+- Library Nook: thay bằng ảnh mới của Linh cho máy tính, tablet dọc và điện thoại.
+
 3.0.0-alpha.107
 - Bunny pastel: ảnh nền mới (phòng của thỏ) cho máy tính, tablet dọc và điện thoại; màu chữ, nút, thẻ, thanh bên chỉnh theo ảnh.
 
