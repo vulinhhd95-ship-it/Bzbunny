@@ -1,3 +1,8 @@
+3.0.0-alpha.98
+- Kho từ: ô tìm kiếm kiêm luôn từ điển Anh ⇄ Việt. Gõ thì lọc kho như cũ; nhấn Enter, bấm "Tra từ" hoặc chọn một gợi ý thì nghĩa hiện trong cửa sổ nổi, lưu được từ vào kho.
+- Tra Việt → Anh: xem chi tiết một từ rồi bấm nút ← để quay lại danh sách từ gợi ý.
+- Bỏ mục "Tra từ điển" ở thanh bên. Ô tra nhanh ở Tổng quan giữ nguyên, kết quả mở trong Kho từ.
+
 3.0.0-alpha.97
 - Thẻ "Bài báo hôm nay": đoạn trích bài báo căn đều hai bên như kiểu Justified trong Word, từ dài cuối dòng được ngắt bằng gạch nối để khoảng cách chữ không quá thưa.
 
