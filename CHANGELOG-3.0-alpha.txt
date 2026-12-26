@@ -1,3 +1,6 @@
+3.0.0-alpha.103
+- Thẻ "Bài báo hôm nay": tiêu đề và dòng in đậm cũng căn đều hai bên như đoạn trích. Riêng tiêu đề trên điện thoại giữ căn trái vì cột quá hẹp, chữ sẽ bị thưa.
+
 3.0.0-alpha.102
 - Hoạt cảnh cấp 3: vẽ bù phần mai (và bóng dưới chân) của rùa thủ môn lúc đứng chờ, trước đây bị cắt mất một mẩu ở mép hình. Cỡ và chỗ đứng của rùa giữ nguyên.
 
