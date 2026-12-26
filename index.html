@@ -1151,7 +1151,7 @@ body[data-theme="midnight"] .study-options-new .segmented.auto-on button{backgro
 .sound-setting-actions{display:flex!important;align-items:center;gap:12px;flex-wrap:wrap}
 .bzn-go{background:var(--accent,#d8558f)!important;color:#fff!important;border-color:transparent!important}
 .bzn-tr{color:var(--ink)!important;font-weight:600}
-.bzn-ex{font:400 14.5px/1.65 Georgia,'Times New Roman',serif;color:#5f4d58;display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;overflow:hidden}
+.bzn-ex{font:400 14.5px/1.65 Georgia,'Times New Roman',serif;color:#5f4d58;display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;overflow:hidden;text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3}
 .bzn-ex:empty{display:none}
 @media (max-width:899px){.bzn-ex{-webkit-line-clamp:6;font-size:15px}}
 .app .sidebar.collapsed .bz-set-sub{margin:0!important;padding:12px 10px!important;left:68px}
@@ -3553,7 +3553,7 @@ function bznDrawHome(){const el=document.getElementById('speechCard');if(!el)ret
  const T=BZN_TOPICS[bzN.homeTopic]||BZN_TOPICS.law,tag=`<span class="bzn-tag">${T.i} ${T.l}</span>`,fav=!!bznSt().fav[a.id];
  el.innerHTML=`<div class="bzn-hc-top"><span class="bzn-eb">BÀI BÁO HÔM NAY</span><span class="bzn-tag-top">${tag}</span><span class="bzn-nav"><button type="button" aria-label="Bài trước" onclick="bznHomeShift(-1)">‹</button><button type="button" aria-label="Bài sau" onclick="bznHomeShift(1)">›</button></span></div>
  <div class="bzn-hc-main"><div class="bzn-hc-img">${a.thumb?`<img src="${esc(a.thumb)}" alt="" referrerpolicy="no-referrer">`:`<span class="ph">${T.i}</span>`}<span class="bzn-tag-img">${tag}</span></div><div class="bzn-hc-ht"><h4 role="button" tabindex="0" onclick="bznOpen('${jsArg(a.id)}')">${esc(a.title)}</h4><div class="bzn-meta"><span class="bzn-by">${a.byline?esc(a.byline)+' · ':''}</span><span>The Guardian · ${bznDate(a.date)?bznDate(a.date)+' · ':''}${bznMins(a)} phút đọc</span></div></div></div>
- ${a.trail?`<p class="bzn-tr">${esc(a.trail)}</p>`:''}<div class="bzn-ex" id="bznHomeEx"></div>
+ ${a.trail?`<p class="bzn-tr">${esc(a.trail)}</p>`:''}<div class="bzn-ex" lang="en" id="bznHomeEx"></div>
  <div class="bzn-hc-act"><button type="button" class="btn primary bzn-go" onclick="bznOpen('${jsArg(a.id)}')">Đọc bài</button><button type="button" class="btn small" title="Lưu bài" onclick="bznHomeFav()">${fav?'★':'☆'}</button>${a.url?`<a class="btn small" href="${esc(a.url)}" target="_blank" rel="noopener" title="Mở bài gốc">↗</a>`:''}<span class="bzn-cnt">Bài ${bzN.homeIdx+1}/${items.length}</span></div>`;bznHomeExcerpt(a)}
 function bznHomeExcerpt(a){const box=document.getElementById('bznHomeEx');if(!box)return;bznBody(a).then(paras=>{const cur=(bzN.homeItems||[])[bzN.homeIdx];if(!cur||cur.id!==a.id)return;const b=document.getElementById('bznHomeEx');if(!b)return;let t='',n=0;for(const p of paras){if(t.length>700)break;t+=(t?' ':'')+p;n++}b.textContent=t}).catch(()=>{})}
 function bznHomeFav(){const a=(bzN.homeItems||[])[bzN.homeIdx];if(!a)return;const st=bznSt();if(st.fav[a.id])delete st.fav[a.id];else st.fav[a.id]={...a,savedAt:Date.now()};saveState();bznDrawHome()}

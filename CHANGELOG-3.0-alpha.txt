@@ -3,6 +3,9 @@
 - Tra Việt → Anh: xem chi tiết một từ rồi bấm nút ← để quay lại danh sách từ gợi ý.
 - Bỏ mục "Tra từ điển" ở thanh bên. Ô tra nhanh ở Tổng quan giữ nguyên, kết quả mở trong Kho từ.
 
+3.0.0-alpha.97
+- Thẻ "Bài báo hôm nay": đoạn trích bài báo căn đều hai bên như kiểu Justified trong Word, từ dài cuối dòng được ngắt bằng gạch nối để khoảng cách chữ không quá thưa.
+
 3.0.0-alpha.96
 - Đọc báo: bấm được lại các chủ đề khác (Đời sống, Thể thao, Đã lưu...). Lỗi có từ alpha.88: nút chọn chủ đề và nút xem từ trong giỏ bị trùng tên nên bấm chủ đề không có gì xảy ra.
 - Đọc báo: bỏ chủ đề đang xem khỏi thanh thì danh sách bài chuyển theo chủ đề còn lại, không giữ bài của chủ đề cũ.
