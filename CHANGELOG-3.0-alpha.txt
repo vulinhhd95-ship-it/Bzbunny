@@ -1,3 +1,14 @@
+3.0.0-alpha.105
+- Thêm 3 theme học đường có ảnh nền: Cozy Classroom (vàng đào), Library Nook (tím oải hương), Art Room (xanh bạc hà). Mỗi theme có màu chữ, nút, thẻ và thanh bên riêng.
+- Ảnh nền tự đổi theo màn hình ngang, tablet dọc, điện thoại; dùng được cả khi mất mạng.
+- Cài đặt: 3 theme mới xếp trước, 3 theme cũ vẫn giữ.
+
+3.0.0-alpha.104
+- Mỗi theme có bộ màu chữ và màu nút riêng: Bunny pastel chữ mận, nút hồng; Ocean blue chữ và nút xanh biển; Midnight chữ sáng, nút xanh dịu. Chữ phụ và chữ trên nút đậm hơn để dễ đọc.
+- Trang Dữ liệu & cài đặt: mọi thẻ, ô nhập, nút, công tắc và lựa chọn đều theo màu của theme. Midnight không còn thẻ trắng chữ mờ.
+- Sửa lỗi: chỉ mở Cài đặt rồi tải lại app là màu nút, màu chữ tự đổi khỏi màu của theme.
+- Màu tự chọn chỉ áp dụng cho đúng theme lúc cậu lưu; Bunny tự chỉnh đậm nhạt để chữ luôn đọc được.
+
 3.0.0-alpha.103
 - Thẻ "Bài báo hôm nay": tiêu đề và dòng in đậm cũng căn đều hai bên như đoạn trích. Riêng tiêu đề trên điện thoại giữ căn trái vì cột quá hẹp, chữ sẽ bị thưa.
 
