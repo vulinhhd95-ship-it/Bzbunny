@@ -1,3 +1,6 @@
+3.0.0-alpha.102
+- Hoạt cảnh cấp 3: vẽ bù phần mai (và bóng dưới chân) của rùa thủ môn lúc đứng chờ, trước đây bị cắt mất một mẩu ở mép hình. Cỡ và chỗ đứng của rùa giữ nguyên.
+
 3.0.0-alpha.101
 - Đọc báo: đổi được từ loại ngay trên thẻ từ. Bấm vào nhãn từ loại (Verb ▾) rồi chọn loại khác; nghĩa và phiên âm đổi theo loại vừa chọn, và lưu vào Kho từ đúng như vậy.
 - Từ điển không có nghĩa cho loại từ đó thì Bunny hỏi thêm Google Dịch, rồi tới Claude (nếu đã nhập mã). Vẫn không có thì giữ nghĩa cũ và nhắc cậu xem lại.
