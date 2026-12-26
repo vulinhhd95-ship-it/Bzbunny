@@ -1,3 +1,7 @@
+3.0.0-alpha.101
+- Đọc báo: đổi được từ loại ngay trên thẻ từ. Bấm vào nhãn từ loại (Verb ▾) rồi chọn loại khác; nghĩa và phiên âm đổi theo loại vừa chọn, và lưu vào Kho từ đúng như vậy.
+- Từ điển không có nghĩa cho loại từ đó thì Bunny hỏi thêm Google Dịch, rồi tới Claude (nếu đã nhập mã). Vẫn không có thì giữ nghĩa cũ và nhắc cậu xem lại.
+
 3.0.0-alpha.100
 - Bunny Writing, Bài mẫu: chỗ được sửa hiện chữ đỏ như giáo viên chấm bài. Bên bài của cậu là chữ đỏ gạch ngang, bên bài mẫu là chữ đỏ đậm; từ cần dùng của bài vẫn tô tím.
 - Bài mẫu đã lưu trước đây cũng tự được bôi đỏ, không cần soạn lại. Mục "Bunny đã sửa gì" đổi sang cùng màu đỏ.
