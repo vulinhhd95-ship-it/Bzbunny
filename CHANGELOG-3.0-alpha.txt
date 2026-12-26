@@ -1,3 +1,14 @@
+3.0.0-alpha.108
+- Library Nook: thay bằng ảnh mới của Linh cho máy tính, tablet dọc và điện thoại.
+
+3.0.0-alpha.107
+- Bunny pastel: ảnh nền mới (phòng của thỏ) cho máy tính, tablet dọc và điện thoại; màu chữ, nút, thẻ, thanh bên chỉnh theo ảnh.
+
+3.0.0-alpha.106
+- Bỏ theme Ocean blue. Máy nào đang dùng Ocean blue sẽ tự chuyển về Bunny pastel.
+- Bỏ phần tự chọn màu nút, màu chữ và bảng màu chủ đạo trong Cài đặt. Màu giờ chỉ theo theme.
+- Library Nook: dựng lại ảnh nền cho máy tính, tablet dọc và điện thoại, không còn bị phóng to và cắt mất đồ vật.
+
 3.0.0-alpha.105
 - Thêm 3 theme học đường có ảnh nền: Cozy Classroom (vàng đào), Library Nook (tím oải hương), Art Room (xanh bạc hà). Mỗi theme có màu chữ, nút, thẻ và thanh bên riêng.
 - Ảnh nền tự đổi theo màn hình ngang, tablet dọc, điện thoại; dùng được cả khi mất mạng.
