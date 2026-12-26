@@ -1,3 +1,6 @@
+3.0.0-alpha.107
+- Bunny pastel: ảnh nền mới (phòng của thỏ) cho máy tính, tablet dọc và điện thoại; màu chữ, nút, thẻ, thanh bên chỉnh theo ảnh.
+
 3.0.0-alpha.106
 - Bỏ theme Ocean blue. Máy nào đang dùng Ocean blue sẽ tự chuyển về Bunny pastel.
 - Bỏ phần tự chọn màu nút, màu chữ và bảng màu chủ đạo trong Cài đặt. Màu giờ chỉ theo theme.
