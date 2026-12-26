@@ -1,3 +1,8 @@
+3.0.0-alpha.99
+- Bài tập ngữ cảnh: sửa câu của từ "trail" (đường mòn), trước đây câu lại dùng nghĩa "đi sau".
+- Tạo câu: câu mới phải dùng đúng nghĩa và loại từ đã lưu trong Kho từ.
+- Dịch câu: dịch theo nghĩa thật của từ trong câu, không ép nghĩa đã lưu vào. Câu nào lệch nghĩa thì tự được thay bằng câu khác ở buổi luyện sau (câu tự viết thì giữ nguyên).
+
 3.0.0-alpha.98
 - Kho từ: ô tìm kiếm kiêm luôn từ điển Anh ⇄ Việt. Gõ thì lọc kho như cũ; nhấn Enter, bấm "Tra từ" hoặc chọn một gợi ý thì nghĩa hiện trong cửa sổ nổi, lưu được từ vào kho.
 - Tra Việt → Anh: xem chi tiết một từ rồi bấm nút ← để quay lại danh sách từ gợi ý.
