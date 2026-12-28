@@ -1,3 +1,9 @@
+3.0.0-alpha.117
+- Bunny Writing: sửa lỗi lặp lại bộ từ. Từ đã viết trong bài nộp hoặc đã bấm "Đổi bộ từ" không ra lại khi vẫn còn từ khác; hết từ mới thì từ lâu nhất ra trước.
+- Bài chưa viết mà đang giữ từ đã làm rồi sẽ tự đổi sang bộ từ mới.
+- Máy tính và tablet dùng chung một danh sách bài trong tuần, bài làm ở máy này không hiện lại là chưa làm ở máy kia.
+- Writing và Dùng từ hôm nay: đồng bộ chờ khi đang gõ hoặc đang chấm, không làm mất chữ và cấp vừa lên.
+
 3.0.0-alpha.116
 - Sửa lỗi từ đã trả lời đúng vẫn lặp lại: đóng cửa sổ hoặc chuyển trang trước khi bấm "Tiếp tục" vẫn được ghi nhận; đồng bộ không còn làm mất kết quả khi đang soạn câu hoặc luyện câu; bấm "Tiếp tục" hai lần chỉ tính một lần.
 - Câu hay sai: chỉ ra đúng các câu từng sai (trước đây độn thêm từ khác cho đủ 10), làm đúng là ra khỏi danh sách ngay.
