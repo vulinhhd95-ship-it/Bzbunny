@@ -1,3 +1,7 @@
+3.0.0-alpha.119
+- Tổng quan: biểu đồ "7 ngày qua" và thẻ chuỗi ngày đổi màu theo theme.
+- Lộ trình: khung "Tùy chỉnh lộ trình" (ô đang chọn, ô ước tính, nút Lưu thay đổi) đổi màu theo theme.
+
 3.0.0-alpha.118
 - Trang Học: 5 bậc trong thẻ "Mỗi từ leo 5 bậc" đổi màu theo theme (vàng mật ong, tím, xanh bạc hà, hồng, xanh dương).
 
