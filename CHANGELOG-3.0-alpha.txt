@@ -1,3 +1,6 @@
+3.0.0-alpha.110
+- Thanh bên (và thanh dưới trên điện thoại): bộ icon Bunny mới của Linh, mục đang mở có viền sáng vàng. Nút mở thanh bên cũng là hình thỏ.
+
 3.0.0-alpha.109
 - Tổng quan: bỏ chip "... / 6.000 từ đã hiểu" trên tranh Đường tới kho báu. Bấm thẳng vào hình kho báu để xem Lộ trình.
 - Tranh trên máy tính và điện thoại: xếp lại ô Danh hiệu / Hôm nay để không che kho báu.
