@@ -4523,6 +4523,8 @@ function uwWords(d){return (d.ids||[]).map(id=>words().find(w=>w.id===id)).filte
 function stemRe(term){const t=bzHy(term).trim().toLowerCase();if(!t)return null;const re=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),stem=p=>{const b=p.replace(/(e|y|ies|es|s|ed|ing)$/,'');return re(b.length>=3?b:p)+'[a-z’\']*'};const parts=t.split(/\s+/).map(p=>{const h=p.split('-').filter(Boolean);return h.length>1?h.map(x=>x.length<3?re(x):stem(x)).join('[\\s-]+'):stem(p)});return new RegExp('\\b'+parts.join('\\s+'),'i')}
 function usedIn(term,text){const r=stemRe(term);return !!(r&&r.test(bzHy(text)))}
 function cnt(text){const t=String(text||'').trim();return{words:t?t.split(/\s+/).length:0,sent:t?(t.match(/[.!?]+(\s|$)/g)||[]).length||1:0}}
+// id các từ đã làm ở những lượt trước trong ngày; bản alpha.81–113 từng ghi đè d.done thành true nên phải lấy lại từ rounds
+function uwDone(d){return !d?[]:Array.isArray(d.done)?d.done:(d.rounds||[]).flatMap(r=>r.ids||[])}
 let uwBusy=false,uwHint=false;
 function uwSents(d){d.sents=d.sents||{};if(d.text&&!Object.keys(d.sents).length&&d.ids&&d.ids.length){d.sents[d.ids[0]]=d.text}return d.sents}
 function uwJoin(d){const ss=uwSents(d);return (d.ids||[]).map(id=>String(ss[id]||'').trim()).filter(Boolean).join('\n')}
@@ -4537,7 +4539,7 @@ function uwRender(){
  <h1>Dùng từ hôm nay</h1>
  <p class="bz-uw-lead">Đặt một câu cho mỗi từ.${(d.rounds||[]).length?` <b>Lượt ${d.rounds.length+1} hôm nay</b>`:''}</p>
  <div class="bz-uw-cards">${cards}</div>
- <div class="bz-uw-act"><span class="bz-uw-left">${res?(uwPick((d.done||[]).concat(d.ids||[])).length?`<button class="btn" onclick="bzUwMore()">＋ Làm thêm lượt</button>`:''):`<button class="bz-link" onclick="bzUwSwap()">Đổi bộ từ khác</button>`}</span><button class="btn" onclick="bzUwHint()">${uwHint?'Ẩn gợi ý':'Gợi ý'}</button>${uwBusy?`<button class="btn" onclick="bzGeminiCancel()">Hủy</button>`:''}<button class="btn primary" onclick="bzUwSend()" ${uwBusy?'disabled':''}>${uwBusy?'<span id="bzUwBusy">Bunny đang đọc…</span>':(res?'Gửi lại cho Bunny':'Gửi Bunny nhận xét')}</button></div>
+ <div class="bz-uw-act"><span class="bz-uw-left">${res?(uwPick(uwDone(d).concat(d.ids||[])).length?`<button class="btn" onclick="bzUwMore()">＋ Làm thêm lượt</button>`:''):`<button class="bz-link" onclick="bzUwSwap()">Đổi bộ từ khác</button>`}</span><button class="btn" onclick="bzUwHint()">${uwHint?'Ẩn gợi ý':'Gợi ý'}</button>${uwBusy?`<button class="btn" onclick="bzGeminiCancel()">Hủy</button>`:''}<button class="btn primary" onclick="bzUwSend()" ${uwBusy?'disabled':''}>${uwBusy?'<span id="bzUwBusy">Bunny đang đọc…</span>':(res?'Gửi lại cho Bunny':'Gửi Bunny nhận xét')}</button></div>
  <div id="bzUwRes">${res?uwResHTML(res,ws):''}</div>
  </div>`;
  c.querySelectorAll('.bz-uw-card').forEach(card=>{const ta=card.querySelector('textarea');ta.addEventListener('input',()=>{ss[card.dataset.id]=ta.value;d.text=uwJoin(d);card.classList.toggle('used',usedIn(card.dataset.term,ta.value));clearTimeout(uwRender.t);uwRender.t=setTimeout(save,800)})});
@@ -4548,8 +4550,8 @@ function uwResHTML(r,ws){
  ${r.note?`<p class="small-muted">${esc(r.note)}</p>`:''}</div>`;
 }
 window.bzUwHint=function(){uwHint=!uwHint;uwRender()};
-window.bzUwSwap=function(){const d=uwDay();const old=d?d.ids:[];const ids=uwPick(old.concat(d&&d.done||[]));if(!ids.length){toast('Không còn từ cấp 3 khác để đổi.');return}UW().days[localDayKey()]=Object.assign({ids,text:'',sents:{},at:Date.now()},d&&d.rounds?{rounds:d.rounds,done:d.done}:{});save();uwRender()};
-window.bzUwMore=function(){const d=uwDay();if(!d||!d.result||uwBusy)return;const done=(d.done||[]).concat(d.ids||[]);const ids=uwPick(done);if(!ids.length){toast('Hôm nay đã dùng hết từ cấp 3 (và cấp 2) rồi.');return}const rounds=(d.rounds||[]).concat([{ids:d.ids,sents:d.sents,text:d.text,result:d.result,at:d.at}]);UW().days[localDayKey()]={ids,text:'',sents:{},at:Date.now(),done,rounds};uwHint=false;save();uwRender();try{scrollTo({top:0,behavior:'smooth'})}catch(e){}};/* alpha.81: làm thêm lượt Dùng từ trong ngày */
+window.bzUwSwap=function(){const d=uwDay();const old=d?d.ids:[];const ids=uwPick(old.concat(uwDone(d)));if(!ids.length){toast('Không còn từ cấp 3 khác để đổi.');return}UW().days[localDayKey()]=Object.assign({ids,text:'',sents:{},at:Date.now()},d&&d.rounds?{rounds:d.rounds,done:uwDone(d)}:{});save();uwRender()};
+window.bzUwMore=function(){const d=uwDay();if(!d||!d.result||uwBusy)return;const done=uwDone(d).concat(d.ids||[]);const ids=uwPick(done);if(!ids.length){toast('Hôm nay đã dùng hết từ cấp 3 (và cấp 2) rồi.');return}const rounds=(d.rounds||[]).concat([{ids:d.ids,sents:d.sents,text:d.text,result:d.result,at:d.at}]);UW().days[localDayKey()]={ids,text:'',sents:{},at:Date.now(),done,rounds};uwHint=false;save();uwRender();try{scrollTo({top:0,behavior:'smooth'})}catch(e){}};/* alpha.81: làm thêm lượt Dùng từ trong ngày */
 window.bzUwSend=async function(){
  const d=uwDay();if(!d||uwBusy)return;d.text=uwJoin(d);
  const text=String(d.text||'').trim();if(cnt(text).words<4){toast('Hãy đặt ít nhất một câu hoàn chỉnh nhé.');return}const ss=uwSents(d);
@@ -4567,7 +4569,7 @@ Reply JSON only: {"overall":"1-2 câu tiếng Việt","words":[{"term":"...","us
   w.useTriedAt=Date.now();let up='';if(correct){w.useOkAt=Date.now();const z=reachUse(w);if(z){up=z;ups.push({term:w.term,to:4})}}
   return{term:w.term,used,correct,minor:String(g.minor||''),comment:String(g.comment||''),better:String(g.better||''),up}});
  const nL2=ws.filter((w,i)=>out[i].correct&&bzLevel(w)<3).length;
- d.result={overall:String(r.data.overall||''),words:out,at:Date.now(),note:nL2?'Từ đang ở cấp 2 dùng đúng vẫn giữ cấp: cần qua Bài tập ngữ cảnh (cấp 3) trước khi lên cấp 4.':''};d.done=true;
+ d.result={overall:String(r.data.overall||''),words:out,at:Date.now(),note:nL2?'Từ đang ở cấp 2 dùng đúng vẫn giữ cấp: cần qua Bài tập ngữ cảnh (cấp 3) trước khi lên cấp 4.':''};
  await save();uwRender();if(ups.length)bzShowLevelUp(ups);
 };
 
