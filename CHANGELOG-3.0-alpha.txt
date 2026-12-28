@@ -1,3 +1,9 @@
+3.0.0-alpha.116
+- Sửa lỗi từ đã trả lời đúng vẫn lặp lại: đóng cửa sổ hoặc chuyển trang trước khi bấm "Tiếp tục" vẫn được ghi nhận; đồng bộ không còn làm mất kết quả khi đang soạn câu hoặc luyện câu; bấm "Tiếp tục" hai lần chỉ tính một lần.
+- Câu hay sai: chỉ ra đúng các câu từng sai (trước đây độn thêm từ khác cho đủ 10), làm đúng là ra khỏi danh sách ngay.
+- Ôn ngữ cảnh: từ lâu chưa luyện ra trước, không bốc lại từ vừa làm.
+- Từ từng điền đúng câu mà chưa được lên cấp 3 (từ 16/12) được trả lại cấp 3 và carrot.
+
 3.0.0-alpha.115
 - Dùng từ hôm nay: sửa lỗi làm xong rồi thì bấm "Xem lại" không mở được, và không hiện nhận xét sau khi gửi bài. "Làm thêm lượt" chạy lại bình thường.
 
