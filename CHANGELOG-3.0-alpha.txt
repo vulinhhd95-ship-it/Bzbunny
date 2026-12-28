@@ -1,3 +1,6 @@
+3.0.0-alpha.115
+- Dùng từ hôm nay: sửa lỗi làm xong rồi thì bấm "Xem lại" không mở được, và không hiện nhận xét sau khi gửi bài. "Làm thêm lượt" chạy lại bình thường.
+
 3.0.0-alpha.114
 - Cần củng cố: từ hay quên học lại từ đầu bằng thẻ học, xong mới sang Ôn tập để kiểm tra. Từ cấp 1–2 về cấp 0 trong lúc học lại; từ cấp 3 trở lên giữ cấp và carrot.
 - Kiểm tra đúng sau khi học lại: ôn sau 1 ngày, rồi 3 ngày, rồi giãn dần. Từ học lại không chiếm chỉ tiêu từ mới.
