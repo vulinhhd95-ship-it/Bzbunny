@@ -1,3 +1,6 @@
+3.0.0-alpha.111
+- Icon bánh răng (Dữ liệu & cài đặt): vẽ lại 8 răng đều nhau, giữ nguyên mặt thỏ.
+
 3.0.0-alpha.110
 - Thanh bên (và thanh dưới trên điện thoại): bộ icon Bunny mới của Linh, mục đang mở có viền sáng vàng. Nút mở thanh bên cũng là hình thỏ.
 
