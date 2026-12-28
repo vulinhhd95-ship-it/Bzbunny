@@ -1,3 +1,6 @@
+3.0.0-alpha.118
+- Trang Học: 5 bậc trong thẻ "Mỗi từ leo 5 bậc" đổi màu theo theme (vàng mật ong, tím, xanh bạc hà, hồng, xanh dương).
+
 3.0.0-alpha.117
 - Bunny Writing: sửa lỗi lặp lại bộ từ. Từ đã viết trong bài nộp hoặc đã bấm "Đổi bộ từ" không ra lại khi vẫn còn từ khác; hết từ mới thì từ lâu nhất ra trước.
 - Bài chưa viết mà đang giữ từ đã làm rồi sẽ tự đổi sang bộ từ mới.
