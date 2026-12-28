@@ -1,3 +1,6 @@
+3.0.0-alpha.113
+- Kho từ: bấm đúp thẻ từ dùng tiếng bấm mới, ngắn hơn (study-click.mp3, Linh gửi), thay cho study-open.mp3.
+
 3.0.0-alpha.111
 - Icon bánh răng (Dữ liệu & cài đặt): vẽ lại 8 răng đều nhau, giữ nguyên mặt thỏ.
 
