@@ -6383,23 +6383,16 @@ body.bz-spop:is([data-theme="classroom"],[data-theme="library"],[data-theme="art
 })();
 </script>
 <style id="a123-css">
-/* alpha.123: Làm quen từ còn 2 thẻ, cân với 2 thẻ Luyện sâu; Hay quên là chip ở góc phải hàng tiêu đề, chỉ hiện khi có từ hay quên */
+/* alpha.123: Làm quen từ còn 2 thẻ, cân với 2 thẻ Luyện sâu; Hay quên là Bunny tròn viền đỏ ở góc phải hàng tiêu đề, chỉ hiện khi có từ hay quên */
 html body .study-groups.study-groups{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 @media(max-width:640px){html body .study-groups.study-groups{grid-template-columns:1fr!important}}
 html body #bzUseCards .c4 .bz-dc-stats b{color:#b8571c}
 .sg-hrow{display:flex;align-items:center;gap:12px}.sg-hrow .sg-head{flex:1;min-width:0}
-.bz-weak{flex:none;display:flex;align-items:center;gap:2px;background:#fff1f1;border-radius:999px;padding:0 6px 0 0;margin:-4px 0;box-shadow:0 6px 16px rgba(201,74,74,.18);animation:bzWeakIn .35s ease-out}
-.bz-weak button{border:0;background:none;box-shadow:none;margin:0;padding:0;font:inherit;color:#a83232;cursor:pointer;min-height:44px;border-radius:999px;display:flex;align-items:center}
-.bz-weak-go{gap:11px;padding:0 4px 0 6px!important;font-size:15px!important;font-weight:700!important;white-space:nowrap}
-.bz-weak-ic{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none;box-shadow:inset 0 0 0 3px #f0a3a3;animation:bzWeakPulse 1.5s ease-in-out infinite}
-.bz-weak-ic img{width:31px;height:31px;object-fit:contain;display:block}
-.bz-weak-ls{width:40px;justify-content:center}.bz-weak-ls svg{width:20px;height:20px}
-html body .bz-weak b{color:inherit!important}.sg-hrow:has(.bz-weak){margin-bottom:6px}
-@media(max-width:480px){.bz-weak{padding:0 8px 0 0}.bz-weak-ls{display:none!important}.sg-hrow{gap:8px}.bz-weak-go{font-size:14px!important;gap:9px}}
-.bz-weak button:focus-visible{outline:2px solid #c24848;outline-offset:1px}
-@keyframes bzWeakPulse{0%,100%{transform:scale(.92);box-shadow:inset 0 0 0 3px #f0a3a3,0 0 0 0 rgba(224,82,82,.5)}50%{transform:scale(1.16);box-shadow:inset 0 0 0 3px #e05252,0 0 0 7px rgba(224,82,82,0)}}
-@keyframes bzWeakIn{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.bz-weak,.bz-weak-ic{animation:none}}
+html body .bz-weak{flex:none;width:48px;height:48px;min-height:0;margin:-6px 8px -2px 0;padding:0;border:0;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 3px #e05252;display:grid;place-items:center;cursor:pointer;animation:bzWeakPulse 1.5s ease-in-out infinite}
+.bz-weak img{width:38px;height:38px;object-fit:contain;display:block}
+.bz-weak:focus-visible{outline:2px solid #c24848;outline-offset:3px}
+@keyframes bzWeakPulse{0%,100%{transform:scale(.92);box-shadow:inset 0 0 0 3px #e05252,0 0 0 0 rgba(224,82,82,.5)}50%{transform:scale(1.12);box-shadow:inset 0 0 0 3px #e05252,0 0 0 8px rgba(224,82,82,0)}}
+@media(prefers-reduced-motion:reduce){html body .bz-weak{animation:none}}
 </style>
 <script id="a123-js">
 // alpha.123: thẻ Hay quên thành chip cùng hàng với tiêu đề "Làm quen từ"
@@ -6409,8 +6402,9 @@ html body .bz-weak b{color:inherit!important}.sg-hrow:has(.bz-weak){margin-botto
   let row=h.parentElement;if(!row.classList.contains('sg-hrow')){row=document.createElement('div');row.className='sg-hrow';h.replaceWith(row);row.appendChild(h)}
   const n=studyGroups(document.getElementById('studyDeck')?.value||'all').weak.length,c=row.querySelector('.bz-weak');
   if(!n){if(c)c.remove();return}
-  if(c){c.querySelector('b').textContent=n;c.querySelector('.bz-weak-go').setAttribute('aria-label','Hay quên: '+n+' từ. Bấm để học lại');return}
-  row.insertAdjacentHTML('beforeend',`<div class="bz-weak"><button type="button" class="bz-weak-go" title="Học lại từ hay quên" aria-label="Hay quên: ${n} từ. Bấm để học lại" onclick="startStudyScope('weak')"><span class="bz-weak-ic"><img src="bunny-sad.png" alt=""></span><span>Hay quên · <b>${n}</b> từ</span></button><button type="button" class="bz-weak-ls" title="Xem danh sách từ" aria-label="Xem danh sách từ hay quên" onclick="showStudyGroupWords('weak')">${BINOC}</button></div>`);
+  const t='Hay quên: '+n+' từ. Bấm để học lại';
+  if(c){c.title=t;c.setAttribute('aria-label',t);return}
+  row.insertAdjacentHTML('beforeend',`<button type="button" class="bz-weak" title="${t}" aria-label="${t}" onclick="startStudyScope('weak')"><img src="bunny-sad.png" alt=""></button>`);
  }
  const o=window.studyGroupCards;if(typeof o!=='function')return;
  window.studyGroupCards=function(){const h=o.apply(this,arguments);
