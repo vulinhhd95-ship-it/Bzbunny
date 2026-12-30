@@ -1,3 +1,8 @@
+3.0.0-alpha.120
+- Bài cấp 3: thêm hoạt cảnh thứ ba, Bunny ném bóng rổ. Trụ rổ trôi chậm sang trái, phải trong lúc chờ trả lời rồi dừng lại cho Bunny nhảy lên ném.
+- Đúng: bóng lọt lưới, dùng tiếng của cảnh sút bóng. Sai: bóng chạm mép rổ rồi bật ra.
+- Ba hoạt cảnh bắn cung, sút bóng, bóng rổ lần lượt thay nhau.
+
 3.0.0-alpha.119
 - Tổng quan: biểu đồ "7 ngày qua" và thẻ chuỗi ngày đổi màu theo theme.
 - Lộ trình: khung "Tùy chỉnh lộ trình" (ô đang chọn, ô ước tính, nút Lưu thay đổi) đổi màu theo theme.
