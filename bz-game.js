@@ -292,7 +292,7 @@
   // bay theo đường cong trọng lực, vào rổ ở góc khoảng 40°, lưới giữ bóng chậm lại rồi hất lên.
   let bb = null, bbRaf = 0, bbPhase = -1.2, bbLast = 0;
   const BB_SLOW = .55, BB_RELEASE = .74, BB_FLIGHT = .86;
-  // Rổ ở xa hơn Bunny: bóng nhỏ dần còn 85% khi tới rổ (vừa lòng vành), quay ra thì to lại như cũ.
+  // Rổ ở xa hơn Bunny: bóng nhỏ dần còn 85% khi tới rổ (vừa lòng vành) và giữ cỡ đó tới câu mới.
   const BB_FAR = .85;
 
   function drawBasketball() {
@@ -537,8 +537,6 @@
         let left = Math.min(.05, (now - prev) / 1000); prev = now;
         while (left > 0) { const dt = Math.min(left, 1 / 240); step(dt); left -= dt; }
         const s = (now - landT) / 1000;
-        if (!correct || st.out) bb.r = Math.min(bb.size, bb.r + (bb.size * (1 - BB_FAR)) * Math.min(.05, (now - (st.seen || now)) / 1000) / .45);
-        st.seen = now;
         bbHoop(stopX);
         bbNet(correct && !st.out ? { x: st.x, y: st.y } : null);
         if (correct && st.out && st.y > bb.ground - bb.r - 6) bbLayer("bzg-bb-ball-top");
