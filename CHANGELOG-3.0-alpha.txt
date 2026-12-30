@@ -1,3 +1,6 @@
+3.0.0-alpha.122
+- Hoạt cảnh bóng rổ: bóng tới rổ rồi thì giữ nguyên cỡ, không to lại.
+
 3.0.0-alpha.121
 - Hoạt cảnh bóng rổ: quả bóng to hơn 1,5 lần.
 
