@@ -1,3 +1,10 @@
+3.0.0-alpha.123
+- Gộp cấp 4 và cấp 5: mỗi từ leo 4 bậc. Từ cấp 3 dùng đúng trong Bunny Writing là lên cấp 4, carrot chín. Từ cấp 5 cũ hiện là cấp 4, dữ liệu đã lưu không bị ghi đè.
+- Bỏ bài "Dùng từ hôm nay". Bài đã làm vẫn giữ trong dữ liệu, chỉ không hiện.
+- Bunny Writing: ưu tiên từ cấp 3, mặc định 15 từ một tuần. Bài tuần này chưa viết chữ nào sẽ được chọn lại bộ từ một lần.
+- Khoảng cách ôn tối đa của cấp 4 là 120 ngày.
+- Trang Học: Từ mới và Ôn tập rộng bằng hai thẻ Luyện sâu; "Cần củng cố" đổi tên thành "Hay quên", là nút Bunny tròn viền đỏ co bóp ở góc phải hàng "Làm quen từ", chỉ hiện khi có từ hay quên.
+
 3.0.0-alpha.122
 - Hoạt cảnh bóng rổ: bóng tới rổ rồi thì giữ nguyên cỡ, không to lại.
 
