@@ -292,12 +292,14 @@
   // bay theo đường cong trọng lực, vào rổ ở góc khoảng 40°, lưới giữ bóng chậm lại rồi hất lên.
   let bb = null, bbRaf = 0, bbPhase = -1.2, bbLast = 0;
   const BB_SLOW = .55, BB_RELEASE = .74, BB_FLIGHT = .86;
+  // Rổ ở xa hơn Bunny: bóng nhỏ dần còn 85% khi tới rổ (vừa lòng vành), quay ra thì to lại như cũ.
+  const BB_FAR = .85;
 
   function drawBasketball() {
     const p = $("bzg-scene"), c = compact;
     const k = c ? .80 : 1;
     bb = {
-      k, ground: c ? 178 : 183, r: c ? 14.5 : 18,
+      k, ground: c ? 178 : 183, r: c ? 21.75 : 27, size: c ? 21.75 : 27,
       bx: c ? -2 : 18, by: c ? 51 : 42, bw: c ? 116 : 140, bh: c ? 121 : 142,
       boardW: 116 * k, boardY: c ? 40 : 25,
       mid: c ? 246 : 478, amp: c ? 23 : 80, period: c ? 7.5 : 9.5,
@@ -403,7 +405,7 @@
     const b = $("bzg-bb-ball"); if (!b) return;
     bb.ball = { x, y, rot };
     const q = squash || 0;
-    b.setAttribute("transform", `translate(${x} ${y + bb.r * q}) scale(${1 + q * .8} ${1 - q}) rotate(${rot})`);
+    b.setAttribute("transform", `translate(${x} ${y + bb.r * q}) scale(${(1 + q * .8) * bb.r / bb.size} ${(1 - q) * bb.r / bb.size}) rotate(${rot})`);
     const s = $("bzg-bb-ball-shadow"), h = clamp((bb.ground - bb.r - y) / 130, 0, 1);
     s.setAttribute("cx", x); s.setAttribute("cy", bb.ground);
     s.setAttribute("rx", bb.r * (.85 - .45 * h));
@@ -417,7 +419,7 @@
   function bbHold(u, breathe) {
     const e = ease(u), br = breathe || 0;
     bbBody({ x: -2 * e, y: 0, rot: -2 * e, sx: 1 + .055 * e, sy: 1 - .1 * e + br });
-    const b = bbBallAt(59 + 1 * e, -40 + 6 * e);
+    const b = bbBallAt(68 + 1 * e, -40 + 5 * e);
     bbBall(b.x, b.y - br * 45, -10 * e);
   }
   // Cú nhảy: bay lên rồi rơi xuống theo trọng lực, chạm đất nhún nhẹ một cái.
@@ -448,14 +450,14 @@
 
   // Đường bay qua điểm rời tay A và đích B trong BB_FLIGHT giây, đỉnh cong sát mép trên khung.
   function bbLaunch(A, B) {
-    const apex = Math.min(bb.r + 1, Math.min(A.y, B.y) - 12), up = A.y - apex, down = B.y - apex;
+    const apex = Math.min(bb.size * .94 + 1, Math.min(A.y, B.y) - 12), up = A.y - apex, down = B.y - apex;
     const g = 2 * Math.pow((Math.sqrt(up) + Math.sqrt(down)) / BB_FLIGHT, 2);
     return { x: A.x, y: A.y, vx: (B.x - A.x) / BB_FLIGHT, vy: -Math.sqrt(2 * g * up), g };
   }
   function playBasketball(correct, hit) {
     bbStop();
     const w = bbWave(bbPhase), x0 = w.x, stopX = x0 + w.v * BB_SLOW / 2; // trụ chậm dần đều rồi đứng hẳn
-    const n = -44 * Math.PI / 180, reach = bb.r + bb.ironR;            // sai: chạm mép trước của vành
+    const n = -44 * Math.PI / 180, reach = bb.size * BB_FAR + bb.ironR;            // sai: chạm mép trước của vành
     const aim = correct ? { x: stopX + 3 * bb.k, y: bb.rimY }
       : { x: stopX - bb.iron + Math.sin(n) * reach, y: bb.rimY + 2 * bb.k - Math.cos(n) * reach };
     let L = null, landed = false, landT = 0, prev = 0, st = null, trail = [], carrotStart = null, streakStart = null, confettiT = null, speech = false, restT = null;
@@ -498,16 +500,17 @@
         if (t < BB_JUMP) bbHold(clamp((t - BB_CROUCH) / (BB_DOWN - BB_CROUCH), 0, 1));
         else {
           bbJump(t);
-          const v = Math.pow((t - BB_JUMP) / (BB_RELEASE - BB_JUMP), 1.5), A = bbBallAt(60, -34), M = bbBallAt(62, -74), Z = bbBallAt(80, -100);
+          const v = Math.pow((t - BB_JUMP) / (BB_RELEASE - BB_JUMP), 1.5), A = bbBallAt(69, -35), M = bbBallAt(71, -74), Z = bbBallAt(88, -98);
           const a = (1 - v) * (1 - v), b = 2 * v * (1 - v), c = v * v;
           bbBall(a * A.x + b * M.x + c * Z.x, a * A.y + b * M.y + c * Z.y, -10 - 30 * v);
         }
       } else {
         const q = t - BB_RELEASE;
-        if (!L) { L = bbLaunch(bbBallAt(80, -100), aim); bb.free = true; }
+        if (!L) { L = bbLaunch(bbBallAt(88, -98), aim); bb.free = true; }
         if (!landed || q < BB_FLIGHT + .2) bbJump(t);
         if (!landed) {
           const tt = Math.min(q, BB_FLIGHT), x = L.x + L.vx * tt, y = L.y + L.vy * tt + L.g * tt * tt / 2, rot = -40 + SPIN * tt;
+          bb.r = bb.size * (1 - (1 - BB_FAR) * tt / BB_FLIGHT);
           bbBall(x, y, rot);
           if (hot) { trail.unshift({ x, y }); trail.length = Math.min(trail.length, 26); if (!trailNodes.length) makeTrail();
             trailNodes.forEach((s, i) => { const o = trail[Math.min(trail.length - 1, 4 + i * 3)]; s.setAttribute("transform", `translate(${o.x} ${o.y + (i % 2 ? 4 : -4)})`); s.setAttribute("opacity", String(trail.length > 4 + i * 3 ? .95 - i * .11 : 0)); }); }
@@ -534,6 +537,8 @@
         let left = Math.min(.05, (now - prev) / 1000); prev = now;
         while (left > 0) { const dt = Math.min(left, 1 / 240); step(dt); left -= dt; }
         const s = (now - landT) / 1000;
+        if (!correct || st.out) bb.r = Math.min(bb.size, bb.r + (bb.size * (1 - BB_FAR)) * Math.min(.05, (now - (st.seen || now)) / 1000) / .45);
+        st.seen = now;
         bbHoop(stopX);
         bbNet(correct && !st.out ? { x: st.x, y: st.y } : null);
         if (correct && st.out && st.y > bb.ground - bb.r - 6) bbLayer("bzg-bb-ball-top");
