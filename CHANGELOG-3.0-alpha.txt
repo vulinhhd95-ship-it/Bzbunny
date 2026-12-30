@@ -1,3 +1,6 @@
+3.0.0-alpha.121
+- Hoạt cảnh bóng rổ: quả bóng to hơn 1,5 lần.
+
 3.0.0-alpha.120
 - Bài cấp 3: thêm hoạt cảnh thứ ba, Bunny ném bóng rổ. Trụ rổ trôi chậm sang trái, phải trong lúc chờ trả lời rồi dừng lại cho Bunny nhảy lên ném.
 - Đúng: bóng lọt lưới, dùng tiếng của cảnh sút bóng. Sai: bóng chạm mép rổ rồi bật ra.
