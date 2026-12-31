@@ -1,3 +1,9 @@
+3.0.0-alpha.126
+- Trang Học: 4 thẻ đổi sang tông trầm nhã (xanh xô thơm, xanh lam khói, vàng cát, cam đất), nút bấm cùng tông với thẻ. Thẻ đã xong không còn bị phủ mờ.
+- Bunny ở 4 thẻ và ở Hay quên có khối, lông trắng ngà, bóng cùng tông thẻ.
+- Bunny cử động: tai đung đưa, người thở nhẹ, thi thoảng chớp mắt. Tự tắt khi máy bật chế độ giảm chuyển động.
+- Sửa số từ hay quên bị chìm màu ở giao diện tối.
+
 3.0.0-alpha.125
 - Trang Học: khi đã xong cả hai, thẻ Ôn tập dùng hình Bunny đọc sách, không còn trùng hình với thẻ Từ mới.
 - Thêm bóng đổ cho Bunny ở 4 thẻ học và Bunny hay quên.
