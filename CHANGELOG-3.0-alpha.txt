@@ -1,3 +1,9 @@
+3.0.0-alpha.124
+- Trang Học: 4 thẻ bố cục lại, Bunny to không khung tròn ở bên trái, chữ, số từ và nút gom thành một cột bên phải, chữ to hơn.
+- Hay quên: Bunny không khung, tự co bóp, có dấu chấm than đỏ trên đầu và bong bóng "Có ... từ hay quên cần ôn".
+- Khung sửa từ (nút cờ lê và Chỉnh sửa trong Kho từ): thêm "Liên kết từ trong kho", có gợi ý, tìm và gỡ. Chỉ ghi khi bấm Lưu.
+- Làm sạch viền hình Bunny suy nghĩ và Bunny vui vẻ.
+
 3.0.0-alpha.123
 - Gộp cấp 4 và cấp 5: mỗi từ leo 4 bậc. Từ cấp 3 dùng đúng trong Bunny Writing là lên cấp 4, carrot chín. Từ cấp 5 cũ hiện là cấp 4, dữ liệu đã lưu không bị ghi đè.
 - Bỏ bài "Dùng từ hôm nay". Bài đã làm vẫn giữ trong dữ liệu, chỉ không hiện.
